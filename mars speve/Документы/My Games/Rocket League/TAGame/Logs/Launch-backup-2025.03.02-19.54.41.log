@@ -1,0 +1,1041 @@
+Log: Log file open, 02/03/2025 13:52:16
+Log: GPsyonixBuildID 250117.47302.471486
+Log: Command line: -AUTH_LOGIN=unused -AUTH_PASSWORD=899c45bf7f6247229ef4b6be64f8b670 -AUTH_TYPE=exchangecode -epicapp=Sugar -epicenv=Prod -EpicPortal -epicusername="islom709" -epicuserid=6c76c40856104383b2215dcc3e4dc4b9 -epiclocale=ru -epicsandboxid=9773aa1aa54f4f7b80e44bef04986cea
+Init: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+Log:  ... running in INSTALLED mode
+Init: Language extension: RUS
+Init: Language extension: RUS
+DevConfig: GConfig::LoadFile associated file:  ..\..\TAGame\Config\TAUI.ini
+Init: Version: 250117.47302.471486
+Init: Compiled (64-bit): Jan 17 2025 13:47:36
+Init: Command line: -AUTH_LOGIN=unused -AUTH_PASSWORD=899c45bf7f6247229ef4b6be64f8b670 -AUTH_TYPE=exchangecode -epicapp=Sugar -epicenv=Prod -EpicPortal -epicusername="islom709" -epicuserid=6c76c40856104383b2215dcc3e4dc4b9 -epiclocale=ru -epicsandboxid=9773aa1aa54f4f7b80e44bef04986cea
+Init: Base directory: C:\Program Files\Epic Games\rocketleague\Binaries\Win64\
+[0000.89] Log: Purging 30-day cache '..\..\TAGame\Cache\WebCache\*.*'...
+[0002.06] Log: Purging 7-day cache '..\..\TAGame\Logs\*.dmp'...
+[0002.07] Log: Purging 3-day cache '..\..\TAGame\Logs\*.log'...
+[0002.10] Init: Computer: WIN-HF9DRSBUP6A
+[0002.10] Init: User: user
+[0002.10] Init: CPU Page size=4096, Processors=8
+[0002.10] Init: High frequency timer resolution =10.000000 MHz
+[0002.10] Init: Memory total: Physical=7.3GB (8GB approx) Pagefile=18.8GB Virtual=131072.0GB
+[0002.10] Init: Presizing for 138000 objects not considered by GC, pre-allocating 0 bytes.
+[0002.11] Init: Object subsystem initialized
+[0002.53] Log: Using feature set PrimeUpdate53_1
+[0002.60] Log: FOnlineSubsystemEOS: EOS version = 1.16.3210-37448344
+[0002.60] DevOnline: EOS Platform CacheDirectory=C:\Users\user\AppData\Local\Rocket League\
+[0003.44] Log: FEOSManager::UpdateNetworkStatus OnlineSubsystem is null.
+[0003.83] Log: Found D3D11 adapter 0: AMD Radeon(TM) Graphics
+[0003.84] Log: Adapter has 482MB of dedicated video memory, 0MB of dedicated system memory, and 3727MB of shared system memory
+[0003.85] Log: Found D3D11 adapter 1: Microsoft Basic Render Driver
+[0003.85] Log: Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 3727MB of shared system memory
+[0003.86] Log: Shader platform (RHI): PC-D3D-SM5
+[0003.95] Breadcrumbs: Startup_PreInit: 3.953
+[0003.98] Breadcrumbs: Startup_LoadGlobalShaders: 0.031
+[0015.87] Log: ProductDatabase_TA::InitProductLabels  0.02 sec total.
+[0016.83] Log: ProductDatabase_TA::UpdateAvailableProducts  0.96 sec total.
+[0016.85] Breadcrumbs: Startup_LoadScriptPackages: 12.863
+[0017.72] Breadcrumbs: Startup_LoadNonNativePackages: 0.877
+[0017.74] Log: 146915 objects as part of root set at end of initial load.
+[0017.74] Log: 0 out of 0 bytes used by permanent object pool.
+[0017.74] Log: ShaderCache load stats: AccumLoadSeconds=(8.917) ShadersLoaded=(410991) Duplicates=(26514)
+[0017.74] Log: Initializing Engine...
+[0017.74] Log: BuildID: 935140641 from GPsyonixBuildID
+[0017.87] SystemSettings: Loading PC Settings
+[0017.88] Breadcrumbs: Startup_BuildGuidCache: 0.158
+[0017.96] Log: Running hardware survey...
+[0017.96] Log: Wwise(R) SDK Version 2019.1.11 Build 7296. Copyright (c) 2006-2012 Audiokinetic Inc. / All Rights Reserved.
+[0018.16] Log: OS: 09:@>A>DB Windows 11 Pro  (22631)
+[0018.16] Breadcrumbs: Startup_ClientInit: 0.284
+[0024.63] Log: WinSAT: 8.0 [8.9 CPU, 8.0 2D, 9.9 3D, 8.9 Mem, 8.7 Disk]
+[0024.63] Log: Processor: AMD Ryzen 5 7520U with Radeon Graphics          (AMD64 Family 23 Model 160 Stepping 0) 4 Cores, 8 Threads
+[0024.63] Log: Memory: 4.00GB
+[0024.63] Log: Memory: 4.00GB
+[0024.63] Log: VideoController: AMD Radeon(TM) Graphics (32.0.12033.1030)
+[0024.63] Log: Network Adapter: Realtek 8821CE Wireless LAN 802.11ac PCI-E NIC
+[0024.63] Log: Disk C: 139.55GB free of 267.65GB
+[0024.63] Log: Disk D: 208.97GB free of 209.17GB
+[0024.63] Log: Sound Device: AMD Audio Device
+[0024.63] Log: Sound Device: Realtek High Definition Audio
+[0024.63] Log: Sound Device: AMD Streaming Audio Device
+[0024.63] Log: Sound Device: AMD High Definition Audio Device
+[0024.63] Log: Hardware survey complete in 1.17 seconds.
+[0024.63] Breadcrumbs: Startup_CreateViewport: 6.469
+[0024.64] DevOnline: Created named interface (RecentPlayersList) of type (Engine.OnlineRecentPlayersList)
+[0024.66] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioInputDevicesCount is deprecated. Use EOS_RTCAudio_QueryInputDevicesInformation with EOS_RTCAudio_GetInputDevicesCount instead.
+[0025.09] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioInputDeviceByIndex is deprecated. Use EOS_RTCAudio_QueryInputDevicesInformation with EOS_RTCAudio_CopyInputDeviceInformationByIndex instead.
+[0025.09] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioOutputDevicesCount is deprecated. Use EOS_RTCAudio_QueryOutputDevicesInformation with EOS_RTCAudio_GetOutputDevicesCount instead.
+[0025.09] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioOutputDeviceByIndex is deprecated. Use EOS_RTCAudio_QueryOutputDevicesInformation with EOS_RTCAudio_CopyOutputDeviceInformationByIndex instead.
+[0025.10] EOSGameClips: EOSGameClips: Activate called successfully.
+[0025.10] EOSGameClips: EOSGameClips: Audio initialized successfully.
+[0025.10] EOSGameClips: EOSGameClips: Subscribed to game clips status events successfully.
+[0025.10] EOSGameClips: EOSGameClips: Subscribed to user status events successfully.
+[0025.10] EOSGameClips: EOSGameClips: Successfully initialized!
+[0025.10] ScriptLog: PsyNet using environment DBE_Production Prod
+[0025.11] PsyNet: PsyNetConnection_X_0 disabled OSCS_ServiceUnavailable
+[0025.11] PsyNetStaticData: HandleCacheExpired
+[0025.11] PsyNetStaticData: HandleGetURL URL=(https://config.psynet.gg/v2/Config/BattleCars/935140641/Prod/Epic/RUS/)
+[0025.11] PsyNetStaticData: Blocking sync start
+[0025.13] DevOnline: WebRequest_X_0 SEND: https://config.psynet.gg/v2/Config/BattleCars/935140641/Prod/Epic/RUS/
+[0026.56] DevOnline: WebRequest_X_0 RECV: 304 
+[0026.56] PsyNetStaticData: Blocking sync complete. Elapsed=1.4464
+[0026.56] PsyNetStaticData: HandleDataChanged
+[0026.58] ScriptWarning: ScriptWarning, Assertion failed, line 36
+	ContentConfig_TA Transient.Untitled_0.ContentConfig
+	Function ProjectX.ContentConfig_X:Apply:01D5
+Script call stack:
+	Function ProjectX.OnlineConfigDispatcher_X:ApplyConfigObject
+	Function TAGame.ContentConfig_TA:Apply
+	Function ProjectX.ContentConfig_X:Apply
+
+[0026.59] ScriptWarning: ScriptWarning, Assertion failed, line 36
+	ContentConfig_TA Transient.Untitled_0.ContentConfig
+	Function ProjectX.ContentConfig_X:Apply:01D5
+Script call stack:
+	Function ProjectX.OnlineConfigDispatcher_X:ApplyConfigObject
+	Function TAGame.ContentConfig_TA:Apply
+	Function ProjectX.ContentConfig_X:Apply
+
+[0026.70] Log: ProductDatabase_TA::UpdateAvailableProducts  0.11 sec total.
+[0029.03] Log: ProductDatabase_TA::InitProductLabels  0.02 sec total.
+[0029.03] PsyNet: PsyNetConnection_X_0 enabled
+[0029.05] PsyNetStaticData: UpdateCacheTimerEnabled CacheTimer.bEnabled=(True)
+[0029.05] EOSGameClips: Construct Constructed EOSGameClipsManager_TA. Self=(EOSGameClipsManager_TA_0)
+[0029.07] AuthPsyNetVerbose: New auth error. Error 'OSCS_NotConnected'
+[0029.07] AuthPsyNetVerbose: OnlinePlayerAuthentication_TA_0 None Unknown|0|0 Logout
+[0029.07] PsyNet: PsyNetConnection_X_1 disabled OSCS_NotConnected
+[0029.07] AuthPsyNetVerbose: PsyNet connection status changed. Error 'OSCS_NotConnected'
+[0029.07] AuthPsyNetVerbose: New auth error. Error 'OSCS_NotConnected'
+[0029.07] AuthPsyNetVerbose: OnlinePlayerAuthentication_TA_0 LoggedOut Unknown|0|0 Logout
+[0029.07] AuthPlatformCritical: Initiating auth. Player num '0', Name '', Password length '0'
+[0029.07] ScriptLog: HandleBlockListStatusCreated Status=(PlatformBlockListStatus_0) ControllerId=(0)
+[0029.07] AuthEpicCritical: Sending Eos login request with Credentials '{Version '4', Id Length '0', Token Length '32', Type 'EOS_LCT_ExchangeCode', SystemAuthCredentialsOptions null? 'Null', ExternalType 'EOS_ECT_EPIC'}'
+[0029.07] SaveGame: Load Player.ControllerId=(0) SaveFileName=(..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save)
+[0029.18] Breadcrumbs: Startup_InitOnlineSubsystem: 4.549
+[0029.22] DevNet: Browse: MENU_Main_p
+[0029.23] Log: LoadMap: MENU_Main_p
+[0029.24] Exit: XAudio2 Device shut down.
+[0029.30] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GameInfo_GFxMenu_SF.upk
+[0029.53] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFxSounds_MainMenu_SF.upk
+[0029.54] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_StartMenu_SF.upk
+[0029.78] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MainMenu_SF.upk
+[0029.95] Log: Game class is 'GameInfo_GFxMenu_TA'
+[0030.00] Log: Bringing World menu_main_p.TheWorld up for play (0) at 2025.03.02-13.52.45
+[0030.00] Log: Flushing async loaders.
+[0030.41] Log: Flushed async loaders.
+[0030.42] Log: Bringing up level for play took: 0.454237
+[0031.12] Log: ########### Finished loading level: 1.894338 seconds
+[0033.21] Breadcrumbs: Startup_Browse: 4.028
+[0033.21] Log: Initializing Engine Completed
+[0033.22] Breadcrumbs: Startup_Total: 33.220
+[0033.28] DevOnline: EOSSDK-LogEOSGameClips: Probing for recording system availability.
+[0033.28] DevOnline: WebRequest_X_1 SEND: https://rl-cdn.psyonix.com/LogoImages/S17/RL_S17_Logo_RL_Logo_RU_iodsfj.png
+[0033.29] SaveGame: HandleDataLoaded Result.Code=(BasicLoadResult_Success)
+[0033.29] ScriptLog: NetworkSave_TA_0 ApplySettings ReplicationRate=60 NetSpeed=15000 InputRate=60
+[0035.56] SaveData: Profile_TA_0 OnLoaded LocalID=(0)
+[0035.57] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0035.71] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0035.71] SaveGame: LocalPlayer_TA_0 HandleSaveDataLoaded 
+[0035.76] FTECritical: [GFx] Changed active tutorial from 'null' to 'NONE'. Tutorial active? 'false', New checkpoint active? 'false'
+[0035.76] FTEVerbose: Checkpoint 'None' attempted completion while the FTE isn't active!
+[0036.35] Log: Timed out while waiting for GPU to catch up. (500 ms)
+[0036.35] Log: Flushing async loaders.
+[0037.54] Log: Flushed async loaders.
+[0037.54] Warning: Warning, Material body_tomahawk.Base_Plastic missing bUsedWithStaticLighting=True!
+[0037.54] Warning: Warning, Material Street_Assets00.Materials.Street_FogRing_Mat missing bUsedWithStaticLighting=True!
+[0037.54] Warning: Warning, Material body_tomahawk.Base_Plastic missing bUsedWithStaticLighting=True!
+[0037.58] ScriptWarning: ScriptWarning, Accessed None 'StaticMesh'
+	InMapScoreboard_TA BG_NeoTokyo_Arcade.TheWorld:PersistentLevel.InMapScoreboard_TA_0
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh:0050
+Script call stack:
+	Function TAGame.InMapScoreboard_TA:PostBeginPlay
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh
+
+[0037.58] ScriptWarning: ScriptWarning, Accessed None 'StaticMesh'
+	InMapScoreboard_TA BG_NeoTokyo_Arcade.TheWorld:PersistentLevel.InMapScoreboard_TA_1
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh:0050
+Script call stack:
+	Function TAGame.InMapScoreboard_TA:PostBeginPlay
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh
+
+[0040.16] XPGatedPlaylists: Not currently in a party.
+[0040.17] DevOnline: EOSSDK-LogEOSGameClips: Recording supported and available.
+[0040.17] DevOnline: EOSSDK-LogEOSGameClips: Recording availability changed from 'Pending' to 'Available'.
+[0040.17] EOSGameClips: EOSGameClips: Availability changed from Pending to Available.
+[0040.17] Log: RPC Error (failure): Service=Filters/FilterContent, Type=OSCS_NotConnected, Code=-1, Message=
+[0040.73] Log: Timed out while waiting for GPU to catch up. (500 ms)
+[0041.23] Log: Timed out while waiting for GPU to catch up. (500 ms)
+[0041.75] Log: Timed out while waiting for GPU to catch up. (500 ms)
+[0042.75] Log: Timed out while waiting for GPU to catch up. (500 ms)
+[0044.59] Log: Timed out while waiting for GPU to catch up. (500 ms)
+[0048.90] DevOnline: WebRequest_X_1 RECV: 304 
+[0049.42] Log: Flushing async loaders.
+[0049.57] Log: Flushed async loaders.
+[0051.79] AuthEpicCritical: Eos login result 'EOS_Success' for player '0'
+[0052.23] AuthEpicCritical: Connect login result 'EOS_Success' for player '6c76c40856104383b2215dcc3e4dc4b9', local num '0'
+[0052.23] AuthPlatformCritical: Login status changed for player '0' to 'LS_LoggedIn'
+[0052.23] AuthPlatformVerbose: Login attempt concluded
+[0052.23] FTEVerbose: [GFx] EULA sync started, waiting for response.
+[0052.23] DevOnline: WebRequest_X_2 SEND: https://eulatracking-public-service-prod06.ol.epicgames.com/eulatracking/api/eos/v1/agreements/rocket_league/identities/6c76c40856104383b2215dcc3e4dc4b9?locale=ru
+[0052.23] AuthEpicVerbose: Requesting cabined status for player '0'
+[0052.23] DevOnline: WebRequest_X_3 SEND: https://api.epicgames.dev/epic/id/v1/accounts?accountId=6c76c40856104383b2215dcc3e4dc4b9
+[0052.23] PsyNet: PsyNetConnection_X_1 enabled
+[0052.23] AuthPsyNetVerbose: PsyNet connection status changed. Error 'None'
+[0052.23] AuthPsyNetVerbose: Transitioning to state 'RequestAuthCode'
+[0052.23] AuthPsyNetCritical: Requesting auth ticket from platform for 'Epic|6c76c40856104383b2215dcc3e4dc4b9|0'
+[0052.23] AuthPsyNetCritical: Platform auth ticket completed with success 'True'
+[0052.23] AuthPsyNetVerbose: Transitioning to state 'SendLoginRequest'
+[0052.23] AuthPsyNetCritical: Sending login RPC for player '6c76c40856104383b2215dcc3e4dc4b9' Auth ticket required? 'True'
+[0052.23] AuthPsyNetCritical: Primary player ID? 'Epic|6c76c40856104383b2215dcc3e4dc4b9|0' Logging In PlayerID '6c76c40856104383b2215dcc3e4dc4b9'
+[0052.23] AuthPsyNetVerbose: OnlinePlayerAuthentication_TA_0 SendLoginRequest Epic|6c76c40856104383b2215dcc3e4dc4b9|0 HandleLoginStatusChanged LS_LoggedIn Epic|6c76c40856104383b2215dcc3e4dc4b9|0
+[0052.23] Party: HandleLocalPlayerLoginStatusChanged PlayerName=islom709 PlayerID=Epic|6c76c40856104383b2215dcc3e4dc4b9|0 LoginStatus=LS_LoggedIn IsPrimary=True IsInParty=False
+[0052.23] PsyNet: HTTP send ID=PsyNetMessage_X_0 Message=PsyNetMessage_X_0
+[0052.23] DevOnline: WebRequest_X_4 SEND: https://api.rlpp.psynet.gg/rpc/Auth/AuthPlayer/v2
+[0052.33] XPGatedPlaylists: Not currently in a party.
+[0052.60] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0053.79] DevOnline: WebRequest_X_4 RECV: 200 
+[0053.79] PsyNet: HTTP recv ID=PsyNetMessage_X_0 Message=PsyNetMessage_X_1
+[0053.81] AuthPsyNetCritical: PsyNet auth RPC succeeded for player '6c76c40856104383b2215dcc3e4dc4b9'
+[0053.81] AuthPsyNetVerbose: Transitioning to state 'LoggedIn'
+[0053.81] AuthPsyNetCritical: Login successful for player '6c76c40856104383b2215dcc3e4dc4b9'
+[0053.81] Auth: OnlinePlayer_TA_0 OnlinePlayerAuthentication_TA_0 HandleAuthLoginChange Auth.bLoggedIn=(True)
+[0053.81] PsyNet: Enabling PerCon
+[0053.82] PsyNet: PsyNetConnection_X_1 SetAuthorized bAuthorized=True
+[0053.82] RankedReconnect: LocalPlayer_TA_0.CheckForRankedReconnect() bOpenedStartMenu=(False) IsMenuLevel=(True) bLoggedIn=(True) IsPrimaryPlayer=(True) RankedReconnectAvailable=(False) EpochTime=(0) EpochNow=(1740905590) TimeSince=(1740905590) ReconnectTimeoutSeconds=(900) Reservation=()
+[0053.82] Legacy: State Set
+[0053.82] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'false', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0053.82] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0053.82] AuthEpicVerbose: [GFx] Showing login flow. Platform linked? 'false' Prompt for epic link? 'false' Prompt for primary? 'false' Prompt for parental consent? 'false' Epic data loaded? 'false' Showing epic flow? 'false'
+[0053.82] AuthEpicVerbose: [GFx] Epic flow completed 'false'
+[0053.82] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0053.82] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0053.82] FTE: Starting Group:Prime_LegalText at Checkpoint:FTE_PrimaryPlayerIsXboxGuest
+[0053.82] FTE: CompleteCheckpoint GroupName=(Prime_LegalText) CheckpointName=(FTE_PrimaryPlayerIsXboxGuest)
+[0053.82] FTE: Moving to Checkpoint:FTE_PrivacyPolicy
+[0053.82] FTE: CompleteCheckpoint GroupName=(Prime_LegalText) CheckpointName=(FTE_PrivacyPolicy)
+[0053.82] FTE: Moving to Checkpoint:FTE_EulaText
+[0053.82] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0053.82] FTEDev: Trying to start FTE Group Prime_InitialStartup while another Group Prime_LegalText is active
+[0053.83] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0053.84] FTEDev: Trying to start FTE Group Prime_InitialStartup while another Group Prime_LegalText is active
+[0053.84] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0053.84] FTEDev: Trying to start FTE Group Prime_InitialStartup while another Group Prime_LegalText is active
+[0053.87] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0053.87] FTEDev: Trying to start FTE Group Prime_InitialStartup while another Group Prime_LegalText is active
+[0053.87] FTECritical: [GFx] Changed active tutorial from 'null' to 'FTE_EULATEXT'. Tutorial active? 'false', New checkpoint active? 'true'
+[0053.87] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0053.87] FTEDev: Trying to start FTE Group Prime_InitialStartup while another Group Prime_LegalText is active
+[0053.87] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0053.87] FTEDev: Trying to start FTE Group Prime_InitialStartup while another Group Prime_LegalText is active
+[0053.93] XPGatedPlaylists: Not currently in a party.
+[0053.93] Log: FSaveDataExportTask(0) wrote 226096 bytes to memory
+[0053.93] Log: SaveGameDataAsync game thread time: 3 ms
+[0054.01] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_2.save
+[0054.01] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_1.save] Result:[1]
+[0054.38] DevOnline: WebRequest_X_2 RECV: 204 
+[0054.38] Log: Failed to parse JSON: offset:'0' 'The document is empty.'
+[0054.38] Log: UJSONSerializer_X::DecodeObject() Failed: Object=EulaTextResponse Transient.EulaTextResponse_0
+Json:
+
+[0054.38] DevOnline: WebRequest_X_5 SEND: https://eulatracking-public-service-prod06.ol.epicgames.com/eulatracking/api/eos/v1/agreements/rocket_league?locale=ru
+[0054.38] FTEVerbose: [GFx] EULA sync response received.
+[0054.38] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0054.38] FTEDev: Trying to start FTE Group Prime_InitialStartup while another Group Prime_LegalText is active
+[0054.39] Eula: RequiresAcceptance? EulaConfig?.bRequiresAcceptance=(True) GetUISave()?.Contains('bAcceptedOfflineEULA')=(False) Eula.SyncState=(LSS_Accepted)
+[0054.39] FTE: CompleteCheckpoint GroupName=(Prime_LegalText) CheckpointName=(FTE_EulaText)
+[0054.39] FTE: CompleteActiveGroup GroupName:Prime_LegalText
+[0054.39] FTECritical: [GFx] Changed active tutorial from 'FTE_EULATEXT' to 'NONE'. Tutorial active? 'false', New checkpoint active? 'false'
+[0054.39] FTEVerbose: Checkpoint 'None' attempted completion while the FTE isn't active!
+[0054.39] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0054.39] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0054.39] FTEDev: Trying to start FTE Group Prime_FreeToPlayTutorial_1 which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0054.39] FTEVerbose: [GFx] Checking FTE progress: Shown login flow 'true', Legal modal valid? 'true', Online? 'true', Cabined state '0', Legacy state '3'
+[0054.39] FTEDev: Trying to start FTE Group Prime_InitialStartup which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0054.39] FTEDev: Trying to start FTE Group Prime_FreeToPlayTutorial_1 which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0054.41] Log: FSaveDataExportTask(0) wrote 225972 bytes to memory
+[0054.41] Log: SaveGameDataAsync game thread time: 4 ms
+[0054.41] Eula: RequiresAcceptance? EulaConfig?.bRequiresAcceptance=(True) GetUISave()?.Contains('bAcceptedOfflineEULA')=(False) Eula.SyncState=(LSS_Accepted)
+[0054.41] AuthEpicVerbose: [GFx] Epic login changed. m_uiState:MainMenu bPromptParentalConsent:false bPromptToChoosePrimaryAccount:false bEpicSaveDataLoaded:false bPlatformLinked:false
+[0054.41] FTEDev: Trying to start FTE Group Prime_MatchComplete which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[0054.41] FTEDev: Group Prime_LegacyUpdate Is not meant for users of type FTESave.LegacyGroupType=(LGT_NewUser)
+[0054.49] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save
+[0054.49] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_2.save] Result:[1]
+[0054.52] RankedReconnect: LocalPlayer_TA_0.CheckForRankedReconnect() bOpenedStartMenu=(True) IsMenuLevel=(True) bLoggedIn=(True) IsPrimaryPlayer=(True) RankedReconnectAvailable=(False) EpochTime=(0) EpochNow=(1740905590) TimeSince=(1740905590) ReconnectTimeoutSeconds=(900) Reservation=()
+[0054.62] DevOnline: WebRequest_X_3 RECV: 200 
+[0054.62] AuthEpicVerbose: Cabined request completed for user '0' with result 'False', Error 'None'
+[0054.62] XPGatedPlaylists: Not currently in a party.
+[0054.62] PsyNet: PsyNetMessengerWebSocket_X_0 Connected
+[0054.62] PsyNet: PsyNetConnection_X_1 UpdateConnectionState bConnected=(True) bFreshConnection=(True)
+[0054.62] DevOnline: WebRequest_X_6 SEND: https://api.kws.ol.epicgames.com/v1/epic-settings/public/users/6c76c40856104383b2215dcc3e4dc4b9/values?game=rl
+[0054.62] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_SetAudioInputSettings is deprecated. Use EOS_RTCAudio_SetInputDeviceSettings instead.
+[0054.62] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_SetAudioOutputSettings is deprecated. Use EOS_RTCAudio_SetOutputDeviceSettings instead.
+[0054.62] DevOnline: WebRequest_X_7 SEND: https://api.epicgames.dev/epic/friends/v1/6c76c40856104383b2215dcc3e4dc4b9/blocklist
+[0054.62] DevOnline: PlayerDataStorage_QueryFileList: Beginning to query files. User=(6c76c40856104383b2215dcc3e4dc4b9)
+[0054.63] MTX: ConditionalClaimEntitlements bAllowEntitlements=(True) bClaimingEntitlements=(False) bEntitlementsDirty=(True) PsyNetConnected=(True) SplitscreenID=(0) bMtxCodeExpired=(False)
+[0054.63] MTX: HandleMtxCode bSuccess=True
+[0054.63] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 SetPsyNetConnection InPsyNetConnection=(PsyNetConnection_X_1)
+[0054.63] Matchmaking: GetGameServerPingList RPC failed or MatchmakingSubregion feature flag is disabled, switching to legacy mode.
+[0054.63] PsyNet: PsyNetConnection_X_1 UpdateConnectionState bPerConConnected=(True)
+[0054.99] DevOnline: WebRequest_X_7 RECV: 200 
+[0055.02] ScriptLog: HandleStatusChanged PrimaryStatus.DownloadStatus=(EB_Success) ControllerId=(0)
+[0055.18] DevOnline: PlayerDataStorage_QueryFileList: Finished querying files. User=(6c76c40856104383b2215dcc3e4dc4b9) Success=(1)
+[0055.18] DevOnline: PlayerDataStorage_ReadFile: Beginning to download file. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData)
+[0055.32] DevOnline: WebRequest_X_5 RECV: 200 
+[0055.43] EOSVoice: HandleFriendsListChanged
+[0055.45] ScriptLog: ListenForBlockListDownloaded PrimaryStatus=(PlatformBlockListStatus_0) PrimaryStatus.DownloadStatus=(EB_Success)
+[0055.45] MTX: HandleClaimSuccess Products=0
+[0055.57] DevOnline: WebRequest_X_6 RECV: 200 
+[0055.57] EOSPermissions: NS=profile SN=require-pin-to-add-friend PL=null EL=null DV=False IV=False
+[0055.57] EOSPermissions: NS=prm SN=marketing PL=null EL=True DV=True IV=True
+[0055.57] EOSPermissions: NS=chat SN=voice PL=null EL=null DV=0 IV=0
+[0055.57] EOSPermissions: NS=chat SN=text PL=null EL=null DV=0 IV=0
+[0055.57] DevOnline: WebRequest_X_8 SEND: https://api.epicgames.dev/epic/friends/v1/6c76c40856104383b2215dcc3e4dc4b9/outgoing
+[0055.89] DevOnline: WebRequest_X_8 RECV: 200 
+[0056.02] DevOnline: EOSSDK-LogHttp: Payload is incomplete. Response still processing. 0000022242C1CD70
+[0056.42] DevOnline: EOSSDK-LogHttp: Payload is incomplete. Response still processing. 0000022242C1CD70
+[0056.42] DevOnline: WebRequest_X_9 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Play.jpg
+[0056.42] DevOnline: WebRequest_X_10 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Shot.jpg
+[0056.42] DevOnline: WebRequest_X_11 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Save.jpg
+[0056.42] DevOnline: WebRequest_X_12 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Center.jpg
+[0056.42] DevOnline: WebRequest_X_13 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Win.jpg
+[0056.42] DevOnline: WebRequest_X_14 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_AerialGoal.jpg
+[0056.42] DevOnline: WebRequest_X_15 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_SAG.jpg
+[0056.42] DevOnline: WebRequest_X_16 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Clear.jpg
+[0056.42] DevOnline: WebRequest_X_17 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Goal.jpg
+[0056.43] DevOnline: WebRequest_X_18 SEND: https://rl-cdn.psyonix.com/ChallengeBanners/NUX_Popup_Octane.png
+[0056.43] DevOnline: WebRequest_X_19 SEND: https://rl-cdn.psyonix.com/ChallengeBanners/Season_imagery_Reward.png
+[0056.45] DevOnline: WebRequest_X_20 SEND: https://rl-cdn.psyonix.com/RocketPass/Images/S17/RL_s17_Challenge_dashboard_uwie.png
+[0058.62] DevOnline: WebRequest_X_21 SEND: https://rl-cdn.psyonix.com/Playlists/Images/rl_event_mode_bg_heatseeker.jpg
+[0058.63] DevOnline: WebRequest_X_22 SEND: https://rl-cdn.psyonix.com/Playlists/Images/rl_event_mode_bg_boomerball.jpg
+[0058.64] DevOnline: WebRequest_X_23 SEND: https://rl-cdn.psyonix.com/Playlists/Images/rl_knockout_bash_2022_playlist_details_image.jpg
+[0058.67] ScriptLog: RegionPinger_X_0 PingRegions ("18.216.82.128:8939","18.88.32.78:8427","54.183.187.153:8407","35.179.159.167:7851","16.163.140.156:8085","13.214.153.36:8623","52.195.180.95:8569","15.185.64.109:8693","3.25.51.231:9119","13.246.190.47:8471","15.229.135.207:9067","13.202.100.5:7871")
+[0058.81] DevOnline: PlayerDataStorage_ReadFile: File download complete. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData) Success=(1)
+[0058.81] EOSSync: HandleFileReadComplete LocalSaveTick: 109
+[0058.81] EOSSync: HandleFileReadComplete OnlineSaveTick: 107
+[0058.81] EOSSync: HandleFileReadComplete Local Save is up to date, keeping this file
+[0058.86] DevOnline: WebRequest_X_9 RECV: 304 
+[0058.86] DevOnline: WebRequest_X_10 RECV: 304 
+[0058.86] DevOnline: WebRequest_X_11 RECV: 304 
+[0058.86] DevOnline: WebRequest_X_12 RECV: 304 
+[0058.86] DevOnline: WebRequest_X_13 RECV: 304 
+[0058.86] DevOnline: WebRequest_X_14 RECV: 304 
+[0058.86] DevOnline: WebRequest_X_15 RECV: 304 
+[0058.86] DevOnline: WebRequest_X_16 RECV: 304 
+[0058.86] DevOnline: WebRequest_X_17 RECV: 304 
+[0058.86] DevOnline: WebRequest_X_20 RECV: 304 
+[0058.94] DevOnline: WebRequest_X_18 RECV: 304 
+[0058.94] DevOnline: WebRequest_X_19 RECV: 304 
+[0059.12] ScriptLog: NewProductIDs128: 
+[0059.12] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0059.19] AuthEpicVerbose: Epic save data loaded
+[0059.19] AuthEpicVerbose: [GFx] Epic login changed. m_uiState:MainMenu bPromptParentalConsent:false bPromptToChoosePrimaryAccount:false bEpicSaveDataLoaded:true bPlatformLinked:true
+[0059.19] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0059.20] DevOnline: WebRequest_X_21 RECV: 304 
+[0059.20] DevOnline: WebRequest_X_23 RECV: 304 
+[0059.20] DevOnline: WebRequest_X_24 SEND: https://rl-cdn.psyonix.com/Legal/PC/PrivacyPolicy/RUS.txt
+[0059.21] DevOnline: WebRequest_X_25 SEND: https://rl-cdn.psyonix.com/Legal/PC/ToS/RUS.txt
+[0059.21] DevOnline: WebRequest_X_26 SEND: https://rl-cdn.psyonix.com/Legal/PC/SCT/RUS.txt
+[0059.21] DevOnline: WebRequest_X_27 SEND: https://rl-cdn.psyonix.com/Legal/PC/PaymentServices/RUS.txt
+[0059.24] DevOnline: WebRequest_X_22 RECV: 304 
+[0059.47] DevOnline: WebRequest_X_24 RECV: 304 
+[0059.47] DevOnline: WebRequest_X_25 RECV: 304 
+[0059.50] DevOnline: WebRequest_X_26 RECV: 304 
+[0059.52] DevOnline: WebRequest_X_27 RECV: 304 
+[0061.83] Matchmaking: All Regions Pinged: USE (0.1999),USC (0.2379),USW (0.2593),EU (0.1237),ASC (0.0639),ASM (0.1526),JPN (0.1921),ME (0.3203),OCE (0.2552),SAF (0.3243),SAM (0.3172),IND (0.3196)
+[0061.83] Log: FCacheExportTask(..\..\TAGame\Cache\RegionCache.cache) wrote 1159 bytes to memory
+[0083.37] DevOnline: PlayerDataStorage_WriteFile: Beginning to upload file. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData)
+[0083.39] Log: FSaveDataExportTask(0) wrote 226211 bytes to memory
+[0083.39] Log: SaveGameDataAsync game thread time: 3 ms
+[0083.43] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_1.save
+[0083.43] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save] Result:[1]
+[0084.56] DevOnline: PlayerDataStorage_WriteFile: File upload complete. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData) Success=(1)
+[0086.76] Online: TryToPlayOnline ControllerID=(-1)
+[0086.81] Online: HandlePrivilegeCheckFinished PrivilegeCheck.bHasRestriction=(False)
+[0086.81] Matchmaking: GetGameServerPingList RPC failed or MatchmakingSubregion feature flag is disabled, switching to legacy mode.
+[0086.81] Prime24121: StartSearch.PreferredRegions.Length 0
+[0086.81] Matchmaking: OnlineGameMatchmaking_X_0 OnlineGameMatchmaking_X -> PingRegions
+[0087.22] ScriptLog: RegionPinger_X_1 PingRegions ("16.163.140.156:7809","3.250.117.140:8871","13.214.153.36:8465","52.195.180.95:7867","54.196.10.32:8795","18.88.32.167:7921","52.64.182.5:7947","54.183.187.153:9147","15.228.30.76:8685","3.110.91.7:8385","15.185.227.41:8033","13.246.190.47:7733")
+[0089.27] Matchmaking: All Regions Pinged: ASC (0.1429),EU (0.2317),ASM (0.1973),JPN (0.2588),USE (0.2949),USC (0.2625),OCE (0.3376),USW (0.2694),SAM (0.3682),IND (0.3360),ME (0.3973),SAF (0.4030)
+[0089.27] Log: FCacheExportTask(..\..\TAGame\Cache\RegionCache.cache) wrote 1159 bytes to memory
+[0089.27] Matchmaking: OnlineGameMatchmaking_X_0 PingRegions -> Searching
+[0089.27] Prime24121: AddRecommendedServers.PreferredRegions.Length 1
+[0089.27] Prime24121: HandleRegionsPinged.PreferredRegions.Length 1
+[0089.27] Matchmaking: OnlineGameMatchmaking_X::RecordStart
+[0089.27] Matchmaking: Pre-divide PartyLeaderMMR: 8.3316
+[0089.27] Matchmaking: Post-divide PartyLeaderMMR: 8.3316
+[0089.27] Matchmaking: PartyLeaderTier=(0)
+[0089.27] Matchmaking: StartMatchmaking at 2025-03-02 08:53:46 in ASC for playlists 3 on game server 
+[0089.27] Matchmaking: Creating RPC_StartMatchmaking_X
+[0089.27] Matchmaking: PreferredRegions.Length=(1) PreferredPlaylists.Length=(1) Party.GetOrderedPartyMemberIDs().Length=(1)
+[0089.27] Matchmaking: SecondsSearching=(2) CurrentServerID=() bDisableCrossplay=(False) bIgnoreSkill=(False)
+[0089.71] Matchmaking: Matchmaking RPC succeeded.
+[0089.71] Matchmaking: EstimatedQueueTime=(44.0000)
+[0108.97] DevOnline: WebRequest_X_28 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0110.70] DevOnline: WebRequest_X_28 RECV: 204 
+[0146.03] Matchmaking: OnlineGameMatchmaking_X_0::Searching.Cancel()
+[0146.03] Matchmaking: OnlineGameMatchmaking_X_0 Searching -> None
+[0147.21] Online: TryToPlayOnline ControllerID=(-1)
+[0147.24] Online: HandlePrivilegeCheckFinished PrivilegeCheck.bHasRestriction=(False)
+[0147.24] Matchmaking: GetGameServerPingList RPC failed or MatchmakingSubregion feature flag is disabled, switching to legacy mode.
+[0147.24] Prime24121: StartSearch.PreferredRegions.Length 0
+[0147.24] Matchmaking: OnlineGameMatchmaking_X_0 OnlineGameMatchmaking_X -> PingRegions
+[0147.66] ScriptLog: RegionPinger_X_2 PingRegions ("16.163.140.156:8243","3.10.20.158:8441","18.138.238.102:7813","35.77.100.53:8569","3.95.59.183:9131","18.88.0.225:7909","3.25.227.180:8631","35.94.78.110:8391","15.228.133.216:8421","13.202.100.5:8293","157.175.80.7:8031","13.245.235.144:8283")
+[0149.36] Matchmaking: All Regions Pinged: ASC (0.1353),EU (0.1423),ASM (0.1483),JPN (0.1947),USE (0.3272),USC (0.2673),OCE (0.3434),USW (0.2826),SAM (0.3283),IND (0.3483),ME (0.3195),SAF (0.3598)
+[0149.36] Log: FCacheExportTask(..\..\TAGame\Cache\RegionCache.cache) wrote 1159 bytes to memory
+[0149.36] Matchmaking: OnlineGameMatchmaking_X_0 PingRegions -> Searching
+[0149.36] Prime24121: AddRecommendedServers.PreferredRegions.Length 1
+[0149.36] Prime24121: HandleRegionsPinged.PreferredRegions.Length 1
+[0149.37] Matchmaking: OnlineGameMatchmaking_X::RecordStart
+[0149.37] Matchmaking: Pre-divide PartyLeaderMMR: 8.3316
+[0149.37] Matchmaking: Post-divide PartyLeaderMMR: 8.3316
+[0149.37] Matchmaking: PartyLeaderTier=(0)
+[0149.37] Matchmaking: StartMatchmaking at 2025-03-02 08:54:47 in ASC for playlists 3 on game server 
+[0149.37] Matchmaking: Creating RPC_StartMatchmaking_X
+[0149.37] Matchmaking: PreferredRegions.Length=(1) PreferredPlaylists.Length=(1) Party.GetOrderedPartyMemberIDs().Length=(1)
+[0149.37] Matchmaking: SecondsSearching=(2) CurrentServerID=() bDisableCrossplay=(False) bIgnoreSkill=(False)
+[0149.78] Matchmaking: Matchmaking RPC succeeded.
+[0149.78] Matchmaking: EstimatedQueueTime=(44.0000)
+[0168.96] DevOnline: WebRequest_X_29 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0169.68] DevOnline: WebRequest_X_29 RECV: 204 
+[0186.35] DevOnline: PlayerDataStorage_WriteFile: Beginning to upload file. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData)
+[0186.49] Log: FSaveDataExportTask(0) wrote 226209 bytes to memory
+[0186.49] Log: SaveGameDataAsync game thread time: 2 ms
+[0186.52] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_2.save
+[0186.52] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_1.save] Result:[1]
+[0186.53] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0186.54] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0186.60] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0186.60] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0186.82] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0186.82] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0187.72] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0187.72] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0189.01] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0189.01] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0189.83] DevOnline: PlayerDataStorage_WriteFile: File upload complete. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData) Success=(1)
+[0190.39] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0190.39] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0190.62] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0190.62] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0192.19] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0192.19] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0192.53] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0192.53] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0194.03] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0194.03] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0194.19] Log: FSaveDataExportTask(0) wrote 226372 bytes to memory
+[0194.19] Log: SaveGameDataAsync game thread time: 3 ms
+[0194.23] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save
+[0194.23] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_2.save] Result:[1]
+[0194.32] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0194.32] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0194.96] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0194.96] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0195.42] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0195.42] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0196.00] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0196.00] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0198.77] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0198.77] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0199.09] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0199.09] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0200.99] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0200.99] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0202.77] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0202.77] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0203.66] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0203.66] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0207.24] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0207.24] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0208.51] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0208.51] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0209.41] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0209.41] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0209.55] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0209.55] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0211.26] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0211.26] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0228.95] DevOnline: WebRequest_X_30 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0229.39] DevOnline: WebRequest_X_30 RECV: 204 
+[0249.77] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0249.77] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0250.07] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0250.07] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0250.47] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0250.47] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0251.53] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0251.53] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0251.96] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0251.96] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0252.25] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0252.25] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0253.03] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0253.03] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0255.63] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0255.63] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0255.94] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0255.94] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0257.43] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0257.43] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0257.95] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0257.95] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0258.23] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0258.23] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0262.52] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0262.52] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0262.86] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0262.86] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0264.06] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0264.06] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0264.42] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0264.42] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0264.76] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0264.76] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0265.37] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0265.37] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0266.59] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0266.59] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0267.92] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0267.92] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0268.28] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0268.28] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0268.94] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0268.94] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0269.25] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_0 failed to find target event: HideIntroBallForGoalExplosion
+[0269.25] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_0 failed to find target event: HideIntroBallForGoalExplosion
+[0272.58] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0272.58] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0272.92] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0272.92] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0274.34] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0274.34] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0275.73] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0275.73] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0276.81] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0276.81] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0278.06] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 ReserveConnection ReservationID=(79C9C64F32C24E23826957DB7273DC13) ConnectionID=(eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJqdGkiOiIzYTIyYTUzNGJhZGE0YmJhOGE0NjljYWQ2NmY2YjdjNyIsImlzcyI6IlBzeU5ldCIsInBsYXllcl9pZCI6IkVwaWN8NmM3NmM0MDg1NjEwNDM4M2IyMjE1ZGNjM2U0ZGM0Yjl8MCIsInNlcnZlcl9uYW1lIjoiQVNDMTAwLUFmdGVyYnVybjMiLCJpYXQiOjE3NDA5MDU4MTUsIm5iZiI6MTc0MDkwNTgxNSwiZXhwIjoxNzQwOTIwMjE1fQ.sc1F8pvo3QEoowGJyLm55W4EG1O2XDm89FDX1U29Knms2W0ATExMcAad47_IUDjrz-08871p88kNF-ZBeaEqzg)
+[0278.06] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 ClientHandleMessage Message.MessageType=(ClientReservationMessage_X) Message.ReservationID=(79C9C64F32C24E23826957DB7273DC13)
+[0278.06] CheckReservation: Received game server from notification (v3) Message.Reservation=((ServerName="ASC100-Afterburn3",Playlist=3,Region="ASC",ReservationID="79C9C64F32C24E23826957DB7273DC13",DSRToken="eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJqdGkiOiIzYTIyYTUzNGJhZGE0YmJhOGE0NjljYWQ2NmY2YjdjNyIsImlzcyI6IlBzeU5ldCIsInBsYXllcl9pZCI6IkVwaWN8NmM3NmM0MDg1NjEwNDM4M2IyMjE1ZGNjM2U0ZGM0Yjl8MCIsInNlcnZlcl9uYW1lIjoiQVNDMTAwLUFmdGVyYnVybjMiLCJpYXQiOjE3NDA5MDU4MTUsIm5iZiI6MTc0MDkwNTgxNSwiZXhwIjoxNzQwOTIwMjE1fQ.sc1F8pvo3QEoowGJyLm55W4EG1O2XDm89FDX1U29Knms2W0ATExMcAad47_IUDjrz-08871p88kNF-ZBeaEqzg",JoinName="FKOADIPZL58A058C",JoinPassword="UAJ2USV4VXDJUOBZ"))
+[0278.06] JoinGame: StartJoin Reservation=((ServerName="ASC100-Afterburn3",Playlist=3,Region="ASC",ReservationID="79C9C64F32C24E23826957DB7273DC13",DSRToken="eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJqdGkiOiIzYTIyYTUzNGJhZGE0YmJhOGE0NjljYWQ2NmY2YjdjNyIsImlzcyI6IlBzeU5ldCIsInBsYXllcl9pZCI6IkVwaWN8NmM3NmM0MDg1NjEwNDM4M2IyMjE1ZGNjM2U0ZGM0Yjl8MCIsInNlcnZlcl9uYW1lIjoiQVNDMTAwLUFmdGVyYnVybjMiLCJpYXQiOjE3NDA5MDU4MTUsIm5iZiI6MTc0MDkwNTgxNSwiZXhwIjoxNzQwOTIwMjE1fQ.sc1F8pvo3QEoowGJyLm55W4EG1O2XDm89FDX1U29Knms2W0ATExMcAad47_IUDjrz-08871p88kNF-ZBeaEqzg",JoinName="FKOADIPZL58A058C",JoinPassword="UAJ2USV4VXDJUOBZ")) JoinSettings=((PlaylistId=3))
+[0278.06] JoinGame: GotoJoinGameState OnlineGameJoinGame_TA -> VerifyPrivileges
+[0278.06] Online: TryToPlayOnline ControllerID=(-1)
+[0278.06] Matchmaking: OnlineGameMatchmaking_X_0 Searching -> Joining
+[0278.08] Online: HandlePrivilegeCheckFinished PrivilegeCheck.bHasRestriction=(False)
+[0278.08] JoinGame: GotoJoinGameState VerifyPrivileges -> ReservingServerForMatchmaking
+[0278.08] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 SendMessageToServer Message=(AddReservationMessagePublic_X_0)
+[0278.08] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=DSR/ClientMessage 
+[0278.84] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 ClientHandleMessage Message.MessageType=(ReservationsReadyMessage_X) Message.ReservationID=(79C9C64F32C24E23826957DB7273DC13)
+[0278.86] DevNet: Add Network Encryption {PlayerID=Epic|6c76c40856104383b2215dcc3e4dc4b9|0 Key={Key=691737C211FC5D7E57B5192A529C1E9EAA8A4D0BFD91224C73A145A39DB0079C IV=49C5CEB6DCC3654C04178AD396C6BEC5 HMAC=5D56AF7882FD5C66C7CB8BA5E486DF37E502202158E4E2C7F30616D6279B84DD Session=12D326D9D209AEDA04504AFEC25D93DA}}
+[0278.86] Party: HandleServerReserved (Reservation=(ServerName="ASC100-Afterburn3",Playlist=3,Region="ASC",ReservationID="79C9C64F32C24E23826957DB7273DC13",DSRToken="eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJqdGkiOiIzYTIyYTUzNGJhZGE0YmJhOGE0NjljYWQ2NmY2YjdjNyIsImlzcyI6IlBzeU5ldCIsInBsYXllcl9pZCI6IkVwaWN8NmM3NmM0MDg1NjEwNDM4M2IyMjE1ZGNjM2U0ZGM0Yjl8MCIsInNlcnZlcl9uYW1lIjoiQVNDMTAwLUFmdGVyYnVybjMiLCJpYXQiOjE3NDA5MDU4MTUsIm5iZiI6MTc0MDkwNTgxNSwiZXhwIjoxNzQwOTIwMjE1fQ.sc1F8pvo3QEoowGJyLm55W4EG1O2XDm89FDX1U29Knms2W0ATExMcAad47_IUDjrz-08871p88kNF-ZBeaEqzg",JoinName="FKOADIPZL58A058C",JoinPassword="UAJ2USV4VXDJUOBZ"),PingURL="16.163.140.156:8181",GameURL="16.163.140.156:8180",JoinCredentials="FKOADIPZL58A058C:UAJ2USV4VXDJUOBZ")
+[0278.86] JoinGame: GotoJoinGameState ReservingServerForMatchmaking -> JoinCountdown
+[0278.86] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 SendMessageToServer Message=(PingMessage_X_0)
+[0278.87] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=DSR/ClientMessage 
+[0278.87] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 ClientHandleMessage Message.MessageType=(ReservationsReadyMessage_X) Message.ReservationID=(79C9C64F32C24E23826957DB7273DC13)
+[0278.91] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=DSR/ClientMessage 
+[0279.41] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0279.41] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0280.11] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 ClientHandleMessage Message.MessageType=(PingMessage_X) Message.ReservationID=(79C9C64F32C24E23826957DB7273DC13)
+[0280.42] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=DSR/ClientMessage 
+[0280.91] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0280.91] Warning: SeqAct_ActivateRemoteEvent menu_main_p.TheWorld:PersistentLevel.Main_Sequence.SeqAct_ActivateRemoteEvent_1 failed to find target event: UnhideIntroBallForGoalExplosion
+[0281.86] JoinGame: GotoJoinGameState JoinCountdown -> OpeningLoadingScreen
+[0281.88] RankedReconnect: OnlineGameJoinGame_TA_0::OpeningLoadingScreen.BeginState()
+[0281.88] RankedReconnect: LocalPlayer_TA_0.UpdateRankedReconnect() Standard False 6 False
+[0281.88] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[0281.89] DevNet: Browse: JoinGameTransition?game=TAGame.GameInfo_Transition_TA
+[0281.89] Log: Flushing async loaders.
+[0281.89] Log: Flushed async loaders.
+[0282.11] DevOnline: PlayerDataStorage_WriteFile: Beginning to upload file. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData)
+[0282.11] Log: FSaveDataExportTask(0) wrote 226466 bytes to memory
+[0282.11] Log: SaveGameDataAsync game thread time: 4 ms
+[0282.15] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_1.save
+[0282.15] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save] Result:[1]
+[0282.20] Log: LoadMap: JoinGameTransition?game=TAGame.GameInfo_Transition_TA
+[0282.28] DevOnline: PsyNet Flush Start TimeoutSeconds=0.250000
+[0282.55] DevOnline: PsyNet Flush End
+[0282.68] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GameInfo_Transition_SF.upk
+[0282.69] Log: Game class is 'GameInfo_Transition_TA'
+[0282.71] Log: Bringing World JoinGameTransition.TheWorld up for play (0) at 2025.03.02-13.56.58
+[0282.71] Log: Bringing up level for play took: 0.017530
+[0282.71] JoinGame: GotoJoinGameState OpeningLoadingScreen -> JoiningNewServer
+[0282.71] DevNet: SetProgress, MessageType=1, Title=, Message=@>872>48BAO A>548=5=85...
+[0282.71] Log: ########### Finished loading level: 0.512942 seconds
+[0282.71] DevNet: Browse: 16.163.140.156:8180/MENU_Main_p?Name=islom709
+[0282.72] DevNet: Game client on port 8180, rate 15000
+[0282.72] NetComeGo: TcpipConnection_0 16.163.140.156:8180 using encryption {Key=691737C211FC5D7E57B5192A529C1E9EAA8A4D0BFD91224C73A145A39DB0079C IV=49C5CEB6DCC3654C04178AD396C6BEC5 HMAC=5D56AF7882FD5C66C7CB8BA5E486DF37E502202158E4E2C7F30616D6279B84DD Session=12D326D9D209AEDA04504AFEC25D93DA}
+[0282.72] NetComeGo: SEND first packet Length=80 CRC=1884478499
+[0282.96] NetComeGo: TcpipConnection_0 RECV first packet IP=16.163.140.156:8180 Length=15 CRC=-819115239 HandshakeStatus=0 bUseSessionUID=1 InSessionUID=(0 0 0) SessionUID=(0 0 0)
+[0282.96] NetComeGo: Client set SessionUID to: 157 181 184
+[0283.94] DevNet: Welcomed by server (Level: EuroStadium_Night_P, Game: TAGame.GameInfo_Soccar_TA, GameTags: )
+[0283.96] Log: FSaveDataExportTask(0) wrote 226466 bytes to memory
+[0283.96] Log: SaveGameDataAsync game thread time: 3 ms
+[0283.97] Log: Flushing async loaders.
+[0283.99] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_2.save
+[0283.99] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_1.save] Result:[1]
+[0283.99] Log: Flushed async loaders.
+[0283.99] Log: LoadMap: 16.163.140.156:8180/EuroStadium_Night_P?Name=islom709?game=TAGame.GameInfo_Soccar_TA
+[0284.02] DevOnline: PsyNet Flush Start TimeoutSeconds=0.250000
+[0284.28] DevOnline: PsyNet Flush End
+[0284.31] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GameInfo_Soccar_SF.upk
+[0284.65] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFxSounds_XP_SF.upk
+[0284.70] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFx_XPProgressMenu_SF.upk
+[0284.80] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_EndGameMenu_SF.upk
+[0284.86] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_WinnerMenu_SF.upk
+[0284.92] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MidGameScoreboard_SF.upk
+[0284.94] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MidGameMenu_SF.upk
+[0284.99] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_HudMatchInfo_SF.upk
+[0285.04] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_Hud_SF.upk
+[0285.66] Log: Octree Warning (AddPrimitive): StaticMeshActor_SMC_18 (Owner: EuroStadium_Night_P.TheWorld:PersistentLevel.MeshCollector1) Outside World.
+[0285.67] Log: Octree Warning (AddPrimitive): StaticMeshActor_SMC_722 (Owner: EuroStadium_Night_P.TheWorld:PersistentLevel.MeshCollector1) Outside World.
+[0287.19] Log: Bringing World EuroStadium_Night_P.TheWorld up for play (0) at 2025.03.02-13.57.02
+[0287.19] Log: Bringing up level for play took: 1.529572
+[0287.56] JoinGame: OnJoinGameComplete bSuccess=(True) FailReason=()
+[0287.56] JoinGame: GotoJoinGameState JoiningNewServer -> None
+[0287.56] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 Close
+[0287.56] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 CloseConnection Connection.ConnectionID=(eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJqdGkiOiIzYTIyYTUzNGJhZGE0YmJhOGE0NjljYWQ2NmY2YjdjNyIsImlzcyI6IlBzeU5ldCIsInBsYXllcl9pZCI6IkVwaWN8NmM3NmM0MDg1NjEwNDM4M2IyMjE1ZGNjM2U0ZGM0Yjl8MCIsInNlcnZlcl9uYW1lIjoiQVNDMTAwLUFmdGVyYnVybjMiLCJpYXQiOjE3NDA5MDU4MTUsIm5iZiI6MTc0MDkwNTgxNSwiZXhwIjoxNzQwOTIwMjE1fQ.sc1F8pvo3QEoowGJyLm55W4EG1O2XDm89FDX1U29Knms2W0ATExMcAad47_IUDjrz-08871p88kNF-ZBeaEqzg)
+[0287.56] Matchmaking: OnlineGameMatchmaking_X_0 Joining -> None
+[0287.59] Log: ########### Finished loading level: 3.606447 seconds
+[0288.36] ScriptLog: Client InputRate=60
+[0288.36] DevNet: PlayerController_TA_1 setplayer LocalPlayer_TA_0
+[0288.37] PsyNetStaticData: UpdateCacheTimerEnabled CacheTimer.bEnabled=(False)
+[0288.37] MatchBroadcast: Init bBroadcastMatch=(False) MatchLog=(None)
+[0288.38] ScriptLog: MatchGUID: 460C9D7E11EFF7449C448A87FB07660C
+[0288.40] ScriptLog: Uncached PlatformId for Epic|6c76c40856104383b2215dcc3e4dc4b9|0
+[0288.77] LTM: SettingsType=(CustomMatchSettingsType_PrivateMatch)
+[0288.95] Log: Flushing async loaders.
+[0288.98] Log: Flushed async loaders.
+[0289.06] DevOnline: PlayerDataStorage_WriteFile: File upload complete. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData) Success=(1)
+[0289.83] NetworkInputBuffer: Hitch detected! 224.8230ms
+[0290.36] NetworkInputBuffer: Hitch detected! 219.5129ms
+[0290.58] NetworkInputBuffer: Hitch detected! 100.8301ms
+[0290.99] EOSVoice: Received full credentials from the server.
+[0290.99] EOSVoice: Joining room 460C9D7E11EFF7449C448A87FB07660C-0
+[0291.06] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=VoiceChat/MatchToken 
+[0291.54] NetworkInputBuffer: Hitch detected! 119.4763ms
+[0292.88] EOSVoice: SetPlayerMuteStatus for player 6c76c40856104383b2215dcc3e4dc4b9 in room 460C9D7E11EFF7449C448A87FB07660C-0 to False
+[0293.00] NetworkInputBuffer: Hitch detected! 120.3308ms
+[0293.36] NetworkInputBuffer: Hitch detected! 120.8496ms
+[0293.36] DevOnline: WebRequest_X_31 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0293.67] DevOnline: WebRequest_X_31 RECV: 204 
+[0294.23] Log: UTimersComponent_X::SetTimerInternal called with invalid Callback (UpdateNextProductData)
+[0294.23] ScriptWarning: ScriptWarning, Dynamic array Filter: Failed to find filter function '__GFxData_Products_TA__GetAttributesWithAdditionalAssets_0x1' in object 'GFxData_Products_TA_0'
+	GFxData_Products_TA Transient.GFxData_Products_TA_0
+	Function TAGame.GFxData_Products_TA:GetAttributesWithAdditionalAssets:00DA
+Script call stack:
+	Function TAGame.__GFxData_Products_TA__StartLoadingProduct_0x1:__GFxData_Products_TA__StartLoadingProduct_0x2
+	Function TAGame.GFxData_Products_TA:HandleThumbnailLoaded
+	Function TAGame.GFxData_Products_TA:LoadAdditionalProductReferences
+	Function TAGame.GFxData_Products_TA:GetAttributesWithAdditionalAssets
+
+[0294.37] Log: UTimersComponent_X::SetTimerInternal called with invalid Callback (UpdateNextProductData)
+[0294.52] Log: UTimersComponent_X::SetTimerInternal called with invalid Callback (UpdateNextProductData)
+[0294.67] Log: UTimersComponent_X::SetTimerInternal called with invalid Callback (UpdateNextProductData)
+[0294.83] Log: UTimersComponent_X::SetTimerInternal called with invalid Callback (UpdateNextProductData)
+[0304.96] EOSGameClips: EOSGameClips: Currently recording: false
+[0325.56] DevNet: Bad connection: IP=16.163.140.156:8180 Name=islom709 State=3 Ping=0.171692 ReceiveTime=0.236099 AckTime=0.265541
+[0340.69] EOSGameClips: EOSGameClips: Currently recording: false
+[0351.15] NetworkInputBuffer: Hitch detected! 291.2292ms
+[0351.58] NetworkInputBuffer: Hitch detected! 197.9065ms
+[0353.31] DevOnline: WebRequest_X_32 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0353.63] DevOnline: WebRequest_X_32 RECV: 204 
+[0362.54] DevOnline: RemoteUserDataReplicated Name: PRI_TA_7 Role: 1 RemoteRole: 3
+[0365.51] Spawn: ReplicatedRespawnTicket_TA_0 Destroyed
+[0365.83] NetworkInputBuffer: Hitch detected! 167.6941ms
+[0366.08] NetworkInputBuffer: Hitch detected! 252.3499ms
+[0366.69] NetworkInputBuffer: Hitch detected! 163.5437ms
+[0366.96] NetworkInputBuffer: Hitch detected! 121.7651ms
+[0402.47] EOSGameClips: EOSGameClips: Currently recording: false
+[0413.33] DevOnline: WebRequest_X_33 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0413.51] DevOnline: WebRequest_X_34 SEND: https://rl-cdn.psyonix.com/Blog/Images/RL_U54_S18_newspanel_Cinematic_Teaser_1920x1080
+[0413.77] DevOnline: WebRequest_X_33 RECV: 204 
+[0414.39] DevOnline: WebRequest_X_34 RECV: 304 
+[0415.87] NetworkInputBuffer: Hitch detected! 838.3484ms
+[0415.88] Log: FSaveDataExportTask(0) wrote 226344 bytes to memory
+[0415.88] Log: SaveGameDataAsync game thread time: 8 ms
+[0415.98] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save
+[0415.98] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_2.save] Result:[1]
+[0423.75] NetworkInputBuffer: Hitch detected! 348.9685ms
+[0423.89] NetworkInputBuffer: Hitch detected! 106.0486ms
+[0424.33] NetworkInputBuffer: Hitch detected! 114.9597ms
+[0425.92] NetworkInputBuffer: Hitch detected! 122.9858ms
+[0426.02] NetworkInputBuffer: Hitch detected! 102.0203ms
+[0426.37] NetworkInputBuffer: Hitch detected! 155.0293ms
+[0426.51] NetworkInputBuffer: Hitch detected! 141.5100ms
+[0442.56] NetworkInputBuffer: Hitch detected! 679.0466ms
+[0449.42] NetworkInputBuffer: Hitch detected! 295.0439ms
+[0449.53] EOSGameClips: EOSGameClips: Currently recording: false
+[0449.88] NetworkInputBuffer: Hitch detected! 104.7363ms
+[0462.56] NetworkInputBuffer: Hitch detected! 622.3145ms
+[0465.39] NetworkInputBuffer: Hitch detected! 323.7915ms
+[0466.16] NetworkInputBuffer: Hitch detected! 111.0840ms
+[0467.39] NetworkInputBuffer: Hitch detected! 100.2808ms
+[0474.27] DevOnline: WebRequest_X_35 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0474.79] DevOnline: WebRequest_X_35 RECV: 204 
+[0534.26] DevOnline: WebRequest_X_36 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0534.59] DevOnline: WebRequest_X_36 RECV: 204 
+[0548.03] DevNet: Bad connection: IP=16.163.140.156:8180 Name=islom709 State=3 Ping=0.470036 ReceiveTime=0.000000 AckTime=0.000000
+[0568.95] EOSGameClips: EOSGameClips: Currently recording: false
+[0569.77] NetworkInputBuffer: Hitch detected! 492.3706ms
+[0572.69] NetworkInputBuffer: Hitch detected! 340.7593ms
+[0573.43] NetworkInputBuffer: Hitch detected! 207.7637ms
+[0594.35] DevOnline: WebRequest_X_37 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0594.70] DevOnline: WebRequest_X_37 RECV: 204 
+[0610.56] DevOnline: EOSSDK-LogEOSRTC: [Core] LibRtc::FAudioChannelManager::PopFrame. Unknown conference or no incoming audio channel
+[0610.56] DevOnline: EOSSDK-LogEOSRTC: RTCAudio Audio Pop failed. Play buffer is filled with silence. ResultCode=[4008] LocalProductUserId=[6c7...4b9] RoomName=[460C9D7E11EFF7449C448A87FB07660C-0]
+[0610.56] DevOnline: EOSSDK-LogEOSRTC: [Core] LibRtc::FAudioChannelManager::PopFrame. Unknown conference or no incoming audio channel
+[0610.56] DevOnline: EOSSDK-LogEOSRTC: RTCAudio Audio Pop failed. Play buffer is filled with silence. ResultCode=[4008] LocalProductUserId=[6c7...4b9] RoomName=[460C9D7E11EFF7449C448A87FB07660C-0]
+[0610.56] DevOnline: EOSSDK-LogEOSRTC: [Core] LibRtc::FAudioChannelManager::PopFrame. Unknown conference or no incoming audio channel
+[0610.56] DevOnline: EOSSDK-LogEOSRTC: RTCAudio Audio Pop failed. Play buffer is filled with silence. ResultCode=[4008] LocalProductUserId=[6c7...4b9] RoomName=[460C9D7E11EFF7449C448A87FB07660C-0]
+[0610.59] DevOnline: EOSSDK-LogEOSRTC: [Core] LibRtc::FAudioChannelManager::PopFrame. Unknown conference or no incoming audio channel
+[0610.59] DevOnline: EOSSDK-LogEOSRTC: RTCAudio Audio Pop failed. Play buffer is filled with silence. ResultCode=[4008] LocalProductUserId=[6c7...4b9] RoomName=[460C9D7E11EFF7449C448A87FB07660C-0]
+[0610.59] DevOnline: EOSSDK-LogEOSRTC: [Core] LibRtc::FAudioChannelManager::PopFrame. Unknown conference or no incoming audio channel
+[0610.59] DevOnline: EOSSDK-LogEOSRTC: RTCAudio Audio Pop failed. Play buffer is filled with silence. ResultCode=[4008] LocalProductUserId=[6c7...4b9] RoomName=[460C9D7E11EFF7449C448A87FB07660C-0]
+[0610.59] DevOnline: EOSSDK-LogEOSRTC: [Core] LibRtc::FAudioChannelManager::PopFrame. Unknown conference or no incoming audio channel
+[0610.59] DevOnline: EOSSDK-LogEOSRTC: RTCAudio Audio Pop failed. Play buffer is filled with silence. ResultCode=[4008] LocalProductUserId=[6c7...4b9] RoomName=[460C9D7E11EFF7449C448A87FB07660C-0]
+[0610.59] DevOnline: EOSSDK-LogEOSRTC: [Core] LibRtc::FAudioChannelManager::PopFrame. Unknown conference or no incoming audio channel
+[0610.59] DevOnline: EOSSDK-LogEOSRTC: RTCAudio Audio Pop failed. Play buffer is filled with silence. ResultCode=[4008] LocalProductUserId=[6c7...4b9] RoomName=[460C9D7E11EFF7449C448A87FB07660C-0]
+[0616.89] EOSGameClips: EOSGameClips: Currently recording: false
+[0641.44] NetworkInputBuffer: Hitch detected! 104.9805ms
+[0654.36] DevOnline: WebRequest_X_38 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0654.59] DevOnline: WebRequest_X_38 RECV: 204 
+[0685.03] EOSGameClips: EOSGameClips: Currently recording: false
+[0714.36] DevOnline: WebRequest_X_39 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0714.71] DevOnline: WebRequest_X_39 RECV: 204 
+[0719.51] EOSGameClips: EOSGameClips: Currently recording: false
+[0726.74] DevNet: Bad connection: IP=16.163.140.156:8180 Name=islom709 State=3 Ping=0.192581 ReceiveTime=0.322357 AckTime=0.322357
+[0759.79] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[0760.14] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=Challenges/PlayerProgress 
+[0760.21] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=Challenges/PlayerProgress 
+[0760.23] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=Challenges/PlayerProgress 
+[0760.26] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=Reward/RewardResult 
+[0762.80] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[0767.81] PsyNetStaticData: HandleCacheExpired
+[0767.81] PsyNetStaticData: UpdateCacheTimerEnabled CacheTimer.bEnabled=(True)
+[0767.81] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[0767.88] Online: TryToPlayOnline ControllerID=(-1)
+[0767.89] Online: HandlePrivilegeCheckFinished PrivilegeCheck.bHasRestriction=(False)
+[0767.89] Online: HandlePrivilegeCheck PrivilegeCheck.bHasRestriction=(False)
+[0767.90] DevOnline: WebRequest_X_40 SEND: https://config.psynet.gg/v2/Config/BattleCars/935140641/Prod/Epic/RUS/
+[0768.04] NetworkInputBuffer: Hitch detected! 151.9775ms
+[0768.53] Log: FSaveDataExportTask(0) wrote 227150 bytes to memory
+[0768.53] Log: SaveGameDataAsync game thread time: 3 ms
+[0768.57] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_1.save
+[0768.57] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save] Result:[1]
+[0768.75] DevOnline: WebRequest_X_40 RECV: 304 
+[0774.34] DevOnline: WebRequest_X_41 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0774.83] DevOnline: WebRequest_X_41 RECV: 204 
+[0781.95] NetworkInputBuffer: Hitch detected! 554.5654ms
+[0785.03] ScriptLog: MatchGUID: 7924D3CE11EFF74556618A87B3C35066
+[0785.04] DevNet: Browse: 16.163.140.156:8180/NeoTokyo_Arcade_P?Name=islom709?Game=TAGame.GameInfo_Soccar_TA?playtest?listen?Public
+[0785.04] NetComeGo: Close TcpipConnection_0 16.163.140.156:8180 02/03/2025 14:05:20 'Browse'
+[0785.04] NetComeGo: TcpipConnection_0 Control channel closed, reason=Browse
+[0785.04] Exit: TcpNetDriver_0 shut down
+[0785.04] DevNet: Game client on port 8180, rate 15000
+[0785.04] NetComeGo: TcpipConnection_1 16.163.140.156:8180 using encryption {Key=691737C211FC5D7E57B5192A529C1E9EAA8A4D0BFD91224C73A145A39DB0079C IV=49C5CEB6DCC3654C04178AD396C6BEC5 HMAC=5D56AF7882FD5C66C7CB8BA5E486DF37E502202158E4E2C7F30616D6279B84DD Session=12D326D9D209AEDA04504AFEC25D93DA}
+[0785.04] NetComeGo: SEND first packet Length=80 CRC=374319673
+[0787.92] NetComeGo: TcpipConnection_1 RECV first packet IP=16.163.140.156:8180 Length=9 CRC=1020899432 HandshakeStatus=0 bUseSessionUID=1 InSessionUID=(0 0 0) SessionUID=(0 0 0)
+[0788.24] NetComeGo: Client set SessionUID to: 128 68 12
+[0788.95] DevNet: Welcomed by server (Level: NeoTokyo_Arcade_P, Game: TAGame.GameInfo_Soccar_TA, GameTags: )
+[0789.13] Log: Flushing async loaders.
+[0789.14] Log: Flushed async loaders.
+[0789.14] Log: LoadMap: 16.163.140.156:8180/NeoTokyo_Arcade_P?Name=islom709?playtest?listen?Public?game=TAGame.GameInfo_Soccar_TA
+[0789.14] Spawn: IdleWarning_TA_0 Destroyed
+[0789.14] Spawn: IdleWarning_TA_1 Destroyed
+[0789.22] DevOnline: PsyNet Flush Start TimeoutSeconds=0.250000
+[0789.47] DevOnline: PsyNet Flush End
+[0789.54] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GameInfo_Soccar_SF.upk
+[0789.77] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFxSounds_XP_SF.upk
+[0789.78] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFx_XPProgressMenu_SF.upk
+[0789.85] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_EndGameMenu_SF.upk
+[0789.90] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_WinnerMenu_SF.upk
+[0789.93] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MidGameScoreboard_SF.upk
+[0789.94] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MidGameMenu_SF.upk
+[0789.98] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_HudMatchInfo_SF.upk
+[0790.04] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_Hud_SF.upk
+[0791.07] Warning: Warning, Material SET_Space01.General.Glow01_Red missing bUsedWithStaticLighting=True!
+[0791.07] Warning: Warning, Material body_tomahawk.Base_Plastic missing bUsedWithStaticLighting=True!
+[0791.07] Warning: Warning, Material Street_Assets00.Materials.Street_FogRing_Mat missing bUsedWithStaticLighting=True!
+[0791.07] Warning: Warning, Material body_tomahawk.Base_Plastic missing bUsedWithStaticLighting=True!
+[0791.74] Log: Bringing World NeoTokyo_Arcade_P.TheWorld up for play (0) at 2025.03.02-14.05.27
+[0791.75] ScriptWarning: ScriptWarning, Accessed None 'StaticMesh'
+	InMapScoreboard_TA NeoTokyo_Arcade_P.TheWorld:PersistentLevel.InMapScoreboard_TA_0
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh:0050
+Script call stack:
+	Function TAGame.InMapScoreboard_TA:PostBeginPlay
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh
+
+[0791.75] ScriptWarning: ScriptWarning, Accessed None 'StaticMesh'
+	InMapScoreboard_TA NeoTokyo_Arcade_P.TheWorld:PersistentLevel.InMapScoreboard_TA_1
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh:0050
+Script call stack:
+	Function TAGame.InMapScoreboard_TA:PostBeginPlay
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh
+
+[0791.75] Log: Bringing up level for play took: 0.682441
+[0792.17] Log: ########### Finished loading level: 3.030756 seconds
+[0792.78] ScriptLog: Client InputRate=60
+[0792.78] DevNet: PlayerController_TA_3 setplayer LocalPlayer_TA_0
+[0792.78] PsyNetStaticData: UpdateCacheTimerEnabled CacheTimer.bEnabled=(False)
+[0792.78] MatchBroadcast: Init bBroadcastMatch=(False) MatchLog=(None)
+[0792.78] ScriptLog: MatchGUID: 7924D3CE11EFF74556618A87B3C35066
+[0792.78] ScriptLog: Uncached PlatformId for Epic|6c76c40856104383b2215dcc3e4dc4b9|0
+[0792.90] DevOnline: Voice - Left voice room: 460C9D7E11EFF7449C448A87FB07660C-0
+[0792.97] LTM: SettingsType=(CustomMatchSettingsType_PrivateMatch)
+[0794.02] EOSVoice: Received full credentials from the server.
+[0794.02] EOSVoice: Joining room 7924D3CE11EFF74556618A87B3C35066-0
+[0794.03] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=VoiceChat/MatchToken 
+[0796.42] EOSVoice: SetPlayerMuteStatus for player 6c76c40856104383b2215dcc3e4dc4b9 in room 7924D3CE11EFF74556618A87B3C35066-0 to False
+[0807.73] NetworkInputBuffer: Hitch detected! 115.4785ms
+[0808.43] NetworkInputBuffer: Hitch detected! 416.1377ms
+[0808.88] NetworkInputBuffer: Hitch detected! 137.2070ms
+[0809.12] NetworkInputBuffer: Hitch detected! 215.7593ms
+[0810.09] NetworkInputBuffer: Hitch detected! 761.9629ms
+[0817.79] NetworkInputBuffer: Hitch detected! 294.4946ms
+[0818.58] NetworkInputBuffer: Hitch detected! 114.1968ms
+[0837.88] DevOnline: WebRequest_X_42 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0838.10] DevOnline: WebRequest_X_42 RECV: 204 
+[0864.86] DevNet: Bad connection: IP=16.163.140.156:8180 Name=islom709 State=3 Ping=0.230164 ReceiveTime=0.000000 AckTime=0.253075
+[0881.08] DevNet: Bad connection: IP=16.163.140.156:8180 Name=islom709 State=3 Ping=0.156738 ReceiveTime=0.000000 AckTime=0.743576
+[0882.09] DevNet: Bad connection: IP=16.163.140.156:8180 Name=islom709 State=3 Ping=0.537449 ReceiveTime=0.000000 AckTime=0.000000
+[0897.87] DevOnline: WebRequest_X_43 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0898.26] DevOnline: WebRequest_X_43 RECV: 204 
+[0957.90] DevOnline: WebRequest_X_44 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[0958.30] DevOnline: WebRequest_X_44 RECV: 204 
+[0974.54] EOSGameClips: EOSGameClips: Currently recording: false
+[0998.33] NetworkInputBuffer: Hitch detected! 578.4302ms
+[1014.87] NetworkInputBuffer: Hitch detected! 319.3970ms
+[1015.63] NetworkInputBuffer: Hitch detected! 115.4175ms
+[1018.06] DevOnline: WebRequest_X_45 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1018.39] DevOnline: WebRequest_X_45 RECV: 204 
+[1024.61] EOSGameClips: EOSGameClips: Currently recording: false
+[1078.06] DevOnline: WebRequest_X_46 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1078.38] DevOnline: WebRequest_X_46 RECV: 204 
+[1113.74] EOSGameClips: EOSGameClips: Currently recording: false
+[1138.08] DevOnline: WebRequest_X_47 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1138.38] DevOnline: WebRequest_X_47 RECV: 204 
+[1145.43] NetworkInputBuffer: Hitch detected! 667.7246ms
+[1147.64] NetworkInputBuffer: Hitch detected! 312.3779ms
+[1149.33] EOSGameClips: EOSGameClips: Currently recording: false
+[1150.31] NetworkInputBuffer: Hitch detected! 801.3916ms
+[1150.41] NetworkInputBuffer: Hitch detected! 103.6377ms
+[1153.77] NetworkInputBuffer: Hitch detected! 356.6895ms
+[1154.39] NetworkInputBuffer: Hitch detected! 106.4453ms
+[1183.82] EOSGameClips: EOSGameClips: Currently recording: false
+[1198.74] DevOnline: WebRequest_X_48 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1199.03] DevOnline: WebRequest_X_48 RECV: 204 
+[1214.60] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[1214.70] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=Challenges/PlayerProgress 
+[1214.78] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=Challenges/PlayerProgress 
+[1214.83] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=Reward/RewardResult 
+[1217.52] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[1218.24] DevOnline: PlayerDataStorage_WriteFile: Beginning to upload file. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData)
+[1220.29] DevOnline: PlayerDataStorage_WriteFile: File upload complete. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData) Success=(1)
+[1222.44] PsyNetStaticData: HandleCacheExpired
+[1222.44] PsyNetStaticData: UpdateCacheTimerEnabled CacheTimer.bEnabled=(True)
+[1222.44] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[1222.45] DevOnline: WebRequest_X_49 SEND: https://config.psynet.gg/v2/Config/BattleCars/935140641/Prod/Epic/RUS/
+[1222.52] Online: TryToPlayOnline ControllerID=(-1)
+[1222.52] Online: HandlePrivilegeCheckFinished PrivilegeCheck.bHasRestriction=(False)
+[1222.52] Online: HandlePrivilegeCheck PrivilegeCheck.bHasRestriction=(False)
+[1222.65] NetworkInputBuffer: Hitch detected! 133.0566ms
+[1223.01] Log: FSaveDataExportTask(0) wrote 227151 bytes to memory
+[1223.01] Log: SaveGameDataAsync game thread time: 3 ms
+[1223.06] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_2.save
+[1223.06] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_1.save] Result:[1]
+[1223.52] DevOnline: WebRequest_X_49 RECV: 304 
+[1235.91] ScriptWarning: ScriptWarning, Accessed None 'GameEvent'
+	Car_TA NeoTokyo_Arcade_P.TheWorld:PersistentLevel.Car_TA_207
+	Function TAGame.Car_TA:GetPreviewTeamIndex:0046
+Script call stack:
+	Function TAGame.Ball_TA:ReplicatedEvent
+	Function TAGame.Ball_TA:Explode
+	Function TAGame.Ball_TA:InitExplosionFX
+	Function TAGame.ProductAsset_GoalExplosion_TA:GetExplosionFXActorForPRI
+	Function TAGame.PaintedFXSelector_TA:GetFXActorForPRI
+	Function TAGame.Car_TA:GetLoadoutTeamIndex
+	Function TAGame.Car_TA:GetPreviewTeamIndex
+
+[1235.91] ScriptWarning: ScriptWarning, Accessed None 'ControllerRef'
+	Car_TA NeoTokyo_Arcade_P.TheWorld:PersistentLevel.Car_TA_207
+	Function TAGame.Car_TA:GetPreviewTeamIndex:0069
+Script call stack:
+	Function TAGame.Ball_TA:ReplicatedEvent
+	Function TAGame.Ball_TA:Explode
+	Function TAGame.Ball_TA:InitExplosionFX
+	Function TAGame.ProductAsset_GoalExplosion_TA:GetExplosionFXActorForPRI
+	Function TAGame.PaintedFXSelector_TA:GetFXActorForPRI
+	Function TAGame.Car_TA:GetLoadoutTeamIndex
+	Function TAGame.Car_TA:GetPreviewTeamIndex
+
+[1258.74] DevOnline: WebRequest_X_50 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1259.10] DevOnline: WebRequest_X_50 RECV: 204 
+[1262.85] ScriptLog: MatchGUID: 95EB253411EFF746208C8A87736BCBEC
+[1262.86] DevNet: Browse: 16.163.140.156:8180/EuroStadium_P?Name=islom709?playtest?Public?Game=TAGame.GameInfo_Soccar_TA?listen
+[1262.86] NetComeGo: Close TcpipConnection_1 16.163.140.156:8180 02/03/2025 14:13:18 'Browse'
+[1262.86] NetComeGo: TcpipConnection_1 Control channel closed, reason=Browse
+[1262.86] Exit: TcpNetDriver_1 shut down
+[1262.86] DevNet: Game client on port 8180, rate 15000
+[1262.86] NetComeGo: TcpipConnection_2 16.163.140.156:8180 using encryption {Key=691737C211FC5D7E57B5192A529C1E9EAA8A4D0BFD91224C73A145A39DB0079C IV=49C5CEB6DCC3654C04178AD396C6BEC5 HMAC=5D56AF7882FD5C66C7CB8BA5E486DF37E502202158E4E2C7F30616D6279B84DD Session=12D326D9D209AEDA04504AFEC25D93DA}
+[1262.86] NetComeGo: SEND first packet Length=80 CRC=-680547453
+[1265.56] NetComeGo: TcpipConnection_2 RECV first packet IP=16.163.140.156:8180 Length=9 CRC=-1273252814 HandshakeStatus=0 bUseSessionUID=1 InSessionUID=(0 0 0) SessionUID=(0 0 0)
+[1265.68] NetComeGo: Client set SessionUID to: 45 233 194
+[1266.31] DevNet: Welcomed by server (Level: EuroStadium_P, Game: TAGame.GameInfo_Soccar_TA, GameTags: )
+[1266.42] Log: Flushing async loaders.
+[1266.43] Log: Flushed async loaders.
+[1266.43] Log: LoadMap: 16.163.140.156:8180/EuroStadium_P?Name=islom709?playtest?Public?listen?game=TAGame.GameInfo_Soccar_TA
+[1266.49] DevOnline: PsyNet Flush Start TimeoutSeconds=0.250000
+[1266.75] DevOnline: PsyNet Flush End
+[1266.81] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GameInfo_Soccar_SF.upk
+[1266.91] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFxSounds_XP_SF.upk
+[1266.92] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFx_XPProgressMenu_SF.upk
+[1266.96] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_EndGameMenu_SF.upk
+[1266.98] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_WinnerMenu_SF.upk
+[1267.00] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MidGameScoreboard_SF.upk
+[1267.00] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MidGameMenu_SF.upk
+[1267.03] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_HudMatchInfo_SF.upk
+[1267.06] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_Hud_SF.upk
+[1267.70] Log: Bringing World EuroStadium_P.TheWorld up for play (0) at 2025.03.02-14.13.23
+[1267.70] Log: Bringing up level for play took: 0.224209
+[1267.90] Log: ########### Finished loading level: 1.470218 seconds
+[1268.30] ScriptLog: Client InputRate=60
+[1268.30] DevNet: PlayerController_TA_5 setplayer LocalPlayer_TA_0
+[1268.30] PsyNetStaticData: UpdateCacheTimerEnabled CacheTimer.bEnabled=(False)
+[1268.30] MatchBroadcast: Init bBroadcastMatch=(False) MatchLog=(None)
+[1268.31] ScriptLog: MatchGUID: 95EB253411EFF746208C8A87736BCBEC
+[1268.31] ScriptLog: Uncached PlatformId for Epic|6c76c40856104383b2215dcc3e4dc4b9|0
+[1268.40] DevOnline: Voice - Left voice room: 7924D3CE11EFF74556618A87B3C35066-0
+[1268.45] LTM: SettingsType=(CustomMatchSettingsType_PrivateMatch)
+[1268.71] NetworkInputBuffer: Hitch detected! 103.2715ms
+[1268.98] NetworkInputBuffer: Hitch detected! 104.4922ms
+[1269.26] NetworkInputBuffer: Hitch detected! 109.1309ms
+[1269.68] EOSVoice: Received full credentials from the server.
+[1269.68] EOSVoice: Joining room 95EB253411EFF746208C8A87736BCBEC-0
+[1269.72] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=VoiceChat/MatchToken 
+[1271.36] EOSVoice: SetPlayerMuteStatus for player 6c76c40856104383b2215dcc3e4dc4b9 in room 95EB253411EFF746208C8A87736BCBEC-0 to False
+[1278.50] ScriptLog: Uncached PlatformId for Epic|7f9b21930da34f9e8252f8ef9975e77d|0
+[1278.97] NetworkInputBuffer: Hitch detected! 110.4736ms
+[1279.09] NetworkInputBuffer: Hitch detected! 121.7041ms
+[1279.35] NetworkInputBuffer: Hitch detected! 110.2295ms
+[1279.97] NetworkInputBuffer: Hitch detected! 130.6152ms
+[1280.16] NetworkInputBuffer: Hitch detected! 194.9463ms
+[1281.07] NetworkInputBuffer: Hitch detected! 110.9619ms
+[1281.27] NetworkInputBuffer: Hitch detected! 120.8496ms
+[1310.24] EOSGameClips: EOSGameClips: Currently recording: false
+[1319.92] DevOnline: WebRequest_X_51 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1320.33] DevOnline: WebRequest_X_51 RECV: 204 
+[1379.92] DevOnline: WebRequest_X_52 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1380.22] DevOnline: WebRequest_X_52 RECV: 204 
+[1434.52] EOSGameClips: EOSGameClips: Currently recording: false
+[1439.93] DevOnline: WebRequest_X_53 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1440.23] DevOnline: WebRequest_X_53 RECV: 204 
+[1499.93] DevOnline: WebRequest_X_54 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1500.29] DevOnline: WebRequest_X_54 RECV: 204 
+[1536.88] EOSGameClips: EOSGameClips: Currently recording: false
+[1559.94] DevOnline: WebRequest_X_55 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1560.30] DevOnline: WebRequest_X_55 RECV: 204 
+[1619.94] DevOnline: WebRequest_X_56 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1620.26] DevOnline: WebRequest_X_56 RECV: 204 
+[1624.98] EOSGameClips: EOSGameClips: Currently recording: false
+[1654.01] EOSGameClips: EOSGameClips: Currently recording: false
+[1675.13] NetworkInputBuffer: Hitch detected! 907.9590ms
+[1675.14] DevNet: Bad connection: IP=16.163.140.156:8180 Name=islom709 State=3 Ping=0.482135 ReceiveTime=0.000000 AckTime=0.000000
+[1677.32] NetworkInputBuffer: Hitch detected! 309.0820ms
+[1677.98] NetworkInputBuffer: Hitch detected! 112.5488ms
+[1680.45] DevOnline: WebRequest_X_57 SEND: https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?AppID=RocketLeague.Release&AppVersion=935140641&AppEnvironment=Prod&UploadType=eteventstream&UserID=|6c76c40856104383b2215dcc3e4dc4b9|||Epic|6c76c40856104383b2215dcc3e4dc4b9|0&SessionID=74877E844A24AAC1368CF991B57B3281
+[1681.01] DevOnline: WebRequest_X_57 RECV: 204 
+[1682.48] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[1682.75] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=Challenges/PlayerProgress 
+[1682.79] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=Challenges/PlayerProgress 
+[1682.82] PsyNet: PsyNetServiceProvider_X_1 ExecuteService Complete, Service=Reward/RewardResult 
+[1685.43] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[1686.54] DevOnline: PlayerDataStorage_WriteFile: Beginning to upload file. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData)
+[1688.32] DevOnline: PlayerDataStorage_WriteFile: File upload complete. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData) Success=(1)
+[1690.56] PsyNetStaticData: HandleCacheExpired
+[1690.56] PsyNetStaticData: UpdateCacheTimerEnabled CacheTimer.bEnabled=(True)
+[1690.56] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[1690.57] DevOnline: WebRequest_X_58 SEND: https://config.psynet.gg/v2/Config/BattleCars/935140641/Prod/Epic/RUS/
+[1690.64] Online: TryToPlayOnline ControllerID=(-1)
+[1690.64] Online: HandlePrivilegeCheckFinished PrivilegeCheck.bHasRestriction=(False)
+[1690.64] Online: HandlePrivilegeCheck PrivilegeCheck.bHasRestriction=(False)
+[1690.79] NetworkInputBuffer: Hitch detected! 149.0479ms
+[1691.19] Log: FSaveDataExportTask(0) wrote 227270 bytes to memory
+[1691.19] Log: SaveGameDataAsync game thread time: 4 ms
+[1691.24] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save
+[1691.24] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_2.save] Result:[1]
+[1691.58] DevOnline: WebRequest_X_58 RECV: 304 
+[1700.37] NetworkInputBuffer: Hitch detected! 414.5508ms
+[1703.51] NetworkInputBuffer: Hitch detected! 360.5957ms
+[1704.37] NetworkInputBuffer: Hitch detected! 215.9424ms
+[1706.22] RankedReconnect: RankedReconnectSave_TA_0.ClearRankedReconnect()
+[1706.22] NetComeGo: TcpipConnection_2 Control channel closed, reason=Disconnect command
+[1706.23] DevNet: URL: Adding default option Name=islom709
+[1706.23] DevNet: Browse: MENU_Main_p?closed?Name=islom709
+[1706.23] Log: H81:0; 2>72@0I5=85 2 Entry
+[1706.31] Log: FSaveDataExportTask(0) wrote 227270 bytes to memory
+[1706.31] Log: SaveGameDataAsync game thread time: 2 ms
+[1706.34] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_1.save
+[1706.34] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save] Result:[1]
+[1706.34] Log: LoadMap: MENU_Main_p?closed?Name=islom709
+[1706.39] DevOnline: PsyNet Flush Start TimeoutSeconds=0.250000
+[1706.64] DevOnline: PsyNet Flush End
+[1706.66] NetComeGo: Close TcpipConnection_2 16.163.140.156:8180 02/03/2025 14:20:42 'UNetConnection::CleanUp'
+[1706.66] NetComeGo: TcpipConnection_2 Control channel null, Sending unstable close to 16.163.140.156:8180 on temporary Control channel.
+[1706.66] Exit: TcpNetDriver_2 shut down
+[1706.73] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GameInfo_GFxMenu_SF.upk
+[1706.74] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFxSounds_MainMenu_SF.upk
+[1706.75] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_StartMenu_SF.upk
+[1706.98] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MainMenu_SF.upk
+[1707.14] Log: Game class is 'GameInfo_GFxMenu_TA'
+[1707.17] Log: Bringing World menu_main_p.TheWorld up for play (0) at 2025.03.02-14.20.42
+[1707.17] Log: Flushing async loaders.
+[1707.56] Log: Flushed async loaders.
+[1707.56] Log: Bringing up level for play took: 0.425839
+[1707.80] Log: ########### Finished loading level: 1.460935 seconds
+[1707.87] Log: Flushing async loaders.
+[1708.31] Log: Flushed async loaders.
+[1708.32] Warning: Warning, Material body_tomahawk.Base_Plastic missing bUsedWithStaticLighting=True!
+[1708.32] Warning: Warning, Material Street_Assets00.Materials.Street_FogRing_Mat missing bUsedWithStaticLighting=True!
+[1708.32] Warning: Warning, Material body_tomahawk.Base_Plastic missing bUsedWithStaticLighting=True!
+[1708.35] ScriptWarning: ScriptWarning, Accessed None 'StaticMesh'
+	InMapScoreboard_TA BG_NeoTokyo_Arcade.TheWorld:PersistentLevel.InMapScoreboard_TA_0
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh:0050
+Script call stack:
+	Function TAGame.InMapScoreboard_TA:PostBeginPlay
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh
+
+[1708.35] ScriptWarning: ScriptWarning, Accessed None 'StaticMesh'
+	InMapScoreboard_TA BG_NeoTokyo_Arcade.TheWorld:PersistentLevel.InMapScoreboard_TA_1
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh:0050
+Script call stack:
+	Function TAGame.InMapScoreboard_TA:PostBeginPlay
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh
+
+[1708.81] DevOnline: Voice - Left voice room: 95EB253411EFF746208C8A87736BCBEC-0
+[1708.81] Eula: RequiresAcceptance? EulaConfig?.bRequiresAcceptance=(True) GetUISave()?.Contains('bAcceptedOfflineEULA')=(False) Eula.SyncState=(LSS_Accepted)
+[1708.81] AuthEpicVerbose: [GFx] Epic login changed. m_uiState:MainMenu bPromptParentalConsent:false bPromptToChoosePrimaryAccount:false bEpicSaveDataLoaded:false bPlatformLinked:false
+[1708.82] FTEDev: Trying to start FTE Group Prime_MatchComplete which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[1708.82] FTEDev: Group Prime_LegacyUpdate Is not meant for users of type FTESave.LegacyGroupType=(LGT_NewUser)
+[1708.82] FTEDev: Trying to start FTE Group Prime_MatchComplete which is already completed and cannot be restarted CurrentActiveGroup.bCanBeDoneAgain=(False) bIgnoreCompletion=(False)
+[1708.82] FTEDev: Group Prime_LegacyUpdate Is not meant for users of type FTESave.LegacyGroupType=(LGT_NewUser)
+[1709.33] Log: Flushing async loaders.
+[1709.33] Log: Flushed async loaders.
+[1711.85] Log: Flushing async loaders.
+[1711.88] Log: Flushed async loaders.
+[1713.30] Log: Closing by request
+[1713.30] Log: appRequestExit(0)
+[1713.49] DevOnline: PlayerDataStorage_WriteFile: Beginning to upload file. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData)
+[1713.49] Matchmaking: OnlineGameMatchmaking_X_0 OnlineGameMatchmaking_X -> None
+[1713.49] Matchmaking: OnlineGameTourMatchmaking_TA_0 OnlineGameTourMatchmaking_TA -> None
+[1713.49] Log: FSaveDataExportTask(0) wrote 227270 bytes to memory
+[1713.49] Log: SaveGameDataAsync game thread time: 2 ms
+[1713.50] DevOnline: PsyNet Flush Start TimeoutSeconds=0.500000
+[1713.88] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_2.save
+[1713.88] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_1.save] Result:[1]
+[1713.88] DevOnline: PsyNet Flush End
+[1713.90] Exit: Preparing to exit.
+[1714.20] Exit: Game engine shut down
+[1714.54] Exit: Windows client shut down
+[1714.56] Exit: AK Audio shut down.
+[1746.61] Exit: Object subsystem successfully closed.
+[1746.62] DevOnline: EOSSDK-LogEOSPlayerDataStorage: Deleting local scratch file as the file was not written to successfully. ScratchFilename=[C:/...gue/datastorage/scratch/9773aa1aa54f4f7b80e44bef04986cea/000...2ed/RLSaveData]
+[1760.82] Exit: Exiting.
+[1760.84] Log: Log file closed, 02/03/2025 14:21:36

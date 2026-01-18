@@ -1,0 +1,5 @@
+[Global] [20:55:41] Connecting to Simulation 1 server...
+[Global] [20:55:44] Connection established (position in queue: 0).
+[Global] [20:55:52] Connection established!
+[Global] [20:56:32] @islom709 (842): hello world
+[Global] [20:56:49] You have been kicked from the server. Reason: Not enabled headlights while driving.

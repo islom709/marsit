@@ -1,0 +1,26 @@
+[0018.15] Log: Log file open, 01/30/25 18:25:28
+[0018.15] DevMemory: Virtual  memory allocation size: 201.97 MByte (211782864 Bytes)
+[0018.15] DevMemory: Physical memory allocation size: 209.50 MByte (219672576 Bytes)
+[0055.26] DevMemory: Virtual  memory allocation size: 209.43 MByte (219607680 Bytes)
+[0055.26] DevMemory: Physical memory allocation size: 226.51 MByte (237514752 Bytes)
+[0762.47] DevMemory: Virtual  memory allocation size: 246.55 MByte (258523256 Bytes)
+[0762.47] DevMemory: Physical memory allocation size: 365.44 MByte (383188992 Bytes)
+[0826.06] DevMemory: Virtual  memory allocation size: 234.18 MByte (245551864 Bytes)
+[0826.06] DevMemory: Physical memory allocation size: 350.42 MByte (367443968 Bytes)
+[0954.77] DevMemory: Virtual  memory allocation size: 234.21 MByte (245583448 Bytes)
+[0954.77] DevMemory: Physical memory allocation size: 346.62 MByte (363458560 Bytes)
+[1128.95] DevMemory: Virtual  memory allocation size: 234.33 MByte (245708792 Bytes)
+[1128.95] DevMemory: Physical memory allocation size: 351.00 MByte (368046080 Bytes)
+[2034.06] Log: ****** TRIPPED EMERGENCY LOADING ****** for OW_E7
+[2034.08] Log: ****** TRIPPED EMERGENCY LOADING ****** for OW_E7
+[2039.86] Log: ****** TRIPPED EMERGENCY LOADING ****** for OW_E7
+[2621.76] DevMemory: Virtual  memory allocation size: 236.62 MByte (248118880 Bytes)
+[2621.76] DevMemory: Physical memory allocation size: 370.33 MByte (388317184 Bytes)
+[2940.31] DevMemory: Virtual  memory allocation size: 237.22 MByte (248743672 Bytes)
+[2940.31] DevMemory: Physical memory allocation size: 368.80 MByte (386711552 Bytes)
+[3684.80] DevMemory: Virtual  memory allocation size: 238.31 MByte (249886224 Bytes)
+[3684.80] DevMemory: Physical memory allocation size: 374.68 MByte (392884224 Bytes)
+[4321.45] DevMemory: Virtual  memory allocation size: 238.30 MByte (249879808 Bytes)
+[4321.45] DevMemory: Physical memory allocation size: 377.15 MByte (395472896 Bytes)
+[4325.75] Log: Closing by request
+[4326.94] Log: Log file closed, 01/30/25 19:37:17

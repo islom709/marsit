@@ -1,0 +1,350 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #222;
+  }
+  
+  /* ====== TOPBAR ====== */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f7f8fb;
+    padding: 8px 20px;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .topbar1, .topbar2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .topbar a {
+    text-decoration: none;
+    color: #555;
+  }
+  
+  .topbar a:hover {
+    color: #7c4dff;
+  }
+  
+  select {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  /* ====== NAVBAR ====== */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 20px;
+  }
+  
+  .navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-transform: lowercase;
+  }
+  
+  .logo span {
+    color: #7c4dff;
+  }
+  
+  .img_img {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .btn {
+    width: 300px; ;
+    padding: 8px 14px;
+    background: #7c4dff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-transform: capitalize;
+  }
+  
+  .btn:hover {
+    background: #5a33cc;
+  }
+  
+  input[type="text"] {
+    width: 100px;
+    height: 40px;
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+  .poisk{
+    width: 100px;
+    height: 40px;
+  }
+  
+  .icons {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .icons a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  .icons a:hover {
+    color: #7c4dff;
+  }
+  
+  /* ====== MENU (2-nav) ====== */
+  .navbar2 {
+    margin-top: 12px;
+  }
+  
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    border-top: 1px solid #eee;
+    padding: 10px 0;
+  }
+  
+  .menu a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  .menu a:hover {
+    color: #7c4dff;
+  }
+  
+  /* ====== RESPONSIVE ====== */
+  @media (max-width: 768px) {
+    .navbar {
+      flex-wrap: wrap;
+    }
+    input[type="text"] {
+      flex: 100%;
+    }
+    .menu {
+      gap: 10px;
+    }
+  }
+  .img_img1{
+    width: 20px;   
+    height: auto;
+  }
+  .menu a {
+    display: flex;
+    align-items: center;
+    gap: 6px;   /* rasm va matn orasida joy */
+    color: #333;
+    font-size: 14px;
+    text-decoration: none;
+  }
+  .icons {
+    display: flex;
+    gap: 12px;
+    padding: 15px;
+  }
+  
+  .icon-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: none;
+    border: none;
+    font-size: 14px;
+    color: #141415;
+    cursor: pointer;
+    padding: 12px;
+  }
+  .icons :hover {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #cdcdcd;
+    border: 2px color( black);
+    border-radius: 10px;
+    font-size: 14px;
+    color: #000000;
+    cursor: pointer;
+    transition: 3ms;
+  }
+  
+  .icon-btn svg {
+    flex-shrink: 0;
+  }
+  .main-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  /* Card asosiy */
+  .card {
+    width: 280px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+  }
+  
+  /* Rasm va badge */
+  .card-image {
+    position: relative;
+    background: #f9fafb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .card-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  .badge {
+    position: absolute;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 8px;
+    color: #fff;
+  }
+  .badge-top-left {
+    top: 240px;
+    left: 10px;
+    background: #018f29;
+    border-radius: 20px;
+  }
+  .badge-bottom-left {
+    bottom: 10px;
+    left: 10px;
+    background: #ffd54f;
+    color: #111;
+  }
+  
+  /* Card-body */
+  .card-body {
+    padding: 12px 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #222;
+    margin: 0;
+  }
+  .prices {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+  }
+  .current {
+    font-size: 18px;
+    font-weight: bold;
+    color: #111;
+  }
+  .old {
+    font-size: 13px;
+    color: #888;
+    text-decoration: line-through;
+  }
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .rating {
+    font-size: 13px;
+    color: #555;
+  }
+  .btn {
+    width: 100px;
+    height: 40px;
+    background: #8259fd;
+    color: #6b0074;
+  }
+  .btn:hover {
+    background: #9000de;
+  }
+  .main-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .btns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    
+  }
+  .btnss{
+    width: 300px;
+    display: flex;
+    height: 55px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    border: none;
+    gap: 10px;
+    img{
+      width: 40px;
+      border-radius: 100%;
+    }
+  }
+  
+
+
+  
+  

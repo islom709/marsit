@@ -1,0 +1,1200 @@
+************ : log created on : Saturday August 02 2025 @ 00:12:36
+00:00:00.000 : [sys] running on x86_64 / Windows 11 x64 (version 10.0.26100)
+00:00:00.000 : [sys] Command line:  C:\Program Files (x86)\Steam\steamapps\common\Euro Truck Simulator 2\bin\win_x64\eurotrucks2.exe
+00:00:00.000 : [cpu] CPU0: AuthenticAMD [AMD Ryzen 5 7520U with Radeon Graphics         ] with 4 cores (8 threads) at ~2795MHz.
+00:00:00.000 : [sys] using 3 worker thread(s)
+00:00:00.000 : [sys] and 3 worker threads for IO.
+00:00:00.000 : [sys] plus 3 real-time worker threads.
+00:00:00.000 : [sys] using QPC / HPET timer, frequency 10000000Hz
+00:00:00.001 : [mem] physical total: 7455M
+00:00:00.001 : [mem] physical avail: 2107M
+00:00:00.001 : [mem] virtual total: 134217727M
+00:00:00.001 : [mem] virtual avail: 134212719M
+00:00:00.001 : [mem] Trying to allocate memory pool (2097152K)
+00:00:00.002 : [mem] Allocated 128 MBs for temporary loading buffers
+00:00:00.149 : [xinput] Using XInput version 1.4.0
+00:00:00.353 : [hashfs] version.scs: Created and validated, 2 entries (606989A04B753B054F7405944AB08F286E4BD86E19FB972DB32C136A60559B7F)
+00:00:00.356 : [hashfs] version.scs: Unmounted.
+00:00:00.356 : [ufs] Loaded pack set version 1.55.1.5 created at 1752227476
+00:00:00.431 : [hashfs] effect.scs: Created and validated, 21552 entries (4B1CD006BD0A936E68D9DBE6CEA4CE2642A1D3DDA63D712D6815A37026B2A867)
+00:00:00.432 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/effect.scs mounted.
+00:00:00.655 : [hashfs] base.scs: Created and validated, 140997 entries (EECEB7343351090E72FE7EC65EB0389AD6A42622239E96AF1E39B05358BEEBB2)
+00:00:00.655 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/base.scs mounted.
+00:00:00.659 : [hashfs] base_map.scs: Created and validated, 2086 entries (E9116CCF5F02AA3E23CF8A81DD2932542C4DB5FBF7622B1CA3604F78D338628A)
+00:00:00.659 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/base_map.scs mounted.
+00:00:00.778 : [hashfs] base_vehicle.scs: Created and validated, 47363 entries (6C2FF1798B3E9139650BCD46C7B2E7A2D3B211C541E867D294A5FA21447E7C3B)
+00:00:00.778 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/base_vehicle.scs mounted.
+00:00:00.880 : [hashfs] base_share.scs: Created and validated, 30845 entries (CBDBF3A6E87C53333C6D336B1D7804600A5ABC8D9BF97122DAF35A4B96981262)
+00:00:00.880 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/base_share.scs mounted.
+00:00:02.530 : [hashfs] def.scs: Created and validated, 54483 entries (1C0B772FFEE079D7D57F66533BAB569504F76D5E4067E717B6F7CDA9C91A3C6D)
+00:00:02.531 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/def.scs mounted.
+00:00:02.533 : [hashfs] core.scs: Created and validated, 21 entries (C2867BEFCEA28D5B92F056B3E6A160248171AB28AB5B5EB4D7D52C162D1A67DE)
+00:00:02.534 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/core.scs mounted.
+00:00:02.725 : [hashfs] locale.scs: Created and validated, 309 entries (91B88B90C4511721F7107128FAE6A1C6E817854CEE613E083B3332896C82FAE4)
+00:00:02.725 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/locale.scs mounted.
+00:00:02.726 : [hashfs] base_cfg.scs: Created and validated, 1 entries (A783DEE59950BCE10CAF4375DE6707561E9B276AE65AF361EC3086D64F06DAA9)
+00:00:02.727 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/base_cfg.scs mounted.
+00:00:02.727 : [ufs] Home directory: 'C:/Users/user/OneDrive/Документы/Euro Truck Simulator 2'.
+00:00:02.728 : [fs] device C:/Users/user/OneDrive/Документы/Euro Truck Simulator 2 mounted.
+00:00:02.759 : [hashfs] dlc_actros_tuning.scs: Created and validated, 2322 entries (79749CB28CF519454C1609451BB9389532AE00AA4512E92A7B1636CE170CEC80)
+00:00:02.810 : [hashfs] dlc_christmas.scs: Created and validated, 3459 entries (9A011A3A61FC9066BB5C50A724D64BCF786364FAA1B4825644161A16414FA7BE)
+00:00:02.911 : [hashfs] dlc_daf_2021.scs: Created and validated, 2718 entries (2E2F47FB4A66E7D17C54AB2975C045FFC5DB1F423485F8709438EA4241703C0C)
+00:00:02.941 : [hashfs] dlc_daf_tuning_pack.scs: Created and validated, 2226 entries (B30C76C1A279A41BDF6CC013734876CFBC93C019F6838B40FCA0A491588C948C)
+00:00:03.041 : [hashfs] dlc_daf_xd.scs: Created and validated, 2337 entries (F8E38A6D10646E21F8531FA592C5B53374EB180BA78E9B4A6E480FDC19B28765)
+00:00:03.056 : [hashfs] dlc_dragon.scs: Created and validated, 733 entries (F2ECA2FAF6FFF2A10F7BCC82F63D72022260BD0EAB325A22ADEC2CAF18667AA7)
+00:00:03.081 : [hashfs] dlc_fantasy.scs: Created and validated, 1751 entries (E6CC79B311FDDC0AABC96D6F6BA63F20385DFD58E8FB17AD346439CE52D0FE7B)
+00:00:03.130 : [hashfs] dlc_farm_machinery.scs: Created and validated, 2233 entries (975E69139A9D244C311A76EFF2C8335D37ECD73E06B546DB309C480D2A066477)
+00:00:03.215 : [hashfs] dlc_feldbinder.scs: Created and validated, 5575 entries (E69322431771176A5CA131168290B929E9AD17969C073BC8FB92E0534ACF8D01)
+00:00:03.233 : [hashfs] dlc_flags_at.scs: Created and validated, 1220 entries (F6F71648AE50799BA44E8F871EBAF838402CC490ADEF5B0CA451E3B22C0D7CFE)
+00:00:03.252 : [hashfs] dlc_flags_aus.scs: Created and validated, 1206 entries (E54C6323B73DC44B5E04EF78296B5DC30FC26576633276F3AF8A3E162E53D36D)
+00:00:03.276 : [hashfs] dlc_flags_be.scs: Created and validated, 1334 entries (BAC5A5DF3E7C02A09F6336EC9767547AB958278E8FD3FCDD6B05258687E165E9)
+00:00:03.300 : [hashfs] dlc_flags_bg.scs: Created and validated, 1173 entries (556EE9D46ACFB11F6B18E8424EC18CEB0498D705CAF926B7228CA7C0C233D1A0)
+00:00:03.317 : [hashfs] dlc_flags_bz.scs: Created and validated, 1160 entries (A1DB22B46B75553AD4217D4854F93F896F4C7FD02D4169106E4DF339287C3C4C)
+00:00:03.340 : [hashfs] dlc_flags_ca.scs: Created and validated, 1210 entries (2A89D2604B1D6442415DFFDD3D0BD545A9D64A300695F8B349EF894576FB55F5)
+00:00:03.359 : [hashfs] dlc_flags_ch.scs: Created and validated, 1056 entries (2946D438DE18B122CF308FD061495F56D27803833EB84774B0D344E2F0350872)
+00:00:03.378 : [hashfs] dlc_flags_cn.scs: Created and validated, 1132 entries (54F8878FF5D5516D6C755E1E4779EEF6FDC90B4BCBB3E963C37E9BADE67236BA)
+00:00:03.397 : [hashfs] dlc_flags_cz.scs: Created and validated, 1190 entries (BDB78A6E24359D121CC0B8B01DFD0FF37ACE6C3892F9A2FB61E8645F9FE0AADD)
+00:00:03.416 : [hashfs] dlc_flags_de.scs: Created and validated, 1144 entries (2AEE6CADC1C0FCC39CC4D822EB75431758FA6DAC7A637F9DACDC2FBE4883B399)
+00:00:03.436 : [hashfs] dlc_flags_dk.scs: Created and validated, 1101 entries (E231A4A07B938E38280E363124ADA85BD7D3466A767CC3C57817FE8AD559D47B)
+00:00:03.471 : [hashfs] dlc_flags_ee.scs: Created and validated, 1580 entries (1203325F381DB6A4B9EEF51E9C39DF99F6EA56124F9AFD5F53DEC70683328E9F)
+00:00:03.504 : [hashfs] dlc_flags_es.scs: Created and validated, 1697 entries (3781CA40DB1853672F2994AD65A35310D33251EFFF7379F9E587C1A407C4EBB0)
+00:00:03.524 : [hashfs] dlc_flags_fi.scs: Created and validated, 1113 entries (A1E47DCB3C7473AE913700DE01150385A5A2639B9366D71C8BC4F50907196B0C)
+00:00:03.544 : [hashfs] dlc_flags_fr.scs: Created and validated, 1102 entries (558B3E0F0C3BD56E1A80734F2F98642D3D45F032033A8FA85B073E1F4D3E3EB9)
+00:00:03.565 : [hashfs] dlc_flags_hu.scs: Created and validated, 1491 entries (0B65AB832C0EDE22114E37EA4EB000A315F172BF946E24A01B420A987984C3F1)
+00:00:03.586 : [hashfs] dlc_flags_ie.scs: Created and validated, 1214 entries (E8AB6CEC8ED33631617AD3C15C813BDB99700620080838F1F33E055764CFBDD6)
+00:00:03.605 : [hashfs] dlc_flags_it.scs: Created and validated, 1183 entries (DD431B69C7E5705C7554AFF513AA620BCDA12E9B62BA702BEE66BEF65B29A9A8)
+00:00:03.623 : [hashfs] dlc_flags_jp.scs: Created and validated, 1169 entries (FBCAD7CE7EBED456F2CE5DC26011A674A3596FC08618AFC8A7728F097410E634)
+00:00:03.642 : [hashfs] dlc_flags_kr.scs: Created and validated, 1213 entries (CC698B45AE2628F268526299A0CB1EBB2B717A76240B101BA6766D15B898A9BA)
+00:00:03.666 : [hashfs] dlc_flags_lt.scs: Created and validated, 1230 entries (B24DA7B413648530B1513760ECB25B3661D5BEFCD37B1ADF39F93B2D92B76086)
+00:00:03.690 : [hashfs] dlc_flags_lv.scs: Created and validated, 1153 entries (AB78077331ABB395FAE8EBB6300B5FC517D1C50C6A0C7279097DB73A0CF17BF0)
+00:00:03.709 : [hashfs] dlc_flags_n.scs: Created and validated, 1101 entries (6236D316E014C32F2A10787D13B4D4DBC63FF56948CE548B29BA0D5BA718329C)
+00:00:03.733 : [hashfs] dlc_flags_nl.scs: Created and validated, 1271 entries (AF05318E6F84BA140699846627815E11D366F7766A89ADA90E512E0A17DA6B1F)
+00:00:03.750 : [hashfs] dlc_flags_pl.scs: Created and validated, 965 entries (47832A838AB6A42CCEFAB7B44EE70ADD00EEC2D253154649D7909EAA38081F31)
+00:00:03.780 : [hashfs] dlc_flags_pt.scs: Created and validated, 1618 entries (72444C886F7405B2B18FD28DFC248759DD4C0C8BD6597B8BEF16FA99FAED41F2)
+00:00:03.798 : [hashfs] dlc_flags_ro.scs: Created and validated, 1066 entries (C33B6F1ED9615BC641BD4C11A7A30345418C6D4E10F6B6A05FB272548A59874B)
+00:00:03.816 : [hashfs] dlc_flags_ru.scs: Created and validated, 1210 entries (CAE1164D42B7D7743F110F420982841A8372E0044B209A828EFB108A2FBBEF2F)
+00:00:03.833 : [hashfs] dlc_flags_s.scs: Created and validated, 1158 entries (5DCEB595F1EF25BE2954CF154A5D1393F99EA3B6B45D0036A0ED8818C58CC4ED)
+00:00:03.851 : [hashfs] dlc_flags_sc.scs: Created and validated, 1178 entries (218ECC97B49746B938292F2A3A7C38B95CFA56FC754E61A9D513B1A66B92E914)
+00:00:03.869 : [hashfs] dlc_flags_sk.scs: Created and validated, 1056 entries (67521E0E8ED44211A83FB3B7E8FA9DA591CA8B5C2EC4EF25F866C5C833255180)
+00:00:03.888 : [hashfs] dlc_flags_tr.scs: Created and validated, 1149 entries (3C0D3BF9F0F0DD27237EADD248FEAA413F8152AE02FEA0C164677F3059953057)
+00:00:03.908 : [hashfs] dlc_flags_uk.scs: Created and validated, 1151 entries (CE5E955E24F5BA18E607C6DEA61D05A00BDBCD3759892F745F74AD93B45B5B10)
+00:00:03.933 : [hashfs] dlc_flags_ukr.scs: Created and validated, 1176 entries (FCE81696AF85E70EE646A56541A9213F31B971C2384DF5967BC01EA209B1AC60)
+00:00:03.951 : [hashfs] dlc_flags_us.scs: Created and validated, 1186 entries (C0C1E4BDA8A068FF960AEF30B643FE5246E0086D4023152A9808DE3C129CD8ED)
+00:00:03.992 : [hashfs] dlc_goodyear.scs: Created and validated, 2004 entries (EC4D180A8D508BD7B95C3F98F689B34D4D8F415708CB352ABCE074E087CF653C)
+00:00:04.024 : [hashfs] dlc_greek_paintjobs.scs: Created and validated, 1752 entries (FC54DD93BB07F06E8997DE7D05F1685294E6D7C304F1BE5DB6D146A494366F4D)
+00:00:04.058 : [hashfs] dlc_halloween.scs: Created and validated, 2336 entries (EFA96C0656FB766A4B295ADA262A9C2C05FC881F2F8D378C5F67FED1670E8F08)
+00:00:04.092 : [hashfs] dlc_heavy_cargo.scs: Created and validated, 1501 entries (6C0A1425B03D920A873C341850ABB6421FACBB5E2C1F02AE90116AB383A7DB3F)
+00:00:04.110 : [hashfs] dlc_hs_schoch.scs: Created and validated, 1477 entries (B02E428D88632F7BC9D57C747140CD64E4A12B2CE091A74306740454D75B8CA7)
+00:00:04.198 : [hashfs] dlc_iveco_sway.scs: Created and validated, 1450 entries (109BFAA931E3780BFDD05EE9715E36EF4A57197ACCE11581F68D430D73E2E842)
+00:00:04.264 : [hashfs] dlc_jcb.scs: Created and validated, 3057 entries (302C508025AEA04757F6E9A7308363A904F1CA9DBB52D608C3E32A23820CF20F)
+00:00:04.341 : [hashfs] dlc_kassbohrer.scs: Created and validated, 6504 entries (C51E85A98D0EA75E7B121EE8DFF4D842DD73D7C92B469F884E90F939D9F9C78F)
+00:00:04.395 : [hashfs] dlc_kogel.scs: Created and validated, 4108 entries (97E19AB0DECCA11A98FD562F504F786642153EB64386A5A4CEE0382A50FB4510)
+00:00:04.533 : [hashfs] dlc_krone.scs: Created and validated, 5253 entries (61AC73290919E82BAF970F893FC3E6796268CDD071EC9E80B75571B5B403444B)
+00:00:04.606 : [hashfs] dlc_lines.scs: Created and validated, 4522 entries (8CD7C137A0019A4A6806EA370D6BA88E4E537631524DC543B41FC324C5E2EC64)
+00:00:04.697 : [hashfs] dlc_lunar_new_year.scs: Created and validated, 7346 entries (C1659ED0F65E7C570959853920F5AE2FFA197C3FF7E69C25EC3E2495B814E39D)
+00:00:04.803 : [hashfs] dlc_man_tgx_2020.scs: Created and validated, 2692 entries (D2E772D47DEA172E5824814FB222FD8B965A4EEE3DDC38F83527AE4971A0F0E8)
+00:00:04.837 : [hashfs] dlc_metallics.scs: Created and validated, 1227 entries (3E395B53F1AC0FE714B0EB8A43903E29B67A697CF4AE6799A791B20B6AB61C4F)
+00:00:04.876 : [hashfs] dlc_metallics2.scs: Created and validated, 1362 entries (9EF521C6E7576B482673B6497E06275E92FD1C578C6CB3B67D9F72E51F9FC641)
+00:00:04.923 : [hashfs] dlc_michelin.scs: Created and validated, 3044 entries (1C391B1C0C188B1B5B27EC87F823478DC2CD024B9A805ADB1302C2E0D2269E51)
+00:00:04.955 : [hashfs] dlc_mighty_griffin.scs: Created and validated, 2496 entries (EC61F2CFD6557E2478FDB65FADF2C97DEDADBF2CB5025EBB3064CAAD179ECACD)
+00:00:04.982 : [hashfs] dlc_nature.scs: Created and validated, 2056 entries (8C7D4A8D075B788E4EC58C3D6EA7918E2767F9CF51BC8F7C6510F322F501EADC)
+00:00:05.005 : [hashfs] dlc_oversize.scs: Created and validated, 800 entries (A6C68C54475D6F1D2D57AE9734D10E0A3687C32C601095944EF9D36A22F53CC4)
+00:00:05.011 : [hashfs] dlc_pcg.scs: Created and validated, 192 entries (0A605664168B3C9F91866393D8E4B1ACE5D38AD0C6BC8BB716D1162C02B0F023)
+00:00:05.376 : [hashfs] dlc_phys_flags.scs: Created and validated, 13230 entries (1691952109814C1E2F79899C3A93F983588E1985BEB1E7986800730C90B7AB41)
+00:00:05.412 : [hashfs] dlc_pink_ribbon.scs: Created and validated, 1983 entries (C2B119CC03D1FF45609BD9321256D3BAE43995F0A7305F40DCC385BD3587D252)
+00:00:05.452 : [hashfs] dlc_pirates.scs: Created and validated, 2475 entries (A3F2F77085D7DF516C41755AA0AC53483D5F47D775DFA4538483F54A46A0792D)
+00:00:05.483 : [hashfs] dlc_prehistoric.scs: Created and validated, 2084 entries (07FDE7BD87804C58D7170001716E1C7E5108E6B442A04098FA4C0CC36F1C6F9F)
+00:00:05.514 : [hashfs] dlc_raven.scs: Created and validated, 1420 entries (D3423C679AD7B750AC6F71FC78605BDCCD8F7824F8899536AB459AB7446E371D)
+00:00:05.537 : [hashfs] dlc_renault_etech_t.scs: Created and validated, 355 entries (3E1F22031AA6892E6582334461A19D3E171057E43BDC92CBFEA8517F5F608BB8)
+00:00:05.569 : [hashfs] dlc_renault_t_tuning.scs: Created and validated, 2548 entries (8033C98608BFCF0700C081A9888FB66D3601105EB0E93A8CD9689AE4FE608246)
+00:00:05.577 : [hashfs] dlc_rims.scs: Created and validated, 714 entries (FB8A560E19AFE823788612650613DF41AB1089E65FE43E05E3ABD474D0E22DA9)
+00:00:05.581 : [hashfs] dlc_rocket_league.scs: Created and validated, 164 entries (BCE155B94F670AD83B471F956A2214D3D9397094AE47B7C9F330BFF83BE9867D)
+00:00:05.604 : [hashfs] dlc_scania_s_2024e.scs: Created and validated, 599 entries (6C5F9D7D0683E6501EA0F85DDD1386616B30325B94DE4B8F20D0C4EBB08F0631)
+00:00:05.684 : [hashfs] dlc_schmitz.scs: Created and validated, 5921 entries (D8C9F0D6CDED9508688A52CF0F74E1F6AF50E789599A26409F325D43E03A0384)
+00:00:05.742 : [hashfs] dlc_schwarzmuller.scs: Created and validated, 3387 entries (6641A184EF94343D1310FDDD1098CEA413158A04C45C6A96D0310762B782EACC)
+00:00:05.789 : [hashfs] dlc_space.scs: Created and validated, 2322 entries (03897073E0AC4E37E08980A564FDCDBF92B9A04BB4D1D9F7E295A54AC623456A)
+00:00:05.847 : [hashfs] dlc_streetart.scs: Created and validated, 2619 entries (0B3AD67D867B69FBDD4348A6B318782ECAE019EBA337B4F1980C274CB6FEF8F6)
+00:00:05.917 : [hashfs] dlc_super_stripes.scs: Created and validated, 4393 entries (19D6ED885EB5C73D3DDB8C44BDAF27525BCF13B031726C1F1AE7829B05942AE0)
+00:00:06.001 : [hashfs] dlc_tirsan.scs: Created and validated, 5599 entries (5049E1C0A9069EEE539F94470901740D2C14535A117640148887AE9B28261137)
+00:00:06.112 : [hashfs] dlc_toys.scs: Created and validated, 2906 entries (5A99686B26EF5EBA13C37DA64022C941C98220A726A7CD5405668D18F4644AB2)
+00:00:06.171 : [hashfs] dlc_trailers.scs: Created and validated, 2562 entries (0D8B7CC46CFFE29AA938CAD58325F96277491F7DC781EBEF6743E68CF058C26A)
+00:00:06.206 : [hashfs] dlc_valentine.scs: Created and validated, 2118 entries (FF45C58EE21CA1338DF2B8EF70539AA0D688573FDA317CF37E4EF264CB1E2F93)
+00:00:06.230 : [hashfs] dlc_vikings.scs: Created and validated, 1732 entries (2BE966E5F980C4E234CFB66680501E3E22F77D788E1EC892FF786FAAB0743FAC)
+00:00:06.269 : [hashfs] dlc_volvo_construction.scs: Created and validated, 1799 entries (AFE58CE1AE69462D3D91B2CE0A3FE12BF8176F8DF8D1EF89472555585B442E2E)
+00:00:06.407 : [hashfs] dlc_volvo_fh_2021.scs: Created and validated, 1340 entries (C19069BB0CA91FC9DAE804ED9E168647E3743F054761689FD43EE335CF5F4371)
+00:00:06.573 : [hashfs] dlc_volvo_fh_2024.scs: Created and validated, 2945 entries (3427CCDDE7BA398BCB6330AFEF39EBCE8F9628040144BB5A468C02A51E68236A)
+00:00:06.617 : [hashfs] dlc_volvo_tuning_pack.scs: Created and validated, 3536 entries (97FD6EF233B20260ABBCE0C2FE29554B0CEBB56643E45A78DC70FE0F74621C25)
+00:00:06.684 : [hashfs] dlc_wielton.scs: Created and validated, 4633 entries (C8AB90EFA045420706957523D1C8E50BD129E77525C6BC9FFDCDB7ADF79CEA90)
+00:00:06.714 : [hashfs] dlc_winter.scs: Created and validated, 2326 entries (1A43EF3FB3BE63C4ED27108306EF3C2B38C4E5440C3110A92A1B9A67E369B324)
+00:00:06.722 : [mod_package_manager] Requesting Steam Workshop content..
+00:00:06.948 : exec /home/config.cfg
+00:00:06.949 : [sys] Executing /home/config.cfg ...
+00:00:06.950 : uset r_hdr_display_gray_offset "0.0"
+00:00:06.950 : uset r_hdr_display_white "-1.0"
+00:00:06.950 : uset r_hdr_display_black "-1.0"
+00:00:06.950 : uset r_sdr_display_gray_offset "0.0"
+00:00:06.951 : uset r_sdr_display_white "1"
+00:00:06.951 : uset r_sdr_display_black "0"
+00:00:06.951 : uset r_far_shadow_disable "1"
+00:00:06.951 : uset r_show_sun_cascades "0"
+00:00:06.951 : uset r_tonemap_debug "0"
+00:00:06.951 : uset r_taa_modulated_drr_strength "0.0"
+00:00:06.951 : uset r_drr_strength "8.0"
+00:00:06.951 : uset r_use_depth_bounds "1"
+00:00:06.951 : uset r_hide_helpers "0"
+00:00:06.951 : uset o_openxr_right_bottom_override "0.0"
+00:00:06.951 : uset o_openxr_right_top_override "0.0"
+00:00:06.951 : uset o_openxr_right_right_override "0.0"
+00:00:06.951 : uset o_openxr_right_left_override "0.0"
+00:00:06.951 : uset o_openxr_left_bottom_override "0.0"
+00:00:06.951 : uset o_openxr_left_top_override "0.0"
+00:00:06.951 : uset o_openxr_left_right_override "0.0"
+00:00:06.951 : uset o_openxr_left_left_override "0.0"
+00:00:06.951 : uset o_openxr_max_vert_fov_override "0.0"
+00:00:06.951 : uset o_openxr_max_hor_fov_override "0.0"
+00:00:06.951 : uset o_openxr_init_duration_ms "100"
+00:00:06.951 : uset o_openxr_one_period_ahead "0"
+00:00:06.951 : uset o_openxr_acquire_after_begin "1"
+00:00:06.951 : uset o_openxr_async_wait "0"
+00:00:06.951 : uset o_openxr_external_loader "0"
+00:00:06.951 : uset o_openxr_force_symmetrical_fov "0"
+00:00:06.952 : uset o_openxr_log_changes "0"
+00:00:06.952 : uset o_openxr_debug_level "0"
+00:00:06.952 : uset o_openvr_any_adapter "0"
+00:00:06.952 : uset o_openvr_interleaved_reproject "0"
+00:00:06.952 : uset o_oculus_any_adapter "0"
+00:00:06.952 : uset s_sound_debug "0"
+00:00:06.952 : uset s_init_intro_music_mute "0"
+00:00:06.952 : uset s_init_intro_music_volume "0.5"
+00:00:06.952 : uset s_init_ui_music_mute "0"
+00:00:06.952 : uset s_init_ui_music_volume "0.5"
+00:00:06.952 : uset s_init_master_mute "0"
+00:00:06.952 : uset s_init_master_volume "0.75"
+00:00:06.952 : uset s_output_driver ""
+00:00:06.952 : uset s_live_update "0"
+00:00:06.952 : uset s_suspend_sound "1"
+00:00:06.952 : uset g_mm_help_shown "1"
+00:00:06.952 : uset g_frame_image_fmt "jpg"
+00:00:06.952 : uset g_frames_path ""
+00:00:06.952 : uset g_max_convoy_size "8"
+00:00:06.952 : uset g_last_seen_patch_notes_hash "93FFD5CE87BE88627BCECEEC21647053C03F83A9"
+00:00:06.952 : uset g_anti_slip "1"
+00:00:06.952 : uset g_abs "1"
+00:00:06.952 : uset g_bumps "1.0"
+00:00:06.952 : uset g_editor_zoom_speed "1.0"
+00:00:06.952 : uset g_map_note_user_id "0"
+00:00:06.952 : uset g_color_feedback "1"
+00:00:06.952 : uset g_disable_hud_activation "0"
+00:00:06.952 : uset g_interior_camera_zero_pitch "0"
+00:00:06.952 : uset r_multimon_exterior_in_aux "0"
+00:00:06.952 : uset r_multimon_interior_in_main "1"
+00:00:06.952 : uset r_multimon_rotation_aux "0"
+00:00:06.952 : uset r_multimon_rotation_right "0"
+00:00:06.952 : uset r_multimon_rotation_left "0"
+00:00:06.952 : uset r_multimon_rotation_center "0"
+00:00:06.952 : uset r_multimon_vert_offset_right "0"
+00:00:06.952 : uset r_multimon_vert_offset_left "0"
+00:00:06.952 : uset r_multimon_border_fov_right "0"
+00:00:06.952 : uset r_multimon_border_fov_left "0"
+00:00:06.953 : uset r_multimon_fov_vertical "0"
+00:00:06.953 : uset r_multimon_fov_horizontal "50"
+00:00:06.953 : uset r_multimon_mode "0"
+00:00:06.953 : uset r_buffer_page_size "10"
+00:00:06.953 : uset r_deferred_debug "0"
+00:00:06.953 : uset r_mirror_scale_y "1"
+00:00:06.953 : uset r_mirror_scale_x "1"
+00:00:06.953 : uset r_scale_y "1"
+00:00:06.953 : uset r_scale_x "0.75"
+00:00:06.953 : uset r_normal_maps "0"
+00:00:06.953 : uset r_sunshafts "1"
+00:00:06.953 : uset r_color_saturation "1.0"
+00:00:06.953 : uset r_color_yellow_blue "0.0"
+00:00:06.953 : uset r_color_magenta_green "0.0"
+00:00:06.953 : uset r_color_cyan_red "0.0"
+00:00:06.953 : uset r_color_correction "1"
+00:00:06.953 : uset r_light_flares "1"
+00:00:06.953 : uset r_cloud_shadows "1"
+00:00:06.953 : uset r_dof_filter_size "0.5"
+00:00:06.953 : uset r_dof_transition "400.0"
+00:00:06.953 : uset r_dof_start "200.0"
+00:00:06.953 : uset r_dof "1"
+00:00:06.953 : uset r_ssao "1"
+00:00:06.953 : uset r_taa_luma_sharpen "1"
+00:00:06.953 : uset r_taa_tuning "0"
+00:00:06.953 : uset r_aa "1"
+00:00:06.953 : uset r_interior_shadow "0"
+00:00:06.953 : uset r_fake_shadows "2"
+00:00:06.953 : uset r_sun_shadow_texture_size "2048"
+00:00:06.953 : uset r_sun_shadow_quality "2"
+00:00:06.953 : uset r_mirror_group "3"
+00:00:06.953 : uset r_mirror_view_distance "80"
+00:00:06.953 : uset r_deferred_mirrors "0"
+00:00:06.953 : uset r_nowmi "0"
+00:00:06.953 : uset r_startup_progress "0"
+00:00:06.953 : uset r_setup_done "1"
+00:00:06.953 : uset r_hmd_controller_shadows "0"
+00:00:06.954 : uset r_hmd_draw_controllers "0"
+00:00:06.954 : uset r_hmd_water_pixels_per_deg "20.0"
+00:00:06.954 : uset r_ipd_scale "1.0"
+00:00:06.954 : uset r_manual_stereo_mirror_mode "1"
+00:00:06.954 : uset r_manual_stereo_ui_lod_bias "-0.75"
+00:00:06.954 : uset r_manual_stereo_ui_mipmaps "1"
+00:00:06.954 : uset r_manual_stereo_ui_buffer_scale "2.0"
+00:00:06.954 : uset r_manual_stereo_buffer_scale "1.0"
+00:00:06.954 : uset r_manual_stereo_ui_pitch_game "-10.0"
+00:00:06.954 : uset r_manual_stereo_ui_yaw_game "-40.0"
+00:00:06.954 : uset r_manual_stereo_ui_pitch "-30.0"
+00:00:06.954 : uset r_manual_stereo_ui_yaw "0.0"
+00:00:06.954 : uset r_manual_stereo_ui_y_game "-0.2"
+00:00:06.954 : uset r_manual_stereo_ui_x_game "0.5"
+00:00:06.954 : uset r_manual_stereo_ui_y "-0.5"
+00:00:06.954 : uset r_manual_stereo_ui_x "0.0"
+00:00:06.954 : uset r_manual_stereo_ui_static_fov "40"
+00:00:06.954 : uset r_manual_stereo_ui_fov_game "100"
+00:00:06.954 : uset r_manual_stereo_ui_fov "80"
+00:00:06.954 : uset r_manual_stereo_ui_radius_game "0.0"
+00:00:06.954 : uset r_manual_stereo_ui_radius "3.0"
+00:00:06.954 : uset r_manual_stereo_ui_dist_game "0.5"
+00:00:06.954 : uset r_manual_stereo_ui_dist "0.8"
+00:00:06.954 : uset r_minimal_unfinished_frames "0"
+00:00:06.954 : uset r_no_frame_tracking "0"
+00:00:06.954 : uset r_mode_refresh "0"
+00:00:06.954 : uset r_mode_height "1080"
+00:00:06.954 : uset r_mode_width "1920"
+00:00:06.954 : uset r_path ""
+00:00:06.954 : uset r_device "dx11"
+00:00:06.954 : uset i_cursor_semantic_force_spd_mlt "0.35"
+00:00:06.954 : uset i_cursor_force_spd_mlt "0.75"
+00:00:06.954 : uset i_virtual_cursor_speed "500.0"
+00:00:06.954 : uset g_stream_exts ".ogg;.mp3"
+00:00:06.954 : uset g_album_image "0"
+00:00:06.954 : uset g_thrustmaster "1"
+00:00:06.967 : uset g_tobii "1"
+00:00:06.967 : uset g_trackir "1"
+00:00:06.967 : uset g_lod_factor_pedestrian "1.0"
+00:00:06.967 : uset g_pedestrian "1"
+00:00:06.967 : uset g_light_span_factor "0.25"
+00:00:06.967 : uset g_light_distance_factor "0.25"
+00:00:06.967 : uset g_vehicle_flare_lights "1"
+00:00:06.967 : uset g_auto_traffic_headlights "1"
+00:00:06.968 : uset g_lod_factor_parked "1.0"
+00:00:06.968 : uset g_lod_factor_traffic "1.0"
+00:00:06.968 : uset g_traffic "1.0"
+00:00:06.968 : uset g_kdop_preview "0"
+00:00:06.968 : uset g_screenshot_on_bug_quality "100"
+00:00:06.968 : uset g_screenshot_on_bug "0"
+00:00:06.968 : uset g_shoulder_block_coloring "0"
+00:00:06.968 : uset g_debug_map_limits "0"
+00:00:06.968 : uset g_city_name_move "0"
+00:00:06.968 : uset g_assert_dump "0"
+00:00:06.968 : uset g_developer "0"
+00:00:06.968 : uset g_semantical_pause_inactivity "120"
+00:00:06.968 : uset g_pause_on_disconnect "1"
+00:00:06.968 : uset g_semantical_ff_inactivity "300"
+00:00:06.968 : uset g_steam_rich_presence "1"
+00:00:06.969 : uset g_steam_browser "1"
+00:00:06.969 : uset g_steam_screenshots "2"
+00:00:06.969 : uset g_artist_id "0"
+00:00:06.969 : uset g_save_format "0"
+00:00:06.969 : uset g_trailer_cables_mode "2"
+00:00:06.969 : uset g_intelligent_transmission "0"
+00:00:06.969 : uset g_spec_trans_refill_tank "1"
+00:00:06.969 : uset g_flyspeed "100.0"
+00:00:06.969 : uset g_online_loading_screens "1"
+00:00:06.969 : uset g_news "1"
+00:00:06.969 : uset g_lang_init "en_gb"
+00:00:06.969 : uset g_colbox "0"
+00:00:06.969 : uset g_radio_mode "2"
+00:00:06.969 : uset g_ignore_low_fps "0"
+00:00:06.969 : uset g_truck_light_specular "1"
+00:00:06.969 : uset g_gfx_all_scales "0"
+00:00:06.969 : uset g_gfx_advanced "0"
+00:00:06.969 : uset g_gfx_quality "1"
+00:00:06.969 : uset g_hq_3d_scale "0.0"
+00:00:06.969 : uset g_hq_3d_screenshot "0"
+00:00:06.969 : uset g_menu_aa_limit "8"
+00:00:06.970 : uset g_additional_water_fov "20.0f"
+00:00:06.970 : uset g_water_reflect_actor "0"
+00:00:06.970 : uset g_rain_sensor "0"
+00:00:06.970 : uset g_rain_reflect_hookups "0"
+00:00:06.970 : uset g_rain_reflect_actor "0"
+00:00:06.970 : uset g_rain_reflect_traffic "0"
+00:00:06.970 : uset g_rain_reflect_cache "0"
+00:00:06.970 : uset g_rain_reflection "1"
+00:00:06.970 : uset g_reflection_scale "-1"
+00:00:06.970 : uset g_reflection "1"
+00:00:06.970 : uset g_grass_density "0"
+00:00:06.970 : uset g_veg_detail "0"
+00:00:06.970 : uset g_save_indicator "1"
+00:00:06.970 : uset g_game_version "1.55.1.5"
+00:00:06.970 : uset g_force_online_lscrs "0"
+00:00:06.970 : uset g_hw_info "1"
+00:00:06.970 : uset g_glass_debugging_level "0"
+00:00:06.970 : uset g_line_sort "0"
+00:00:06.970 : uset g_cargo_sort "0"
+00:00:06.970 : uset g_bloom_standard_deviation "0.5"
+00:00:06.970 : uset g_bloom_override "0"
+00:00:06.970 : uset g_bloom "1.0"
+00:00:06.970 : uset g_global_force_load_selector "0"
+00:00:06.970 : uset g_desktop_fadeout "60"
+00:00:06.970 : uset g_item_check_speed "-1"
+00:00:06.970 : uset g_debug_allocators "-1"
+00:00:06.970 : uset g_suspension_auto_reset "1"
+00:00:06.970 : uset g_upshift_coef "0.3"
+00:00:06.971 : uset g_downshift_coef "0.8"
+00:00:06.971 : uset g_minicon "0"
+00:00:06.971 : uset g_console_state "0"
+00:00:06.971 : uset g_console "0"
+00:00:06.971 : uset g_fps "0"
+00:00:06.971 : uset ui_tooltip_delay "0.4"
+00:00:06.971 : uset r_imgui_scale "1.0"
+00:00:06.971 : uset r_windowed_borderless "-1"
+00:00:06.971 : uset r_fullscreen_borderless "-1"
+00:00:06.971 : uset r_fullscreen "1"
+00:00:06.971 : uset r_output "-1"
+00:00:06.971 : uset r_adapter "-1"
+00:00:06.971 : uset r_vsync "1"
+00:00:06.971 : uset r_anisotropy_factor "0.1875"
+00:00:06.971 : uset r_texture_detail "1"
+00:00:06.971 : uset cf_beacon_light "1"
+00:00:06.971 : uset cf_asus_aura "1"
+00:00:06.971 : uset cf_razer_chroma "1"
+00:00:06.971 : uset v_bug_break "0"
+00:00:06.971 : uset t_ignore_hmd_timing "0"
+00:00:06.971 : uset t_limit_fps_inactive "31"
+00:00:06.971 : uset t_limit_fps "300"
+00:00:06.971 : uset t_locked_fps "0"
+00:00:06.971 : uset t_averaging_window_duration "100"
+00:00:06.971 : uset t_averaging_window_length "10"
+00:00:06.987 : [lang] Language autodetection: 409
+00:00:07.024 : Selected language: en_gb
+00:00:07.024 : Euro Truck Simulator 2 init ver.1.55.1.5s (rev. 6c06bc0a933c)
+00:00:07.025 : [gfx] Render device override: dx11
+00:00:07.025 : [gfx] Selected rendering device: dx11
+00:00:07.027 : [nvapi] NVAPI not detected. (-2)
+00:00:07.906 : [gfx] AGS initialized
+00:00:07.906 : [ags] GPU: 0 (AMD Radeon(TM) Graphics)
+00:00:07.906 : [ags] AMD EyeFinity disabled
+00:00:08.021 : [net]  LOG INFO: Started
+00:00:08.033 : [ACHIEVEMENTS] Loaded achievement data with 101 achievements.
+00:00:08.034 : Setting UI reference mode to: 1440x900...
+00:00:08.036 : [dxgi] Detected following adapters:
+00:00:08.042 : [dxgi] 0 - AMD Radeon(TM) Graphics (32.0.21013.1000) [486 MB]
+00:00:08.047 : [dxgi] Using adapter: AMD Radeon(TM) Graphics (32.0.21013.1000) [486 MB]
+00:00:08.048 : [gfx] Using the DXGI display backend
+00:00:08.179 : [dx11] Using SM5X rendering path
+00:00:08.181 : [dxgi] Selected swapchain color mode:
+00:00:08.181 : [disp] srgb (sdr) - sRGB - B8G8R8A8_UNORM_SRGB +native
+00:00:08.227 : [win] new windowed size: 144 1
+00:00:08.227 : Window resize notification received: 144 1
+00:00:08.227 : [dxgi] Resizing backbuffers: 144 1 (flags: 800)
+00:00:08.229 : [dx11] Backbuffer acquired
+00:00:08.229 : [dx11] Backbuffer released
+00:00:08.230 : [dxgi] Resizing backbuffers: 1440 900 (flags: 800)
+00:00:08.231 : [dx11] Backbuffer acquired
+00:00:08.234 : [disp] Adapter 0:  on DXGI backend
+00:00:08.234 : [disp] Display 0 : \\.\DISPLAY1 - CRTC @ (0, 0, 144, 1)
+00:00:08.234 : [disp] Detected color modes:
+00:00:08.234 : [disp] srgb (sdr) - sRGB - B8G8R8A8_UNORM_SRGB +native
+00:00:08.234 : [disp] bt709_lim (sdr) - BT.709 Limited - B8G8R8A8_UNORM +native
+00:00:08.234 : [disp] Display MinLum: 0.004600, MaxLum 616.000000, MaxAvgLum: 400.000000
+00:00:08.671 : [r_effect] Rescan took 0.4s
+00:00:09.543 : [sound] Available drivers: #1
+00:00:09.543 : [sound] Driver 0 = Динамики (Realtek High Definition Audio) (48000 Hz) ({1db0732f-ddf6-4cc1-9845-5130574120b5})
+00:00:09.701 : [sound] Selecting default audio driver (0).
+00:00:09.877 : Game is running on Steamdeck: no, g_steam_steamdeck_mode 0
+00:00:09.882 : [di8] Initializing device '@@keyboard@@' as 'keyboard'
+00:00:09.886 : [di8] Initializing device '@@i_mouse@@' as 'mouse'
+00:00:10.051 : [net] SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+00:00:10.051 : [net] HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+00:00:10.051 : [net] LINK ERRO: Unable to connect.
+00:00:10.067 : [net] SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+00:00:10.067 : [net] HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+00:00:10.067 : [net] LINK ERRO: Unable to connect.
+00:00:10.093 : [dx11] Backbuffer released
+00:00:10.096 : [win] new windowed size: 166 52
+00:00:10.096 : Window resize notification received: 166 52
+00:00:10.096 : [dxgi] Resizing backbuffers: 166 52 (flags: 800)
+00:00:10.099 : [dx11] Backbuffer acquired
+00:00:10.102 : [win] new windowed size: 1920 1080
+00:00:10.102 : Window resize notification received: 1920 1080
+00:00:10.102 : [dx11] Backbuffer released
+00:00:10.102 : [dxgi] Resizing backbuffers: 1920 1080 (flags: 800)
+00:00:10.104 : [dx11] Backbuffer acquired
+00:00:10.105 : [dx11] Backbuffer released
+00:00:10.105 : [dxgi] Resizing backbuffers: 1920 1080 (flags: 800)
+00:00:10.109 : [dx11] Backbuffer acquired
+00:00:10.121 : Banlist loading...
+00:00:10.121 : === BAN LIST ===
+00:00:10.121 : ================
+00:00:10.126 : [MP] Steam disconnected, no connection. Auto reconnect will start within 10.0 seconds.
+00:00:10.127 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:00:10.127 : [mod_package_manager] Received list of the steam workshop subscribed mods. (received 0 mods total, 0 loaded, 0 scheduled for download)
+00:00:10.127 : dispatch
+00:00:10.127 : server_cfg
+00:00:10.131 : exit
+00:00:12.199 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:00:18.214 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:00:22.198 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:00:27.180 : Enforcing 'floor_reflection: false' in '/model/ui/garage/desktop_garage.pmd' scene - there are no parts to be customized for reflection.
+00:00:28.029 : mm_flush_repeatedly
+00:00:28.059 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_actros_tuning.scs mounted.
+00:00:28.059 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_christmas.scs mounted.
+00:00:28.059 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_daf_2021.scs mounted.
+00:00:28.059 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_daf_tuning_pack.scs mounted.
+00:00:28.059 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_daf_xd.scs mounted.
+00:00:28.059 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_dragon.scs mounted.
+00:00:28.059 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_fantasy.scs mounted.
+00:00:28.059 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_farm_machinery.scs mounted.
+00:00:28.059 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_feldbinder.scs mounted.
+00:00:28.060 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_at.scs mounted.
+00:00:28.060 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_aus.scs mounted.
+00:00:28.060 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_be.scs mounted.
+00:00:28.060 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_bg.scs mounted.
+00:00:28.060 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_bz.scs mounted.
+00:00:28.060 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_ca.scs mounted.
+00:00:28.060 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_ch.scs mounted.
+00:00:28.061 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_cn.scs mounted.
+00:00:28.061 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_cz.scs mounted.
+00:00:28.061 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_de.scs mounted.
+00:00:28.061 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_dk.scs mounted.
+00:00:28.061 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_ee.scs mounted.
+00:00:28.061 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_es.scs mounted.
+00:00:28.061 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_fi.scs mounted.
+00:00:28.061 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_fr.scs mounted.
+00:00:28.061 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_hu.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_ie.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_it.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_jp.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_kr.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_lt.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_lv.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_n.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_nl.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_pl.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_pt.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_ro.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_ru.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_s.scs mounted.
+00:00:28.062 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_sc.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_sk.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_tr.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_uk.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_ukr.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_flags_us.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_goodyear.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_greek_paintjobs.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_halloween.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_heavy_cargo.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_hs_schoch.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_iveco_sway.scs mounted.
+00:00:28.063 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_jcb.scs mounted.
+00:00:28.064 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_kassbohrer.scs mounted.
+00:00:28.064 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_kogel.scs mounted.
+00:00:28.064 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_krone.scs mounted.
+00:00:28.064 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_lines.scs mounted.
+00:00:28.064 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_lunar_new_year.scs mounted.
+00:00:28.064 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_man_tgx_2020.scs mounted.
+00:00:28.064 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_metallics.scs mounted.
+00:00:28.064 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_metallics2.scs mounted.
+00:00:28.064 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_michelin.scs mounted.
+00:00:28.064 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_mighty_griffin.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_nature.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_oversize.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_pcg.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_phys_flags.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_pink_ribbon.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_pirates.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_prehistoric.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_raven.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_renault_etech_t.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_renault_t_tuning.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_rims.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_rocket_league.scs mounted.
+00:00:28.065 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_scania_s_2024e.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_schmitz.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_schwarzmuller.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_space.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_streetart.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_super_stripes.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_tirsan.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_toys.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_trailers.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_valentine.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_vikings.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_volvo_construction.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_volvo_fh_2021.scs mounted.
+00:00:28.066 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_volvo_fh_2024.scs mounted.
+00:00:28.067 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_volvo_tuning_pack.scs mounted.
+00:00:28.067 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_wielton.scs mounted.
+00:00:28.067 : [fs] device C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2/dlc_winter.scs mounted.
+00:00:28.068 : [net] SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+00:00:28.068 : [net] HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+00:00:28.068 : [net] LINK ERRO: Unable to connect.
+00:00:28.128 : uset s_cbeffects_mute "0"
+00:00:28.128 : uset s_voiceover_mute "0"
+00:00:28.128 : uset s_intro_music_mute "0"
+00:00:28.128 : uset s_ui_music_mute "0"
+00:00:28.128 : uset s_ui_mute "0"
+00:00:28.128 : uset s_navigation_mute "0"
+00:00:28.128 : uset s_music_mute "0"
+00:00:28.128 : uset s_radio_mute "0"
+00:00:28.128 : uset s_interior_mute "0"
+00:00:28.128 : uset s_ambient_mute "0"
+00:00:28.128 : uset s_world_mute "0"
+00:00:28.128 : uset s_traffic_mute "0"
+00:00:28.128 : uset s_trailer_mute "0"
+00:00:28.128 : uset s_truck_noise_mute "0"
+00:00:28.128 : uset s_truck_effects_mute "0"
+00:00:28.128 : uset s_truck_turbo_mute "0"
+00:00:28.128 : uset s_truck_exhaust_mute "0"
+00:00:28.128 : uset s_truck_engine_mute "0"
+00:00:28.128 : uset s_master_mute "0"
+00:00:28.128 : uset s_cbeffects_volume "0.5"
+00:00:28.128 : uset s_voiceover_volume "0.5"
+00:00:28.128 : uset s_intro_music_volume "0.5"
+00:00:28.128 : uset s_ui_music_volume "0.5"
+00:00:28.128 : uset s_ui_volume "0.5"
+00:00:28.128 : uset s_navigation_volume "0.5"
+00:00:28.128 : uset s_music_volume "0.5"
+00:00:28.128 : uset s_radio_volume "0.5"
+00:00:28.128 : uset s_interior_volume "0.5"
+00:00:28.128 : uset s_ambient_volume "0.5"
+00:00:28.128 : uset s_world_volume "0.5"
+00:00:28.128 : uset s_traffic_volume "0.5"
+00:00:28.128 : uset s_trailer_volume "0.5"
+00:00:28.128 : uset s_truck_noise_volume "0.5"
+00:00:28.128 : uset s_truck_effects_volume "0.5"
+00:00:28.128 : uset s_truck_turbo_volume "0.5"
+00:00:28.128 : uset s_truck_exhaust_volume "0.5"
+00:00:28.128 : uset s_truck_engine_volume "0.5"
+00:00:28.128 : uset s_master_volume "0.75"
+00:00:28.128 : uset r_interior "1"
+00:00:28.128 : uset r_steering_wheel "1"
+00:00:28.128 : uset g_eye_preset_5 ""
+00:00:28.128 : uset g_eye_preset_4 ""
+00:00:28.128 : uset g_eye_preset_3 ""
+00:00:28.128 : uset g_eye_preset_2 ""
+00:00:28.128 : uset g_eye_preset_1 ""
+00:00:28.128 : uset g_eye_enable "0"
+00:00:28.128 : uset g_cam_window_block "0.0"
+00:00:28.129 : uset g_toy_physics "1"
+00:00:28.129 : uset g_cam_auto_move_interior_mult "1.6"
+00:00:28.129 : uset g_cam_auto_move_speed "0.0"
+00:00:28.129 : uset g_cam_auto_center_delay "0.0"
+00:00:28.129 : uset g_cam_steering_reverse "1"
+00:00:28.129 : uset g_cam_steering_value "1.0"
+00:00:28.129 : uset g_cam_steering "0"
+00:00:28.129 : uset g_pedal_clutch_range "1.0"
+00:00:28.129 : uset g_brake_intensity "1.0"
+00:00:28.129 : uset g_steer_anim_range "900"
+00:00:28.129 : uset g_steer_autocenter "1"
+00:00:28.129 : uset g_clutch_brake "0.0"
+00:00:28.129 : uset g_hshifter_synchronized "1"
+00:00:28.129 : uset g_hshifter_split "3"
+00:00:28.129 : uset g_hshifter_layout_shifting "1"
+00:00:28.129 : uset g_hshifter_layout "splitter"
+00:00:28.129 : uset g_trans "0"
+00:00:28.129 : uset g_baked_vehicle "1"
+00:00:28.129 : uset g_force_economy_reset "0"
+00:00:28.129 : uset g_input_configured "1"
+00:00:28.130 : uset s_reverb_world "1"
+00:00:28.130 : uset s_reverb_cabin "1"
+00:00:28.130 : uset s_noise_aero "1"
+00:00:28.130 : uset s_noise_windows "1"
+00:00:28.130 : uset s_rumble_enabled "1"
+00:00:28.130 : uset s_reverse_enabled "1"
+00:00:28.130 : uset s_cb_radio_beep_type "roger01"
+00:00:28.130 : uset s_cb_radio_beep_own "0"
+00:00:28.130 : uset s_cb_radio_beep_enabled "1"
+00:00:28.130 : uset s_cb_radio_noise_enabled "1"
+00:00:28.130 : uset g_mp_name_tags "1"
+00:00:28.130 : uset g_chat_fade_out_timer "5"
+00:00:28.130 : uset g_chat_partial_fade_out "0"
+00:00:28.130 : uset g_chat_on_navigation "1"
+00:00:28.130 : uset g_chat_activate "1"
+00:00:28.130 : uset g_chat_close_automatic "0"
+00:00:28.130 : uset g_disable_beacons "0"
+00:00:28.130 : uset g_show_game_blockers "1"
+00:00:28.130 : uset g_show_game_elements "1"
+00:00:28.130 : uset g_hmd_no_3d_background "0"
+00:00:28.130 : uset g_hmd_no_special_menu "0"
+00:00:28.130 : uset g_hmd_reduced_cabin_movement "1"
+00:00:28.130 : uset g_hmd_no_artifical_movement "0"
+00:00:28.130 : uset g_eye_pause_gaze "3000"
+00:00:28.130 : uset g_eye_pause "0"
+00:00:28.131 : uset g_cam_blinker "0"
+00:00:28.131 : uset g_camera_horizon_lock "0.5"
+00:00:28.131 : uset g_cam_physics_value "1.0"
+00:00:28.131 : uset g_cam_physics "1"
+00:00:28.131 : uset g_blind_spot "1"
+00:00:28.131 : uset g_lane_assistant "0"
+00:00:28.131 : uset g_emergency_brake_mode "1"
+00:00:28.131 : uset g_emergency_brake "0"
+00:00:28.131 : uset g_acc "0.0"
+00:00:28.131 : uset g_auto_diff_lock "0"
+00:00:28.131 : uset g_automatic_high_beams "0"
+00:00:28.131 : uset g_automatic_headlights "0"
+00:00:28.131 : uset g_blinker_auto_off "1"
+00:00:28.131 : uset g_cruise_control_smart "5.0"
+00:00:28.131 : uset g_cruise_control_grid "5.0"
+00:00:28.131 : uset g_adaptive_shift "0.0"
+00:00:28.131 : uset g_fuel_simulation "0"
+00:00:28.131 : uset g_hardcore_simulation "0"
+00:00:28.131 : uset g_reg_setting "reg_setting.europe"
+00:00:28.131 : uset g_brake_light_all "0"
+00:00:28.131 : uset g_use_speed_limiter "1"
+00:00:28.131 : uset g_hud_speed_warning "0"
+00:00:28.131 : uset g_hud_speed_limit "1"
+00:00:28.132 : uset g_axle_drop_auto "1"
+00:00:28.132 : uset g_engine_start_auto "1"
+00:00:28.132 : uset g_motor_brake_auto "0"
+00:00:28.132 : uset g_retarder_auto "0"
+00:00:28.132 : uset g_cabin_suspension_stiffness "1.0"
+00:00:28.132 : uset g_suspension_stiffness "1.0"
+00:00:28.132 : uset g_trailer_stability "0.5"
+00:00:28.132 : uset g_driveshaft_torque "0.0"
+00:00:28.132 : uset g_truck_stability "0.5"
+00:00:28.132 : uset g_mpg "0"
+00:00:28.132 : uset g_gallon "0"
+00:00:28.132 : uset g_psi "0"
+00:00:28.132 : uset g_fahrenheit "0"
+00:00:28.132 : uset g_pounds "kg"
+00:00:28.132 : uset g_mph "0"
+00:00:28.132 : uset g_road_events "1.0"
+00:00:28.132 : uset g_detours "1.0"
+00:00:28.132 : uset g_online_billboards "1"
+00:00:28.132 : uset g_name_localization_secondary "0"
+00:00:28.132 : uset g_name_localization "1"
+00:00:28.132 : uset g_lang_set "1"
+00:00:28.132 : uset g_lang "en_gb"
+00:00:28.132 : uset g_cutscenes "1"
+00:00:28.132 : uset g_phys_mirrors "0"
+00:00:28.132 : uset g_world_map_zoom "0"
+00:00:28.132 : uset g_cargo_load_require_park_brake "0"
+00:00:28.132 : uset g_cargo_load_require_engine_off "1"
+00:00:28.132 : uset g_desktop_tour "0"
+00:00:28.132 : uset g_event_desktop_bcg_change "0"
+00:00:28.132 : uset g_event_desktop_bcg_restore "config"
+00:00:28.132 : uset g_last_event_desktop_bcg_change "1734307200"
+00:00:28.132 : uset g_show_always_wotr_event "0"
+00:00:28.132 : uset g_last_wotr_event_start "0"
+00:00:28.132 : uset g_multiplayer_backup_index "-1"
+00:00:28.132 : uset g_autoload_ignore_autosave "0"
+00:00:28.132 : uset g_start_in_truck "0"
+00:00:28.132 : uset g_park_brake_init "0"
+00:00:28.132 : uset g_trailer_advanced_coupling "0"
+00:00:28.132 : uset g_parking_difficulty "0"
+00:00:28.132 : uset g_simple_parking_doubles "1"
+00:00:28.132 : uset g_speed_warning "0"
+00:00:28.132 : uset g_voice_navigation_pack ""
+00:00:28.133 : uset g_voice_navigation "0"
+00:00:28.133 : uset g_job_distance "1.0"
+00:00:28.133 : uset g_job_distance_limit "-1.0"
+00:00:28.133 : uset g_income_factor "1.0"
+00:00:28.133 : uset g_currency "0"
+00:00:28.133 : uset g_bad_weather_factor "0.07"
+00:00:28.133 : uset g_truck_analysis_fold "0"
+00:00:28.133 : uset g_desktop_rnd "0"
+00:00:28.133 : uset g_desktop_bcg "config"
+00:00:28.133 : uset g_ui_map_align "1"
+00:00:28.133 : uset g_gps_routing_mode "0"
+00:00:28.133 : uset g_gps_navigation "3"
+00:00:28.133 : uset g_heavy_cargo_popup "1"
+00:00:28.133 : uset g_mirrors "1"
+00:00:28.133 : uset g_adviser_eta "1"
+00:00:28.133 : uset g_adviser_running_message "1"
+00:00:28.133 : uset g_adviser_auto_parking "1"
+00:00:28.133 : uset g_adviser_keep_hidden "0"
+00:00:28.133 : uset g_adviser "1"
+00:00:28.133 : uset g_desktop_tutorial "1"
+00:00:28.133 : uset g_tutorial "1"
+00:00:28.133 : uset g_fatigue "1"
+00:00:28.133 : uset g_time_zones "0"
+00:00:28.133 : uset g_police "1"
+00:00:28.133 : uset g_subtitles "0"
+00:00:28.133 : uset g_clock_24 "1"
+00:00:28.138 : [GET FILES] File /steam/profiles/7269736C6F6D37303931/ffb_lut.sii does not exist.
+00:00:28.160 : [GET FILES] File /steam/profiles/7269736C6F6D37303931/quick_replies.sii does not exist.
+00:00:28.268 : Set profile finished: rislom7091
+00:00:28.268 : Profile type: PC_steam_cloud
+00:00:28.289 : New profile selected: 'rislom7091'
+00:00:29.109 : [net] SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+00:00:29.109 : [net] HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.55.1.5s/en_gb?i=78DA3D8EB10E824010447F654B68CED983BB83D2C4C48A86682C0D0112AE010306D0ECC77B6074A67B7993DD35B3779BD2816EBE6F866522665A0388E6769CFCD013434169CB402CC7E244E5EBDDF664C8198D2B2DFED95159356D30CF63F5E87C3DD12FA25D6E00884B8DF98E7733BA14F1DF9634B392E8ED088313C5DBA0599985730D616410286784057B59C4CF6D3DC896F06A40817D005E133B36'
+00:00:29.109 : [net] LINK ERRO: Unable to connect.
+00:00:32.683 : [mods] Active 0 mods (local: 0, workshop: 0)
+00:00:32.697 : [net] SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+00:00:32.697 : [net] HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+00:00:32.697 : [net] LINK ERRO: Unable to connect.
+00:00:33.218 : game
+00:00:33.586 : <WARNING> Unfinished data chunk detected!
+00:00:34.231 : Collecting Vehicle definitions...
+00:00:34.295 : Loaded traffic trailers of type 'truck_semi': 26
+00:00:34.298 : Loaded traffic trailers of type 'truck_long': 0
+00:00:34.305 : Loaded traffic trailers of type 'train_cargo': 12
+00:00:34.313 : Loaded traffic trailers of type 'car': 7
+00:00:34.316 : Loaded traffic trailers of type 'bus': 0
+00:00:34.325 : Loaded traffic trailers of type 'truck': 33
+00:00:34.346 : Loaded traffic trailers of type 'tram': 72
+00:00:34.363 : Loaded traffic trailers of type 'train': 71
+00:00:34.371 : Loaded traffic trailers of type 'special': 11
+00:00:34.393 : Loaded traffic vehicles of type 'car': 96
+00:00:34.402 : Loaded traffic vehicles of type 'car_custom': 54
+00:00:34.412 : Loaded traffic vehicles of type 'truck': 40
+00:00:34.418 : Loaded traffic vehicles of type 'truck_light': 24
+00:00:34.423 : Loaded traffic vehicles of type 'truck_medium': 13
+00:00:34.426 : Loaded traffic vehicles of type 'truck_heavy': 5
+00:00:34.428 : Loaded traffic vehicles of type 'truck_long': 0
+00:00:34.434 : Loaded traffic vehicles of type 'truck_custom': 17
+00:00:34.440 : Loaded traffic vehicles of type 'bus': 27
+00:00:34.443 : Loaded traffic vehicles of type 'bus_custom': 4
+00:00:34.448 : Loaded traffic vehicles of type 'tram': 48
+00:00:34.453 : Loaded traffic vehicles of type 'train': 10
+00:00:34.457 : Loaded traffic vehicles of type 'train_wire': 29
+00:00:34.460 : Loaded traffic vehicles of type 'train_custom': 3
+00:00:34.470 : Loaded traffic vehicles of type 'police': 60
+00:00:34.474 : Loaded traffic vehicles of type 'fire': 35
+00:00:34.478 : Loaded traffic vehicles of type 'medical': 29
+00:00:34.481 : Loaded traffic vehicles of type 'escort_front': 1
+00:00:34.485 : Loaded traffic vehicles of type 'escort_back': 1
+00:00:34.488 : Loaded traffic vehicles of type 'special': 6
+00:00:34.488 : Loaded addon hookups: 218
+00:00:34.489 : Linking cities with countries...
+00:00:34.538 : Collecting prefab descriptors...
+00:00:34.672 : Loading prefab descriptors...
+00:00:34.843 : Loading ferry connections...
+00:00:34.844 : <ERROR> Cannot find source ferry data: ancona
+00:00:34.844 : <ERROR> Cannot find source ferry data: bari
+00:00:34.844 : Loading cargo trailer assignment...
+00:00:34.852 : <ERROR> Unable to find trailer by name 'trailer.cement_mix'. Skipping trailer definition for cargo '@@cn_concrete@@' (concrete). File: /def/cargo/concrete/cement_mix.sii
+00:00:34.852 : <WARNING> Cargo 'concrete' is not compatible with any trailer and will be ignored. (name: @@cn_concrete@@)
+00:00:34.904 : Loading company cargo assignment...
+00:00:35.249 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:00:36.402 : [physx] @0: Starting server.
+00:00:36.402 : [physx] @0: Creating reporter.
+00:00:36.402 : [physx] @0: Created foundation version 1.0.0.
+00:00:36.403 : [physx] @0: Created physics version 3.4.3.
+00:00:36.403 : [physx] @0: Initialized extensions.
+00:00:36.405 : [physx] @0: Created CPU dispatcher with 2 threads and logical CPU affinities:
+00:00:36.405 : [physx] @0: CPU          0   1   2   3   4   5   6   7
+00:00:36.405 : [physx] @0: thread   0   *   *   *   *   *   *   *   *
+00:00:36.405 : [physx] @0: thread   1   *   *   *   *   *   *   *   *
+00:00:36.405 : [physx] @0: Created convex cooking.
+00:00:36.405 : [physx] @0: Created fast triangle cooking.
+00:00:36.405 : [physx] @0: Created optimal triangle cooking.
+00:00:36.405 : [physx] @0: Creating simulation filter.
+00:00:36.407 : [bullet] Starting server
+00:00:36.410 : [physx] @0: Creating debug draw.
+00:00:36.448 : [GET FILES] File /steam/profiles/7269736C6F6D37303931/album/landmarks.sii does not exist.
+00:00:36.467 : Map '/map/europe.mbd' loading started ....
+00:00:36.488 : <WARNING> Excessive sector boundary detected! (sec+0014+0012, [59795, 55361])
+00:00:36.533 : <WARNING> Unable to find 'city.winsen' for 'City' 0x4CEAF944D5330001
+00:00:36.562 : <WARNING> Unable to find 'city.gedser' for 'City' 0x1051F2869A1002A
+00:00:36.563 : <WARNING> Unable to find 'city.gedser' for 'City' 0x3B69687DF1B0001
+00:00:36.577 : <WARNING> Unable to find 'city.koper' for 'City' 0x4A12BCCC0FC614B5
+00:00:36.602 : <WARNING> Unable to find 'city.ljubljana' for 'City' 0x4A12BCCC21463966
+00:00:36.602 : <WARNING> Unable to find 'city.ljubljana' for 'City' 0x4A12BCCCC64639DA
+00:00:36.603 : <WARNING> Unable to find 'city.ljubljana' for 'City' 0x4A12BCD403461E05
+00:00:36.607 : <WARNING> Unable to find 'city.rijeka' for 'City' 0x4A12BCCCD546125F
+00:00:36.609 : <WARNING> Unable to find 'city.rijeka' for 'City' 0x4CDF99EC1967043B
+00:00:36.621 : <WARNING> Unable to find 'city.maribor' for 'City' 0x4A12BCCCA1C61572
+00:00:36.651 : <WARNING> Unable to find 'city.osijek' for 'City' 0x4A12BCCCBC06084B
+00:00:36.651 : <WARNING> Unable to find 'city.osijek' for 'City' 0x4A12BCCCD4C60E8E
+00:00:36.653 : <WARNING> Unable to find 'city.szeged' for 'City' 0x14FF8EDA21000F7
+00:00:36.654 : <WARNING> Unable to find 'city.novi_sad' for 'City' 0x4A12BCD0EEC64763
+00:00:36.656 : <WARNING> Unable to find 'city.szeged' for 'City' 0x142EB1DDD100018
+00:00:36.659 : <WARNING> Unable to find 'city.resita' for 'City' 0x2C74B6FCBD160001
+00:00:36.660 : <WARNING> Unable to find 'city.beograd' for 'City' 0x4A12BCCCC0C60CC3
+00:00:36.660 : <WARNING> Unable to find 'city.beograd' for 'City' 0x4A12BCCCCA060767
+00:00:36.660 : <WARNING> Unable to find 'city.beograd' for 'City' 0x4A12BCD8DA86A533
+00:00:36.663 : <WARNING> Unable to find 'city.kaliningrad' for 'City' 0x2738E91C4BC10001
+00:00:36.665 : <WARNING> Unable to find 'city.kragujevac' for 'City' 0x4A12BCCC80460142
+00:00:36.665 : <WARNING> Unable to find 'city.nis' for 'City' 0x4A12BCCCA7C61334
+00:00:36.665 : <WARNING> Unable to find 'city.nis' for 'City' 0x4A12BCCCBC06158E
+00:00:36.669 : <WARNING> Unable to find 'city.nis' for 'City' 0x4A12BCCC9D0602E4
+00:00:36.670 : <WARNING> Unable to find 'city.nis' for 'City' 0x4A12BCD4F9C64319
+00:00:36.672 : <WARNING> Unable to find 'city.skopje' for 'City' 0x4A12BCCC06C6131C
+00:00:36.677 : <WARNING> Unable to find 'city.bitola' for 'City' 0x4A12BCCC54C60C2E
+00:00:36.677 : <WARNING> Unable to find 'city.bitola' for 'City' 0x4A12BCCCA2C620D2
+00:00:36.678 : <WARNING> Unable to find 'city.bitola' for 'City' 0x4A12BCD45446734A
+00:00:36.679 : <WARNING> Unable to find 'city.bitola' for 'City' 0x4D591080812F0000
+00:00:36.694 : <WARNING> Unable to find 'city.kavala' for 'City' 0x52C03083BF065FC0
+00:00:36.701 : <WARNING> Unable to find 'city.pskov' for 'City' 0x26FE9C9843490000
+00:00:36.702 : <WARNING> Unable to find 'city.pskov' for 'City' 0x219D98B4ABC70000
+00:00:36.703 : <WARNING> Unable to find 'city.pskov' for 'City' 0x26DEE88CBE090001
+00:00:36.703 : <WARNING> Unable to find 'city.pskov' for 'City' 0x26DEE978F8090000
+00:00:36.706 : <WARNING> Unable to find 'city.kavala' for 'City' 0x52C03083438658F0
+00:00:36.711 : <WARNING> Unable to find 'city.luga' for 'City' 0x219D990494070000
+00:00:36.711 : <WARNING> Unable to find 'city.luga' for 'City' 0x267F4B080C410001
+00:00:36.712 : <WARNING> Unable to find 'city.v_novgorod' for 'City' 0x348D1F9C950A0001
+00:00:36.713 : <WARNING> Unable to find 'city.petersburg' for 'City' 0x29676FF8268D03D7
+00:00:36.715 : <WARNING> Unable to find 'city.petersburg' for 'City' 0x26BA267CFB860000
+00:00:36.715 : <WARNING> Unable to find 'city.petersburg' for 'City' 0x26BA28B429060000
+00:00:36.715 : <WARNING> Unable to find 'city.petersburg' for 'City' 0x26BA2AC09DC60000
+00:00:36.715 : <WARNING> Unable to find 'city.petersburg' for 'City' 0x26BA2B84DF460000
+00:00:36.717 : <WARNING> Unable to find 'city.volkhov' for 'City' 0x348D21949D0A0001
+00:00:36.717 : <WARNING> Unable to find 'city.volkhov' for 'City' 0x3D3D6AEC96CA0000
+00:00:36.717 : <WARNING> Unable to find 'city.volkhov' for 'City' 0x3D3D6B54A64A0000
+00:00:36.717 : <WARNING> Unable to find 'city.kirishi' for 'City' 0x3DE08B24E4160000
+00:00:36.718 : <WARNING> Unable to find 'city.kirishi' for 'City' 0x420FBBA887D60AC6
+00:00:36.730 : <WARNING> Unable to find 'city.suzzara' for 'City' 0x7A0AF909BEB0000
+00:00:36.772 : <WARNING> Unable to find 'city.parma' for 'City' 0x7794BF639BB0001
+00:00:36.774 : <WARNING> Unable to find 'city.olbia' for 'City' 0x2C4FBD9C7A870000
+00:00:36.804 : <WARNING> Unable to find 'city.genova' for 'City' 0x76E9D6BFB9B0001
+00:00:36.807 : <WARNING> Unable to find 'city.sassari' for 'City' 0x2C4FADE0DFC70000
+00:00:36.807 : <WARNING> Unable to find 'city.sassari' for 'City' 0x2C4FB09CD0470000
+00:00:36.807 : <WARNING> Unable to find 'city.sassari' for 'City' 0x2C4FB21CE5070000
+00:00:36.807 : <WARNING> Unable to find 'city.olbia' for 'City' 0x2C4FBC04BE870000
+00:00:36.807 : <WARNING> Unable to find 'city.bonifacio' for 'City' 0x2F99EB34DD070001
+00:00:36.817 : <WARNING> Unable to find 'city.werlte' for 'City' 0x456B2570E7D102BC
+00:00:36.840 : <WARNING> Unable to find 'city.sassari' for 'City' 0x2C4FACBCDD070000
+00:00:37.151 : <ERROR> Missing data for ferry item! (ferry.gedser, uid: 0x35A5A2A85BB0001)
+00:00:37.192 : <ERROR> Missing data for ferry item! (ferry.portotorres, uid: 0x2FEEFBFCC9C70001)
+00:00:37.210 : Map base sectors successfully loaded.
+00:00:37.210 : Map loaded
+00:00:37.513 : Loading save <MEMFILE><UFS>/steam/profiles/7269736C6F6D37303931/save/autosave/game.sii
+00:00:37.555 : Route data generation started.
+00:00:37.714 : Route data generation finished.
+00:00:37.755 : Road network navigation caching started.
+00:00:37.886 : Cached navigation loaded
+00:00:37.934 : Current profile saved.
+00:00:38.271 : Garage update started.
+00:00:38.272 : <ERROR> Garage prefab not found! (rijeka)
+00:00:38.355 : Garage update finished.
+00:00:39.630 : [actor] Initialized at [-9724.8;41.0;18383.7]
+00:00:39.858 : Enforcing 'floor_reflection: false' in '/model/ui/garage/desktop_garage.pmd' scene - there are no parts to be customized for reflection.
+00:00:39.988 : Current profile saved.
+00:00:43.336 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:00:50.064 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:00:58.220 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.jcb_dmp6t2' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowbed/ch_3_lod0.pmd'
+00:01:00.324 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:01:19.335 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:01:30.380 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:01:52.213 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:01:58.247 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:01:58.493 : Nothing to activate
+00:01:58.515 : Nothing to activate
+00:01:58.540 : Nothing to activate
+00:01:58.574 : Nothing to activate
+00:02:01.280 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:02:06.295 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:02:12.216 : Enforcing 'floor_reflection: false' in '/model/ui/garage/desktop_garage.pmd' scene - there are no parts to be customized for reflection.
+00:02:12.500 : Current profile saved.
+00:02:15.449 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:02:19.537 : <ERROR> [fmod] (44) The specified URL couldn't be resolved.
+00:02:19.537 : <ERROR> [sound] Failed to initialize sound 'https://radio.truckers.fm/'.
+00:02:38.931 : <ERROR> Invalid curve model part variations detected. basic, in curve.blke86 uid:0x4E4113201C0F4162
+00:02:38.932 : <ERROR> Invalid curve model part variations detected. basic, in curve.blke86 uid:0x4E411320590F42C3
+00:02:38.932 : <ERROR> Invalid curve model part variations detected. basic, in curve.blke86 uid:0x4E411320644F42CD
+00:02:57.455 : <ERROR> Invalid curve model part variations detected. basic, in curve.blke86 uid:0x4E411320F98F42BC
+00:03:03.487 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.vol_ew240emh' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowbed/ch_3_lod0.pmd'
+00:03:46.274 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFDE70BE95)
+00:03:46.275 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFDE70BE95)
+00:03:51.138 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:04:30.998 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.jcb_th540180' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowbed/ch_3_lod0.pmd'
+00:05:00.702 : <ERROR> Invalid curve model part variations detected. basic, in curve.blke86 uid:0x4E411320F98F42BC
+00:05:06.018 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFDE70BE95)
+00:05:06.018 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFDE70BE95)
+00:05:21.132 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.jcb_dmphtd5e' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_flatbed/flatbed_lod0.pmd'
+00:05:21.503 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFA170BF14)
+00:05:21.503 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFA170BF14)
+00:05:40.503 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.volvo_sd160b' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowbed/ch_3_lod0.pmd'
+00:06:17.601 : Game save completed
+00:07:08.891 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.volvo_sd160b' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowbed/ch_3_lod0.pmd'
+00:07:37.119 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:09:44.084 : [gate_trigger] Activated gate trigger at [-7312.4;37.9;16059.2]
+00:09:44.085 : Nothing to activate
+00:09:44.135 : Nothing to activate
+00:10:02.214 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.aircond' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowloader/ch_2_lod0.pmd'
+00:10:19.167 : [actor] Teleported from [-7306.9;37.6;15828.2] to [-9734.2;41.0;18427.7]
+00:10:20.400 : Game save completed
+00:10:32.678 : Current profile saved.
+00:11:09.505 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.aircond' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowloader/ch_2_lod0.pmd'
+00:11:23.183 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:11:44.349 : Game save completed
+00:11:51.662 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.aircond' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowloader/ch_2_lod0.pmd'
+00:12:22.136 : <ERROR> Invalid curve model part variations detected. basic, in curve.blke86 uid:0x4E4113201C0F4162
+00:12:22.136 : <ERROR> Invalid curve model part variations detected. basic, in curve.blke86 uid:0x4E411320590F42C3
+00:12:22.137 : <ERROR> Invalid curve model part variations detected. basic, in curve.blke86 uid:0x4E411320644F42CD
+00:12:37.352 : <ERROR> Invalid curve model part variations detected. basic, in curve.blke86 uid:0x4E411320F98F42BC
+00:13:22.010 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFDE70BE95)
+00:13:22.010 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFDE70BE95)
+00:13:49.065 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.jcb_ft4220' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowbed/ch_3_lod0.pmd'
+00:14:00.414 : <ERROR> Invalid curve model part variations detected. basic, in curve.blke86 uid:0x4E411320F98F42BC
+00:14:06.269 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFDE70BE95)
+00:14:06.269 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFDE70BE95)
+00:14:22.353 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFA170BF14)
+00:14:22.353 : <ERROR> [prefab] Unable to find semaphore/gate model 'singletr'. Please use different semaphores or ensure you are placing prefab in the correct country. (0xB1BEECDFA170BF14)
+00:14:59.559 : Enforcing 'floor_reflection: false' in '/model/ui/garage/desktop_garage.pmd' scene - there are no parts to be customized for reflection.
+00:15:01.324 : Current profile saved.
+00:15:09.147 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:16:48.200 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.helicopter' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowloader/ch_2_lod0.pmd'
+00:17:57.626 : [used_vehicles] 1 used truck offers have expired (20 offers valid)
+00:18:08.997 : Game save completed
+00:18:21.959 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.roller' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowbed/ch_3_lod0.pmd'
+00:18:30.214 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.helicopter' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowloader/ch_2_lod0.pmd'
+00:18:55.180 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:22:04.906 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.aircond' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowloader/ch_2_lod0.pmd'
+00:22:14.553 : [trigger] Handled action (Parking HUD activation (auto reset))
+00:22:14.997 : [trigger] Reset action (Parking HUD activation (auto reset))
+00:22:18.453 : [trigger] Handled action (Parking HUD activation (auto reset))
+00:22:19.040 : [trigger] Reset action (Parking HUD activation (auto reset))
+00:22:25.373 : [trigger] Handled action (Parking HUD activation (auto reset))
+00:22:26.422 : [trigger] Reset action (Parking HUD activation (auto reset))
+00:22:41.161 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:22:41.891 : Enforcing 'floor_reflection: false' in '/model/ui/garage/desktop_garage.pmd' scene - there are no parts to be customized for reflection.
+00:22:43.008 : Current profile saved.
+00:24:34.696 : Enforcing 'floor_reflection: false' in '/model/ui/garage/desktop_garage.pmd' scene - there are no parts to be customized for reflection.
+00:24:34.767 : Current profile saved.
+00:25:49.242 : Game save completed
+00:25:53.272 : [gate_trigger] Activated gate trigger at [-7312.4;37.9;16059.2]
+00:25:53.273 : Nothing to activate
+00:25:53.321 : Nothing to activate
+00:25:53.410 : Nothing to activate
+00:25:59.594 : Enforcing 'floor_reflection: false' in '/model/ui/garage/desktop_garage.pmd' scene - there are no parts to be customized for reflection.
+00:25:59.649 : Current profile saved.
+00:27:38.879 : Nothing to activate
+00:27:39.039 : Nothing to activate
+00:27:39.100 : Nothing to activate
+00:27:39.214 : Nothing to activate
+00:27:39.311 : Nothing to activate
+00:27:39.387 : Nothing to activate
+00:27:39.430 : Nothing to activate
+00:27:39.588 : Nothing to activate
+00:27:39.605 : Nothing to activate
+00:28:14.348 : Nothing to activate
+00:28:14.369 : Nothing to activate
+00:28:14.403 : Nothing to activate
+00:28:14.452 : Nothing to activate
+00:28:14.487 : Nothing to activate
+00:28:14.618 : Nothing to activate
+00:28:14.652 : Nothing to activate
+00:28:14.687 : Nothing to activate
+00:28:14.759 : Nothing to activate
+00:28:14.832 : Nothing to activate
+00:28:14.870 : Nothing to activate
+00:28:14.900 : Nothing to activate
+00:28:19.172 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:28:21.268 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.aircond' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowbed/ch_3_lod0.pmd'
+00:28:26.436 : Nothing to activate
+00:28:26.485 : Nothing to activate
+00:28:26.500 : Nothing to activate
+00:28:26.534 : Nothing to activate
+00:28:26.568 : Nothing to activate
+00:28:26.601 : Nothing to activate
+00:28:26.651 : Nothing to activate
+00:28:26.767 : Nothing to activate
+00:28:26.816 : Nothing to activate
+00:28:26.835 : Nothing to activate
+00:28:26.868 : Nothing to activate
+00:28:26.902 : Nothing to activate
+00:28:26.935 : Nothing to activate
+00:28:26.981 : Nothing to activate
+00:28:27.001 : Nothing to activate
+00:28:27.035 : Nothing to activate
+00:28:27.068 : Nothing to activate
+00:28:27.102 : Nothing to activate
+00:28:27.148 : Nothing to activate
+00:28:27.168 : Nothing to activate
+00:28:27.314 : Nothing to activate
+00:28:27.334 : Nothing to activate
+00:28:27.509 : Nothing to activate
+00:28:27.667 : Nothing to activate
+00:28:27.702 : Nothing to activate
+00:28:27.735 : Nothing to activate
+00:28:27.868 : Nothing to activate
+00:28:27.901 : Nothing to activate
+00:28:27.934 : Nothing to activate
+00:28:36.598 : Nothing to activate
+00:28:36.613 : Nothing to activate
+00:28:36.652 : Nothing to activate
+00:28:36.685 : Nothing to activate
+00:28:36.836 : Nothing to activate
+00:28:36.869 : Nothing to activate
+00:28:36.903 : Nothing to activate
+00:28:37.021 : Nothing to activate
+00:28:37.052 : Nothing to activate
+00:28:37.086 : Nothing to activate
+00:28:37.150 : Nothing to activate
+00:28:39.507 : Enforcing 'floor_reflection: false' in '/model/ui/garage/desktop_garage.pmd' scene - there are no parts to be customized for reflection.
+00:28:39.619 : Current profile saved.
+00:30:47.055 : [trigger] Handled action (Parking HUD activation (auto reset))
+00:30:55.967 : [used_vehicles] 1 used truck offers have expired (19 offers valid)
+00:31:07.506 : [trigger] Reset action (Parking HUD activation (auto reset))
+00:31:14.228 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:31:40.344 : Nothing to activate
+00:31:40.378 : Nothing to activate
+00:31:40.413 : Nothing to activate
+00:31:40.459 : Nothing to activate
+00:31:40.514 : Nothing to activate
+00:31:40.530 : Nothing to activate
+00:31:40.728 : Nothing to activate
+00:31:40.761 : Nothing to activate
+00:31:40.794 : Nothing to activate
+00:31:40.828 : Nothing to activate
+00:31:40.914 : Nothing to activate
+00:31:40.946 : Nothing to activate
+00:31:40.993 : Nothing to activate
+00:31:41.145 : Nothing to activate
+00:31:41.178 : Nothing to activate
+00:31:41.212 : Nothing to activate
+00:31:41.343 : Nothing to activate
+00:31:41.381 : Nothing to activate
+00:31:41.427 : Nothing to activate
+00:32:03.568 : <ERROR> [traffic_trailer] Cannot find cargo 'cargo.aircond' definition, abort loading cargo on trailer with chassis model: '/vehicle/trailer_eu/scs_lowloader/ch_2_lod0.pmd'
+00:33:09.840 : Game save completed
+00:33:27.645 : [used_vehicles] 1 used truck offers have expired (18 offers valid)
+00:33:27.752 : Game save completed
+00:33:49.074 : Current profile saved.
+00:33:49.573 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:33:50.787 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:33:51.326 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:33:51.353 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:33:51.824 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:33:59.139 : <ERROR> [MP] Error: Steam log on failed - Retrying.
+00:34:03.873 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:03.896 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:04.886 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:04.907 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:05.487 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:06.006 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:06.034 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:06.492 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:08.273 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:08.794 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:09.398 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:09.425 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:10.221 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:34:10.245 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:37:01.801 : [used_vehicles] 6 used truck offers have been generated (24 offers valid)
+00:37:01.809 : [used_vehicles] 7 used truck offers have been generated (31 offers valid)
+00:37:01.930 : Game save completed
+00:37:06.669 : Enforcing 'floor_reflection: false' in '/model/ui/garage/desktop_garage.pmd' scene - there are no parts to be customized for reflection.
+00:37:06.763 : Current profile saved.
+00:37:13.447 : Enforcing 'floor_reflection: false' in '/model/ui/garage/desktop_garage.pmd' scene - there are no parts to be customized for reflection.
+00:37:13.554 : Current profile saved.
+00:37:24.309 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:37:24.870 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:37:31.453 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:37:32.930 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:37:38.024 : <ERROR> Failed to find service prefab uid:0x4A12BCCC07060C50
+00:37:44.476 : Game save completed
+00:37:53.284 : quit
+00:37:53.349 : Game save completed
+00:37:54.364 : [physx] @100040: Destroying debug draw.
+00:37:54.372 : [physx] @0: Stopping server.
+00:37:54.373 : [physx] @0: Destroying simulation filter.
+00:37:54.373 : [physx] @0: Destroying optimal triangle cooking.
+00:37:54.373 : [physx] @0: Destroying fast triangle cooking.
+00:37:54.373 : [physx] @0: Destroying convex cooking.
+00:37:54.373 : [physx] @0: Destroying CPU dispatcher.
+00:37:54.374 : [physx] @0: Deinitializing extensions.
+00:37:54.374 : [physx] @0: Destroying physics.
+00:37:54.780 : [physx] @0: Destroying foundation.
+00:37:54.780 : [physx] @0: Destroying reporter.
+00:37:54.781 : [bullet] Stopping server
+00:37:54.858 : [sound] Sound library - shutdown.
+00:37:54.858 : [sound] Sound system - shutdown.
+00:37:55.255 : [sound] FMOD libraries released.
+00:37:56.438 : [net]  LOG INFO: Stopped
+00:37:56.440 : [hashfs] dlc_winter.scs: Unmounted.
+00:37:56.441 : [hashfs] dlc_wielton.scs: Unmounted.
+00:37:56.442 : [hashfs] dlc_volvo_tuning_pack.scs: Unmounted.
+00:37:56.442 : [hashfs] dlc_volvo_fh_2024.scs: Unmounted.
+00:37:56.443 : [hashfs] dlc_volvo_fh_2021.scs: Unmounted.
+00:37:56.444 : [hashfs] dlc_volvo_construction.scs: Unmounted.
+00:37:56.445 : [hashfs] dlc_vikings.scs: Unmounted.
+00:37:56.446 : [hashfs] dlc_valentine.scs: Unmounted.
+00:37:56.446 : [hashfs] dlc_trailers.scs: Unmounted.
+00:37:56.447 : [hashfs] dlc_toys.scs: Unmounted.
+00:37:56.447 : [hashfs] dlc_tirsan.scs: Unmounted.
+00:37:56.447 : [hashfs] dlc_super_stripes.scs: Unmounted.
+00:37:56.448 : [hashfs] dlc_streetart.scs: Unmounted.
+00:37:56.448 : [hashfs] dlc_space.scs: Unmounted.
+00:37:56.449 : [hashfs] dlc_schwarzmuller.scs: Unmounted.
+00:37:56.449 : [hashfs] dlc_schmitz.scs: Unmounted.
+00:37:56.449 : [hashfs] dlc_scania_s_2024e.scs: Unmounted.
+00:37:56.450 : [hashfs] dlc_rocket_league.scs: Unmounted.
+00:37:56.450 : [hashfs] dlc_rims.scs: Unmounted.
+00:37:56.451 : [hashfs] dlc_renault_t_tuning.scs: Unmounted.
+00:37:56.451 : [hashfs] dlc_renault_etech_t.scs: Unmounted.
+00:37:56.451 : [hashfs] dlc_raven.scs: Unmounted.
+00:37:56.452 : [hashfs] dlc_prehistoric.scs: Unmounted.
+00:37:56.452 : [hashfs] dlc_pirates.scs: Unmounted.
+00:37:56.452 : [hashfs] dlc_pink_ribbon.scs: Unmounted.
+00:37:56.452 : [hashfs] dlc_phys_flags.scs: Unmounted.
+00:37:56.453 : [hashfs] dlc_pcg.scs: Unmounted.
+00:37:56.453 : [hashfs] dlc_oversize.scs: Unmounted.
+00:37:56.453 : [hashfs] dlc_nature.scs: Unmounted.
+00:37:56.454 : [hashfs] dlc_mighty_griffin.scs: Unmounted.
+00:37:56.454 : [hashfs] dlc_michelin.scs: Unmounted.
+00:37:56.455 : [hashfs] dlc_metallics2.scs: Unmounted.
+00:37:56.455 : [hashfs] dlc_metallics.scs: Unmounted.
+00:37:56.456 : [hashfs] dlc_man_tgx_2020.scs: Unmounted.
+00:37:56.457 : [hashfs] dlc_lunar_new_year.scs: Unmounted.
+00:37:56.457 : [hashfs] dlc_lines.scs: Unmounted.
+00:37:56.457 : [hashfs] dlc_krone.scs: Unmounted.
+00:37:56.458 : [hashfs] dlc_kogel.scs: Unmounted.
+00:37:56.458 : [hashfs] dlc_kassbohrer.scs: Unmounted.
+00:37:56.459 : [hashfs] dlc_jcb.scs: Unmounted.
+00:37:56.459 : [hashfs] dlc_iveco_sway.scs: Unmounted.
+00:37:56.459 : [hashfs] dlc_hs_schoch.scs: Unmounted.
+00:37:56.460 : [hashfs] dlc_heavy_cargo.scs: Unmounted.
+00:37:56.460 : [hashfs] dlc_halloween.scs: Unmounted.
+00:37:56.461 : [hashfs] dlc_greek_paintjobs.scs: Unmounted.
+00:37:56.461 : [hashfs] dlc_goodyear.scs: Unmounted.
+00:37:56.462 : [hashfs] dlc_flags_us.scs: Unmounted.
+00:37:56.462 : [hashfs] dlc_flags_ukr.scs: Unmounted.
+00:37:56.462 : [hashfs] dlc_flags_uk.scs: Unmounted.
+00:37:56.462 : [hashfs] dlc_flags_tr.scs: Unmounted.
+00:37:56.463 : [hashfs] dlc_flags_sk.scs: Unmounted.
+00:37:56.463 : [hashfs] dlc_flags_sc.scs: Unmounted.
+00:37:56.463 : [hashfs] dlc_flags_s.scs: Unmounted.
+00:37:56.464 : [hashfs] dlc_flags_ru.scs: Unmounted.
+00:37:56.464 : [hashfs] dlc_flags_ro.scs: Unmounted.
+00:37:56.466 : [hashfs] dlc_flags_pt.scs: Unmounted.
+00:37:56.466 : [hashfs] dlc_flags_pl.scs: Unmounted.
+00:37:56.467 : [hashfs] dlc_flags_nl.scs: Unmounted.
+00:37:56.467 : [hashfs] dlc_flags_n.scs: Unmounted.
+00:37:56.468 : [hashfs] dlc_flags_lv.scs: Unmounted.
+00:37:56.468 : [hashfs] dlc_flags_lt.scs: Unmounted.
+00:37:56.469 : [hashfs] dlc_flags_kr.scs: Unmounted.
+00:37:56.470 : [hashfs] dlc_flags_jp.scs: Unmounted.
+00:37:56.470 : [hashfs] dlc_flags_it.scs: Unmounted.
+00:37:56.471 : [hashfs] dlc_flags_ie.scs: Unmounted.
+00:37:56.472 : [hashfs] dlc_flags_hu.scs: Unmounted.
+00:37:56.472 : [hashfs] dlc_flags_fr.scs: Unmounted.
+00:37:56.472 : [hashfs] dlc_flags_fi.scs: Unmounted.
+00:37:56.473 : [hashfs] dlc_flags_es.scs: Unmounted.
+00:37:56.473 : [hashfs] dlc_flags_ee.scs: Unmounted.
+00:37:56.474 : [hashfs] dlc_flags_dk.scs: Unmounted.
+00:37:56.474 : [hashfs] dlc_flags_de.scs: Unmounted.
+00:37:56.474 : [hashfs] dlc_flags_cz.scs: Unmounted.
+00:37:56.475 : [hashfs] dlc_flags_cn.scs: Unmounted.
+00:37:56.475 : [hashfs] dlc_flags_ch.scs: Unmounted.
+00:37:56.476 : [hashfs] dlc_flags_ca.scs: Unmounted.
+00:37:56.477 : [hashfs] dlc_flags_bz.scs: Unmounted.
+00:37:56.477 : [hashfs] dlc_flags_bg.scs: Unmounted.
+00:37:56.479 : [hashfs] dlc_flags_be.scs: Unmounted.
+00:37:56.479 : [hashfs] dlc_flags_aus.scs: Unmounted.
+00:37:56.479 : [hashfs] dlc_flags_at.scs: Unmounted.
+00:37:56.480 : [hashfs] dlc_feldbinder.scs: Unmounted.
+00:37:56.480 : [hashfs] dlc_farm_machinery.scs: Unmounted.
+00:37:56.480 : [hashfs] dlc_fantasy.scs: Unmounted.
+00:37:56.481 : [hashfs] dlc_dragon.scs: Unmounted.
+00:37:56.482 : [hashfs] dlc_daf_xd.scs: Unmounted.
+00:37:56.482 : [hashfs] dlc_daf_tuning_pack.scs: Unmounted.
+00:37:56.483 : [hashfs] dlc_daf_2021.scs: Unmounted.
+00:37:56.483 : [hashfs] dlc_christmas.scs: Unmounted.
+00:37:56.484 : [hashfs] dlc_actros_tuning.scs: Unmounted.
+00:37:56.590 : [dx11] Backbuffer released
+00:37:56.850 : [gfx] AGS deinitialized
+00:37:56.968 : [hashfs] base_cfg.scs: Unmounted.
+00:37:56.969 : [hashfs] locale.scs: Unmounted.
+00:37:56.972 : [hashfs] core.scs: Unmounted.
+00:37:56.972 : [hashfs] def.scs: Unmounted.
+00:37:56.976 : [hashfs] base_share.scs: Unmounted.
+00:37:56.978 : [hashfs] base_vehicle.scs: Unmounted.
+00:37:56.981 : [hashfs] base_map.scs: Unmounted.
+00:37:56.982 : [hashfs] base.scs: Unmounted.
+00:37:56.984 : [hashfs] effect.scs: Unmounted.

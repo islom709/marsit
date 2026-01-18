@@ -1,0 +1,46 @@
+.container {
+    width: 85%;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.card {
+    padding: 5px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    color: #fff;
+    box-shadow: 0px 4px 13.3px 0px #00000040;
+
+}
+
+.main-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+img{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+p{
+    color: black;
+}
+h1{
+    color: black;
+}
+button{
+    width: 115px;
+    background-color: green;
+    padding: 10px;
+    border-radius: 10px;
+}
+

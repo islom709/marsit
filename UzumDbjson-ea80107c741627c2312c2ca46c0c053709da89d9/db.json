@@ -1,0 +1,59 @@
+{
+  "products": [
+    {
+      "id": "e5bd",
+      "title": "123",
+      "number": "123",
+      "old_price": "123",
+      "monthly_payment": "123",
+      "catygory": "12312",
+      "rating": "123",
+      "reviews": "123",
+      "photo": "https://storage.myseldon.com/news-pict-98/981397CA359D6511AF0D90C4C7C25C11"
+    },
+    {
+      "id": "46d3",
+      "title": "Iphone",
+      "number": "2300",
+      "old_price": "2450",
+      "monthly_payment": "340",
+      "catygory": "telephone",
+      "rating": "4.5",
+      "reviews": "3100",
+      "photo": "https://image.made-in-china.com/2f0j00siMcLtvzCSpV/a-Grade-Second-Hand-Mobile-Phone-Unlocked-5g-Ultramarine-Pink-6-1-Inches-Us-Version-Smart-Mobile-Phone-16-512g.jpg"
+    },
+    {
+      "id": "5f24",
+      "title": "emirhan",
+      "number": "3000",
+      "old_price": "31100",
+      "monthly_payment": "3100",
+      "catygory": "Telephone",
+      "rating": "2100",
+      "reviews": "1233",
+      "photo": "https://minapi.beemarket.uz/prod-media/productImages/175817600752BUqgklxz5v.webp"
+    },
+    {
+      "id": "5bff",
+      "title": "Kungaboqar yog'i Oila tanlovi, tozalangan va xidsizlantirilgan, 90…",
+      "number": "13000",
+      "old_price": "15000",
+      "monthly_payment": "1560",
+      "catygory": "oziq-ovqat",
+      "rating": "4.9",
+      "reviews": "",
+      "photo": ""
+    },
+    {
+      "id": "4ff1",
+      "title": "123",
+      "number": "123",
+      "old_price": "123",
+      "monthly_payment": "123",
+      "catygory": "12312",
+      "rating": "123",
+      "reviews": "123",
+      "photo": "https://www.financialexpress.com/wp-content/uploads/2025/05/Untitled-design-2025-05-21T080237.162.jpg"
+    }
+  ]
+}

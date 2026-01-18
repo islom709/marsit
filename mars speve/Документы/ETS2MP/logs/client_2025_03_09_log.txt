@@ -1,0 +1,54 @@
+**********  Log started on: 20:53:41
+[20:53:41] <error> Cannot open config.txt file!
+[20:53:41] <error> Cannot open config.dat file!
+[20:53:41] <info> Operating system: Windows 11 (version 10.0.22631)
+[20:53:41] <info> Command line: "D:\SteamLibrary\steamapps\common\Euro Truck Simulator 2\bin\win_x64\eurotrucks2.exe"
+[20:53:41] <info> CPU: AMD Ryzen 5 7520U with Radeon Graphics         
+[20:53:41] <info> Game: Euro Truck Simulator 2, 1.53.3.19
+[20:53:41] <info> Client: ETS2MP, 0.2.5.6.2 [490096b2]
+[20:53:41] <info> Build time: Feb 25 2025 08:54:36
+[20:53:41] <info> [p3api] Base address: 00007FF55A760000 Signature: 8212d6e187ee
+[20:53:41] <info> [ufs] Home directory: C:\Users\user\Documents\ETS2MP
+[20:53:41] <info> [ufs] Data directory: C:\Users\user\AppData\Roaming\TruckersMP\installation
+[20:53:42] <info> [net] [http async] Creating thread(s)[1]...
+[20:53:42] <info> [net] [http async] Thread(s) created.
+[20:53:42] <info> [client] Initialized successfully.
+[20:53:50] <info> [d3d11] Initializing device...
+[20:53:50] <info> [dxgi] Version: 32.0.12033.1030
+[20:53:50] <info> [dxgi] Adapter: AMD Radeon(TM) Graphics
+[20:53:50] <info> [dxgi] Vendor: AMD
+[20:53:50] <info> [render] Resizing viewport: 1920x1080
+[20:53:50] <info> [d3d11] Device initialized.
+[20:53:50] <info> [Rml] Initializing RmlUi...
+[20:53:50] <info> Loading Lua plugin using a new Lua state.
+[20:53:50] <info> [Rml] Initialized RmlUi.
+[20:53:51] <info> [inp] Mouse input initialized.
+[20:53:51] <info> [inp] Keyboard input initialized. Input resolution: 1920x1080.
+[20:53:51] <info> [render] Resizing viewport: 166x52
+[20:53:51] <info> [inp] Changed input resolution: 166x52.
+[20:53:51] <info> [render] Resizing viewport: 1920x1080
+[20:53:51] <info> [inp] Changed input resolution: 1920x1080.
+[20:54:06] <info> [client] Game started.
+[20:54:06] <info> [codec] Initialization succeed
+[20:54:06] <info> [cb_radio] Microphone initialized! : Microphone Array (AMD Audio Dev / MME
+[20:54:07] <info> [cb_radio] Speaker initialized! : Наушники (HUAWEI FreeBuds SE)
+[20:54:07] <error> [cb_radio] Cannot open muted.txt file for reading!
+[20:54:30] <info> [client] SteamID: 76561199791883066
+[20:55:21] <info> [client] Finished initializing gameplay.
+[20:55:41] <info> [net] Initialized successfully.
+[20:55:41] <info> [net] Connecting to 91.134.10.109:42701.
+[20:55:44] <info> [net] Placed to the queue. Position in queue: 0
+[20:55:52] <info> [net] Connection successfully established!
+[20:55:52] <warning> [net] Got sync packet from unregistered player: 1498
+[20:55:52] <warning> [net] Got sync packet from unregistered player: 1903
+[20:55:52] <warning> [net] Got sync packet from unregistered player: 3396
+[20:55:52] <warning> [net] Got sync packet from unregistered player: 1469
+[20:56:49] <info> [net] Kicked from the server. Reason: Not enabled headlights while driving.
+[20:56:49] <info> [net] Shutdown successfully.
+[21:05:53] <info> [net] Disconnecting the client...
+[21:05:54] <info> [Rml] Unloaded RmlUi.
+[21:05:54] <info> [d3d11] Shutting down device...
+[21:05:54] <info> [d3d11] Device shutdowned.
+[21:05:55] <info> [net] [http async] Exiting detached thread...
+[21:05:55] <info> [net] Deinitialized successfully.
+[21:06:04] <info> [client] Deinitialized successfully.

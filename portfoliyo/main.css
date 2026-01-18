@@ -1,0 +1,258 @@
+/* Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  body {
+    background: linear-gradient(135deg, #141E30, #243B55);
+    color: white;
+    line-height: 1.6;
+  }
+  
+  /* Header */
+  header {
+    text-align: center;
+    padding: 50px 20px;
+  }
+  header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+  }
+  header p {
+    font-size: 1.2rem;
+    color: #ccc;
+  }
+  
+  /* Section */
+  section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    position: relative;
+  }
+  section h2::after {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background: #00BFFF;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+  }
+  .skill1 img {
+    width: 300px;
+    object-fit: scale-down;      /* rasm butun cardni qoplaydi */
+    filter: brightness(0.5); /* rasmni biroz qorong‘i qiladi */
+    transition: 0.3s;
+    top: 10px;
+  }
+  .skill1{
+    position: relative;
+    width: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    flex-wrap: wrap;
+  }
+  .skill1 span {
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.8);
+  }
+
+  
+  /* Skills */
+  .skills {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 ustun */
+    gap: 40px;
+
+  }
+  .scills{
+    width: 700px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: inherit;
+  }
+  .skill {
+    position: relative;
+    height: 200px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    flex-wrap: wrap;
+  }
+  .skill img {
+    width: 200px;
+    object-fit: scale-down;      /* rasm butun cardni qoplaydi */
+    filter: brightness(0.5); /* rasmni biroz qorong‘i qiladi */
+    transition: 0.3s;
+    top: 10px;
+  }
+  .skill span {
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.8);
+  }
+  .skill:hover img {
+    filter: brightness(0.8);
+    transform: scale(1.1);
+  }
+  .skill1:hover img {
+    filter: brightness(0.8);
+    transform: scale(1.1);
+  }
+  /* Projects */
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .project {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+  }
+  .project:hover {
+    transform: scale(1.05);
+    background: rgba(0,191,255,0.2);
+  }
+  .project a {
+    color: #00BFFF;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .socials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+    max-width: 800px;
+    margin: 0 auto;
+    justify-items: center;
+    align-items: center;
+    padding: 10px 0 30px;
+  }
+  
+  /* Har bir social card */
+  .social-link {
+    position: relative;
+    width: 45%;
+    height: 100%;
+    max-width: 220px;   /* kerak bo'lsa o'zgartiring */
+    height: 70px;       /* kartaning balandligi */
+    display: block;
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  
+  /* Rasm fon sifatida */
+  .social-link img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.45) saturate(1.05); /* rasmni qorong‘i qilib, matnni o‘qilishi oson bo‘lishi uchun */
+    transition: transform 0.35s ease, filter 0.35s ease;
+  }
+  
+  /* Ustidagi matn (label) */
+  .social-link span {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+    z-index: 2;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.8);
+    pointer-events: none;
+  }
+  
+  /* Hover effekt */
+  .social-link:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.45);
+  }
+  .social-link:hover img {
+    filter: brightness(0.62);
+    transform: scale(1.06);
+  }
+  
+  /* Agar kichik ekran bo'lsa kartalar torroq, balandlik kamayadi */
+  @media (max-width: 480px) {
+    .social-link {
+      height: 60px;
+      border-radius: 10px;
+    }
+    .social-link span {
+      left: 12px;
+      font-size: 0.95rem;
+    }
+  }
+  
+  /* Contact form */
+  .contact-form {
+    max-width: 500px;
+    margin: auto;
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+  }
+  .contact-form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #00BFFF;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .contact-form button:hover {
+    background: white;
+    color: #00BFFF;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.3);
+  }
+  

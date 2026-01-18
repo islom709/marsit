@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uzum Market Header Clone</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="font-sans">
+  <div class="bg-gray-100 text-sm text-gray-600 px-5 py-2 flex justify-between items-center">
+    <div class="max-w-[1280px] w-full mx-auto flex justify-between">
+      <div class="flex items-center gap-5">
+        <span class="cursor-pointer flex items-center gap-1">
+          <i class="fa-solid fa-location-dot"></i>
+          Shahar: <b class="text-black">Toshkent</b>
+        </span>
+        <span class="cursor-pointer">Topshirish punktlari</span>
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="" class="hover:underline">Buyurtmangizni 1 kunda bepul yetkazib beramiz!</a>
+        <a href="" class="hover:underline">Savol-javob</a>
+        <a href="" class="hover:underline">Buyurtmalarim</a>
+        <a href="" class="hover:underline flex items-center gap-1"><img src="./span.icon__selected-before_margin.png"
+            alt=""> O‘zbekcha </a>
+      </div>
+    </div>
+  </div>
+
+
+  <header class="bg-white">
+    <div class="max-w-[1280px] mx-auto px-5 py-3 flex items-center gap-5">
+
+      <a href="" class="flex items-center gap-2">
+        <img src="./uzumlopgo4.png" alt="uzum logo" class="h-9">
+      </a>
+
+      <button class="flex items-center gap-2 bg-purple-100 text-purple-700 px-4 py-2 rounded-lg font-medium text-sm">
+        <i class="fa-solid fa-list"></i>
+        <span class="hidden md:inline">Katalog</span>
+      </button>
+
+      <div class="flex-1 relative">
+        <input type="text" id="filter" placeholder="Mahsulotlar va turkumlar izlash"
+          class="w-full border border-gray-300 rounded-lg py-2 pl-3 pr-10 text-sm focus:outline-none focus:ring-1 focus:ring-purple-500">
+        <button class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500">
+          <i class="fa fa-search"></i>
+        </button>
+      </div>
+
+ 
+      <div class="flex items-center gap-6">
+        <div class="flex items-center gap-2 text-gray-700 cursor-pointer text-sm">
+          <i class="fa-regular fa-user text-lg"></i>
+          <span class=" hidden md:inline" onclick="my_modal_3.showModal()">Kirish</span>
+        </div>
+        <div class="flex items-center gap-2 text-gray-700 cursor-pointer text-sm">
+          <i class="fa-regular fa-heart text-lg"></i>
+          <span class="hidden md:inline">Saralangan</span>
+        </div>
+        <div class="flex items-center gap-2 text-gray-700 cursor-pointer text-sm">
+          <i class="fa-solid fa-bag-shopping text-lg"></i>
+          <span class="hidden md:inline">Savat</span>
+        </div>
+      </div>
+    </div>
+
+
+    <nav class="max-w-[1280px] mx-auto px-5 py-3 flex gap-6 text-sm text-gray-800 overflow-x-auto">
+      <div class="flex items-center gap-2 text-pink-600 font-semibold whitespace-nowrap">
+        <img src="./div.image.png" alt="icon" class="h-4">
+        <a href="">Muddatli to‘lov</a>
+      </div>
+      <a href="" class="whitespace-nowrap">Elektronika</a>
+      <a href="" class="whitespace-nowrap">Maishiy texnika</a>
+      <a href="" class="whitespace-nowrap">Kiyim</a>
+      <a href="" class="whitespace-nowrap">Poyabzallar</a>
+      <a href="" class="whitespace-nowrap">Aksessuarlar</a>
+      <a href="" class="whitespace-nowrap">Go‘zallik va parvarish</a>
+      <a href="" class="whitespace-nowrap">Salomatlik</a>
+      <a href="" class="whitespace-nowrap">Uy-ro‘zg‘or buyumlari</a>
+      <a href="" class="whitespace-nowrap">Qurilish va ta’mirlash</a>
+      <a href="" class="whitespace-nowrap flex items-center gap-1">Yana <i class="fa-solid fa-angle-down"></i></a>
+    </nav>
+  </header>
+
+<dialog id="my_modal_3" class="modal">
+  <div class="modal-box w-[400px]">
+
+    <form method="dialog">
+      <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
+    </form>
+
+    <h3 class="text-center mb-5 text-2xl font-bold text-gray-800">
+      Uzum Market’ga kirish
+    </h3>
+
+    <form action="" id="login-form" class="flex flex-col gap-4">
+      <div>
+        <label class="block text-sm font-medium text-gray-600 mb-1">Telefon yoki Email</label>
+        <input type="text" id="email" placeholder="example@gmail.com" class="input input-bordered w-full" required>
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-600 mb-1">Parol</label>
+        <input type="password" id="pass" placeholder="********" class="input input-bordered w-full" required>
+      </div>
+      <div class="flex justify-between items-center text-sm">
+        <label class="flex items-center gap-2 cursor-pointer">
+          <input type="checkbox" class="checkbox checkbox-sm">
+          Eslab qolish
+        </label>
+        <a href="#" class="text-purple-600 hover:underline">Parolni unutdingizmi?</a>
+      </div>
+      <button id="btn" class="btn btn-primary w-full mt-2">Kirish</button>
+
+      <div class="divider">yoki</div>
+      <a href="" class="text-center hover:underline text-purple-600">Akkount yaratish</a>
+
+      <div class="flex gap-3">
+        <button type="button" class="btn btn-outline flex-1">
+          <i class="fa-brands fa-google mr-2"></i> Google
+        </button>
+        <button type="button" class="btn btn-outline flex-1">
+          <i class="fa-brands fa-facebook mr-2"></i> Facebook
+        </button>
+      </div>
+    </form>
+  </div>
+</dialog>
+
+  <main>
+    <section>
+      <div>
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="./div.swiper-container.png" alt=""></div>
+            <div class="swiper-slide"><img src="./div.swiper-container.png" alt=""></div>
+
+
+          </div>
+          <div class="swiper-button-next "></div>
+          <div class="swiper-button-prev "></div>
+        </div>
+
+      </div>
+    </section>
+    <section>
+      <div class="max-w-[1280px] mx-auto px-5 py-3">
+        <div class="wrapper flex flex-wrap  gap-5">
+
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      loop: true,
+      autoplay: {
+        delay: 2000,
+        disableOnInteraction: false,
+      },
+    });
+  </script>
+  <script src="./script.js"></script>
+</body>
+</html>

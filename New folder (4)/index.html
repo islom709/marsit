@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Islomjonbekxon — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#071026;
+    --card:#0b1320;
+    --muted:#9aa9c2;
+    --glass: rgba(255,255,255,0.03);
+    --accent-1: #00f6ff;
+    --accent-2: #6c5ce7;
+    --accent-3: #60a5fa;
+    --radius:16px;
+    --shadow: 0 20px 50px rgba(4,8,20,0.7);
+    --maxw:1100px;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,Arial;
+    background:
+      radial-gradient(900px 400px at 10% 10%, rgba(96,165,250,0.03), transparent),
+      radial-gradient(700px 350px at 90% 90%, rgba(110,231,183,0.02), transparent),
+      var(--bg);
+    color:#e6eef8;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    display:flex;justify-content:center;padding:36px;
+  }
+
+  .wrap{
+    width:100%;max-width:var(--maxw);display:grid;grid-template-columns:340px 1fr;gap:30px;
+  }
+
+  /* LEFT PANEL */
+  .panel{
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius:var(--radius); padding:18px; border:1px solid rgba(255,255,255,0.03);
+    box-shadow:var(--shadow);
+  }
+
+  .avatar-area{ position:relative; display:flex; flex-direction:column; align-items:center; gap:12px; }
+  .neon-ring{ position:absolute; inset:-10px; border-radius:calc(var(--radius)+10px); background: conic-gradient(#00f6ff,#6c5ce7,#60a5fa,#00f6ff); filter: blur(18px) saturate(120%); opacity:0.15; z-index:0; animation: spin 12s linear infinite; pointer-events:none;}
+  @keyframes spin{ to{ transform: rotate(360deg); } }
+
+  .avatar{
+    width:220px;height:220px;border-radius:14px;overflow:hidden;z-index:2;border:3px solid rgba(255,255,255,0.05);
+    background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.08)); transition: transform .55s cubic-bezier(.2,.9,.3,1), box-shadow .3s;
+  }
+  .avatar img{ width:100%; height:100%; object-fit:cover; display:block; transition: transform .9s ease, filter .6s; filter: saturate(110%) contrast(1.02); }
+  .avatar:hover{ transform: translateY(-8px) rotate(-1deg) scale(1.02); box-shadow: 0 30px 60px rgba(0,200,255,0.06); }
+  .avatar:hover img{ transform: scale(1.08); }
+
+  .name{ font-size:20px; font-weight:600; margin:6px 0 0; text-align:center; z-index:3; }
+  .role{ color:var(--muted); font-size:13px; margin:0; text-align:center; }
+
+  .about{ margin-top:12px; padding:12px; border-radius:12px; background:rgba(255,255,255,0.01); border:1px solid rgba(255,255,255,0.02); color:var(--muted); }
+  .about strong{ color:#fff; }
+
+  .socials{ display:flex; gap:8px; margin-top:10px; z-index:3; }
+  .socials a{ width:40px;height:40px;border-radius:10px; display:inline-flex; align-items:center; justify-content:center; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.03); color:var(--muted); text-decoration:none; transition: transform .22s; }
+  .socials a:hover{ transform: translateY(-6px); color:#fff; box-shadow: 0 18px 40px rgba(80,60,200,0.12); }
+
+  /* RIGHT PANEL (main) */
+  .main{ display:flex; flex-direction:column; gap:18px; }
+
+  .hero{ padding:18px; border-radius:12px; display:flex; justify-content:space-between; gap:12px; align-items:center; background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.04)); border:1px solid rgba(255,255,255,0.02); }
+  .tag{ color:var(--muted); margin:0 0 8px 0; font-size:14px }
+  .title{ margin:0; font-size:26px; line-height:1.04; font-weight:700 }
+  .title .accent{ background: linear-gradient(90deg,var(--accent-1),var(--accent-2)); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+
+  .btn{ padding:10px 14px; border-radius:10px; cursor:pointer; text-decoration:none; color:#e6eef8; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.03); transition: transform .18s; }
+  .btn:hover{ transform: translateY(-6px); }
+  .btn.primary{ background: linear-gradient(90deg,var(--accent-1),var(--accent-2)); color:#051226; border:none; box-shadow: 0 10px 30px rgba(80,60,200,0.14); }
+
+  /* Skills */
+  .skills-panel{ padding:12px; border-radius:12px; background:rgba(255,255,255,0.01); border:1px solid rgba(255,255,255,0.02); }
+  .skills-grid{ display:flex; gap:12px; flex-wrap:wrap; }
+  .skill-card{ display:flex; gap:12px; align-items:center; padding:10px; border-radius:12px; min-width:220px; background:rgba(255,255,255,0.01); border:1px solid rgba(255,255,255,0.02); transition: transform .25s; }
+  .skill-card:hover{ transform: translateY(-8px); box-shadow: 0 30px 60px rgba(2,6,23,0.6); }
+
+  .skill .icon{ width:48px; height:48px; display:grid; place-items:center; border-radius:10px; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.06)); border:1px solid rgba(255,255,255,0.03); }
+  .skill .meta{ flex:1; }
+  .skill .meta .label{ font-weight:600 }
+  .skill .meta .bar{ height:10px; background:rgba(255,255,255,0.03); border-radius:999px; margin-top:8px; overflow:hidden; }
+  .skill .meta .bar > i{ display:block; height:100%; background: linear-gradient(90deg,var(--accent-1),var(--accent-3)); width:0%; transition: width .9s cubic-bezier(.2,.9,.3,1); }
+
+  /* Projects */
+  .projects{ padding:12px; border-radius:12px; background:rgba(255,255,255,0.01); border:1px solid rgba(255,255,255,0.02); }
+  .proj-filters{ display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap; }
+  .filter{ padding:8px 12px; border-radius:10px; background:rgba(255,255,255,0.02); cursor:pointer; border:1px solid rgba(255,255,255,0.02); color:var(--muted); }
+  .filter.active{ background: linear-gradient(90deg,var(--accent-1),var(--accent-2)); color:#051226; box-shadow:0 10px 30px rgba(80,60,200,0.12); }
+
+  .grid{ display:grid; grid-template-columns: repeat(2,1fr); gap:12px; }
+  .card-project{ border-radius:10px; overflow:hidden; background:rgba(255,255,255,0.01); border:1px solid rgba(255,255,255,0.02); transition: transform .25s; cursor:pointer; }
+  .card-project img{ width:100%; height:160px; object-fit:cover; display:block; }
+  .card-project .pinfo{ padding:10px }
+  .card-project:hover{ transform: translateY(-8px); box-shadow: 0 30px 60px rgba(2,6,23,0.6); }
+
+  /* contact */
+  .contact{ padding:12px; border-radius:12px; background:rgba(255,255,255,0.01); border:1px solid rgba(255,255,255,0.02); }
+  .contact form{ display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .contact input, .contact textarea{ padding:10px; border-radius:8px; border:1px solid rgba(255,255,255,0.03); background:transparent; color:#fff; }
+  .contact .full{ grid-column:1/-1 }
+
+  /* lightbox */
+  .lightbox{ position:fixed; inset:0; display:none; align-items:center; justify-content:center; background:rgba(2,6,23,0.8); z-index:1000; }
+  .lightbox .frame{ max-width:900px; width:90%; background:var(--card); border-radius:12px; overflow:hidden; }
+  .lightbox img{ width:100%; display:block; }
+
+  /* small */
+  .small{ color:var(--muted); font-size:13px }
+
+  @media (max-width:980px){
+    .wrap{ grid-template-columns:1fr; padding:8px }
+    .grid{ grid-template-columns:1fr }
+    .avatar{ width:180px; height:180px }
+    .neon{ display:none }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <!-- LEFT -->
+  <aside class="panel">
+    <div class="avatar-area" id="avatarCard">
+      <div class="neon-ring" aria-hidden="true"></div>
+
+      <div class="avatar" id="avatarInner">
+        <!-- replace with your image -->
+        <img src="avatar.jpg" alt="Islomjonbekxon">
+      </div>
+
+      <div class="name">Islomjonbekxon</div>
+      <div class="role">Web & UI Developer</div>
+
+      <div class="socials" aria-hidden="false">
+        <a href="#" title="Telegram" aria-label="Telegram">TG</a>
+        <a href="#" title="GitHub" aria-label="GitHub">GH</a>
+        <a href="#" title="LinkedIn" aria-label="LinkedIn">IN</a>
+      </div>
+
+      <div class="about">
+        <h3 style="margin:0 0 8px 0">Men haqimda</h3>
+        <p><strong>7 oy</strong> ichida <strong>HTML, CSS va JavaScript</strong>ni o‘rgandim. Hozir oddiy g‘oyalarni chiroyli interfeyslarga aylantirish va haqiqiy loyihalarda o‘z tajribamni oshirishni maqsad qilganman.</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- RIGHT -->
+  <main class="main">
+
+    <section class="hero panel">
+      <div>
+        <p class="tag">Salom! Men front-end & UI bilan shug‘ullanaman</p>
+        <h2 class="title">Men <span class="accent">HTML, CSS</span> va <span class="accent">JavaScript</span> bilan <br>chiroyli va interaktiv saytlar qilaman</h2>
+        <div style="margin-top:12px">
+          <a class="btn primary" href="#contact">Loyiha boshlash</a>
+          <a class="btn" href="#projects">Ishlarim</a>
+        </div>
+      </div>
+
+      <div style="min-width:220px;text-align:right">
+        <div class="small">Xizmatlar</div>
+        <ul style="padding:0;margin:10px 0 0 0;color:var(--muted);list-style:none">
+          <li>• Front-end (HTML/CSS/JS)</li>
+          <li>• UI/UX (Figma)</li>
+          <li>• Responsive & Performance</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills-panel panel" id="skills">
+      <h3 style="margin:0 0 12px 0">O'rgangan texnologiyalar</h3>
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Skill card template -->
+        <div class="skill-card skill" data-value="95">
+          <div class="icon" aria-hidden="true">
+            <!-- HTML icon -->
+            <svg width="24" height="24" viewBox="0 0 24 24"><path d="M2 3h20l-1.8 20L12 22 3.8 23.1 2 3z" fill="#E34F26"/></svg>
+          </div>
+          <div class="meta">
+            <div class="label">HTML</div>
+            <div class="bar"><i style="width:0%"></i></div>
+          </div>
+        </div>
+
+        <div class="skill-card skill" data-value="88">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M2 3h20l-1.8 20L12 22 3.8 23.1 2 3z" fill="#1572B6"/></svg></div>
+          <div class="meta">
+            <div class="label">CSS</div>
+            <div class="bar"><i style="width:0%"></i></div>
+          </div>
+        </div>
+
+        <div class="skill-card skill" data-value="80">
+          <div class="icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M2 3h20l-1.8 20L12 22 3.8 23.1 2 3z" fill="#F7DF1E"/></svg></div>
+          <div class="meta">
+            <div class="label">JavaScript</div>
+            <div class="bar"><i style="width:0%"></i></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects panel" id="projects">
+      <h3 style="margin:0 0 12px 0">Qilgan saytlarim</h3>
+
+      <div class="proj-filters" id="projFilters">
+        <div class="filter active" data-filter="all">Barchasi</div>
+        <div class="filter" data-filter="web">Web</div>
+        <div class="filter" data-filter="landing">Landing</div>
+      </div>
+
+      <div class="grid" id="projGrid">
+        <div class="card-project" data-type="web" data-title="Portfolio v1" data-img="https://placehold.co/1200x800/png?text=Portfolio+v1">
+          <img src="https://placehold.co/800x500/png?text=Portfolio+v1" alt="">
+          <div class="pinfo"><strong>Portfolio v1</strong><div class="small">HTML • CSS • JS</div></div>
+        </div>
+
+        <div class="card-project" data-type="landing" data-title="Startup Landing" data-img="https://placehold.co/1200x800/png?text=Landing">
+          <img src="https://placehold.co/800x500/png?text=Landing" alt="">
+          <div class="pinfo"><strong>Landing — Startup</strong><div class="small">Responsive landing</div></div>
+        </div>
+
+        <div class="card-project" data-type="web" data-title="E-commerce demo" data-img="https://placehold.co/1200x800/png?text=E-commerce">
+          <img src="https://placehold.co/800x500/png?text=E-commerce" alt="">
+          <div class="pinfo"><strong>E-commerce demo</strong><div class="small">React (demo)</div></div>
+        </div>
+
+        <div class="card-project" data-type="landing" data-title="Product Landing" data-img="https://placehold.co/1200x800/png?text=Product+Landing">
+          <img src="https://placehold.co/800x500/png?text=Product+Landing" alt="">
+          <div class="pinfo"><strong>Product Landing</strong><div class="small">Conversion focused</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact panel" id="contact">
+      <h3 style="margin:0 0 8px 0">Bog'lanish</h3>
+      <p class="small" style="margin:0 0 12px 0">Savol yoki hamkorlik uchun yozing — tez orada javob beraman.</p>
+      <form id="contactForm">
+        <input id="name" type="text" placeholder="Ismingiz" required>
+        <input id="email" type="email" placeholder="Email" required>
+        <input class="full" id="subject" type="text" placeholder="Mavzu">
+        <textarea class="full" id="message" rows="5" placeholder="Xabar" required></textarea>
+        <button class="btn primary full" type="submit">Yuborish</button>
+        <div id="statusMsg" class="small" style="margin-top:8px;display:none"></div>
+      </form>
+    </section>
+
+  </main>
+
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="frame" role="dialog" aria-modal="true" tabindex="-1">
+    <img id="lightboxImg" src="" alt="">
+  </div>
+</div>
+
+<script>
+/* =========================
+   JavaScript: "zor" interactivity
+   - Skills animate when visible
+   - Projects filter + lightbox
+   - Contact form sends to Telegram (instructions inline)
+   - Avatar 3D tilt
+   ========================= */
+
+/* 1) Skills animate on scroll (IntersectionObserver) */
+(function(){
+  const skills = document.querySelectorAll('.skill-card');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(ent=>{
+      if(ent.isIntersecting){
+        const val = ent.target.getAttribute('data-value') || 80;
+        const bar = ent.target.querySelector('.bar > i');
+        setTimeout(()=> bar.style.width = val + '%', 100);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  skills.forEach(s => io.observe(s));
+})();
+
+/* 2) Projects filter */
+(function(){
+  const filters = document.querySelectorAll('.filter');
+  const cards = document.querySelectorAll('.card-project');
+
+  filters.forEach(f=>{
+    f.addEventListener('click', ()=> {
+      filters.forEach(x=> x.classList.remove('active'));
+      f.classList.add('active');
+      const filter = f.dataset.filter;
+      cards.forEach(c=>{
+        if(filter === 'all' || c.dataset.type === filter) {
+          c.style.display = 'block';
+          c.style.opacity = '1';
+          c.style.transform = 'translateY(0)';
+        } else {
+          c.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // Lightbox open
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  cards.forEach(c=>{
+    c.addEventListener('click', ()=>{
+      const src = c.dataset.img || c.querySelector('img').src;
+      lightboxImg.src = src;
+      lightbox.style.display = 'flex';
+      lightbox.setAttribute('aria-hidden','false');
+    });
+  });
+  lightbox.addEventListener('click', (e)=>{
+    if(e.target === lightbox || e.target === lightboxImg) {
+      lightbox.style.display = 'none';
+      lightbox.setAttribute('aria-hidden','true');
+      lightboxImg.src = '';
+    }
+  });
+})();
+
+/* 3) Contact form -> Telegram bot (client-side fetch)
+   IMPORTANT:
+   - This will work if you put BOT token and CHAT_ID below.
+   - If browser blocks CORS to api.telegram.org, use a small server (recommended).
+   Replace BOT_TOKEN and CHAT_ID with your values.
+*/
+(function(){
+  const form = document.getElementById('contactForm');
+  const status = document.getElementById('statusMsg');
+
+  form.addEventListener('submit', async (e)=>{
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const subject = document.getElementById('subject').value.trim();
+    const message = document.getElementById('message').value.trim();
+    if(!name || !email || !message){ status.style.display='block'; status.style.color='tomato'; status.textContent = 'Iltimos — barcha maydonlarni to‘ldiring.'; return; }
+
+    // Format text
+    const text = `📩 *Yangi xabar*\n👤 Ism: ${escapeHtml(name)}\n📧 Email: ${escapeHtml(email)}\n📝 Mavzu: ${escapeHtml(subject)}\n💬 Xabar: ${escapeHtml(message)}`;
+
+    // --- PUT YOUR BOT TOKEN & CHAT ID HERE ---
+    const BOT_TOKEN = "BOT_TOKEN_YERINGIZ";    // example: 123456:ABC-DEF...
+    const CHAT_ID = "CHAT_ID_YERINGIZ";       // example: -1001234567890 or your user id
+    // -----------------------------------------
+
+    if(BOT_TOKEN.includes("BOT_TOKEN") || CHAT_ID.includes("CHAT_ID")){
+      // Developer note: If you haven't set token/chat id, simulate success
+      status.style.display='block'; status.style.color='#9be7c4';
+      status.textContent = "Xabar lokal ravishda qabul qilindi. (Token/ChatID yo'q — test rejimida)";
+      form.reset();
+      setTimeout(()=> status.style.display='none', 3000);
+      return;
+    }
+
+    try{
+      // Telegram sendMessage endpoint
+      const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({
+          chat_id: CHAT_ID,
+          text: text,
+          parse_mode: 'Markdown'
+        })
+      });
+      const data = await res.json();
+      if(data.ok){
+        status.style.display='block'; status.style.color='#9be7c4'; status.textContent = '✅ Xabar jo‘natildi!';
+        form.reset();
+      } else {
+        throw new Error(data.description || 'Telegram xato');
+      }
+    } catch(err){
+      status.style.display='block'; status.style.color='tomato';
+      status.textContent = '❌ Xatolik yuz berdi — server javobi yo‘q yoki CORS muammosi.';
+      console.error(err);
+    }
+  });
+
+  // safe escape for markdown
+  function escapeHtml(s){
+    return s.replace(/[_*[\]()~`>#+\-=|{}.!]/g, '\\$&');
+  }
+})();
+
+/* 4) Avatar 3D tilt */
+(function(){
+  const box = document.getElementById('avatarCard');
+  const card = document.getElementById('avatarInner');
+  box.addEventListener('mousemove', (e)=>{
+    const r = box.getBoundingClientRect();
+    const x = (e.clientX - r.left)/r.width - 0.5;
+    const y = (e.clientY - r.top)/r.height - 0.5;
+    const rx = (-y) * 8;
+    const ry = (x) * 8;
+    card.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg) translateZ(8px)`;
+    card.querySelector('img').style.transform = `scale(1.06) rotateY(${ry/8}deg)`;
+  });
+  box.addEventListener('mouseleave', ()=> {
+    card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+    card.querySelector('img').style.transform = 'scale(1)';
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,486 @@
+28.12.2024 07:43:40  LOG INFO: Started
+28.12.2024 07:49:11  LOG INFO: Stopped
+28.12.2024 08:36:48  LOG INFO: Started
+28.12.2024 08:39:11  LOG INFO: Stopped
+28.12.2024 12:23:59  LOG INFO: Started
+28.12.2024 12:24:01 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:24:01 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+28.12.2024 12:24:01 LINK ERRO: Unable to connect.
+28.12.2024 12:24:01 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:24:01 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+28.12.2024 12:24:01 LINK ERRO: Unable to connect.
+28.12.2024 12:24:27 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:24:27 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+28.12.2024 12:24:27 LINK ERRO: Unable to connect.
+28.12.2024 12:24:28 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:24:28 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+28.12.2024 12:24:28 LINK ERRO: Unable to connect.
+28.12.2024 12:24:40 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:24:40 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+28.12.2024 12:24:40 LINK ERRO: Unable to connect.
+28.12.2024 12:26:35  LOG INFO: Stopped
+28.12.2024 12:27:02  LOG INFO: Started
+28.12.2024 12:27:04 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:27:04 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+28.12.2024 12:27:04 LINK ERRO: Unable to connect.
+28.12.2024 12:27:04 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:27:04 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+28.12.2024 12:27:04 LINK ERRO: Unable to connect.
+28.12.2024 12:27:30 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:27:30 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+28.12.2024 12:27:30 LINK ERRO: Unable to connect.
+28.12.2024 12:27:31 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:27:31 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+28.12.2024 12:27:31 LINK ERRO: Unable to connect.
+28.12.2024 12:28:01 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:28:01 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+28.12.2024 12:28:01 LINK ERRO: Unable to connect.
+28.12.2024 12:28:01 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:28:01 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+28.12.2024 12:28:01 LINK ERRO: Unable to connect.
+28.12.2024 12:28:06 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+28.12.2024 12:28:06 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+28.12.2024 12:28:06 LINK ERRO: Unable to connect.
+28.12.2024 12:36:11  LOG INFO: Stopped
+28.12.2024 14:41:49  LOG INFO: Started
+28.12.2024 15:26:54  LOG INFO: Stopped
+29.12.2024 14:59:16  LOG INFO: Started
+30.12.2024 04:58:03  LOG INFO: Started
+30.12.2024 05:20:03  LOG INFO: Stopped
+30.12.2024 22:22:20  LOG INFO: Started
+30.12.2024 22:55:42  LOG INFO: Stopped
+31.12.2024 10:07:50  LOG INFO: Started
+31.12.2024 10:07:52 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+31.12.2024 10:07:52 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+31.12.2024 10:07:52 LINK ERRO: Unable to connect.
+31.12.2024 10:07:52 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+31.12.2024 10:07:52 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+31.12.2024 10:07:52 LINK ERRO: Unable to connect.
+31.12.2024 10:08:05 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+31.12.2024 10:08:05 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+31.12.2024 10:08:05 LINK ERRO: Unable to connect.
+31.12.2024 10:08:05 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+31.12.2024 10:08:05 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+31.12.2024 10:08:05 LINK ERRO: Unable to connect.
+31.12.2024 10:08:10 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+31.12.2024 10:08:10 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+31.12.2024 10:08:10 LINK ERRO: Unable to connect.
+31.12.2024 10:17:52  LOG INFO: Stopped
+01.01.2025 08:06:01  LOG INFO: Started
+01.01.2025 08:06:03 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+01.01.2025 08:06:03 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+01.01.2025 08:06:03 LINK ERRO: Unable to connect.
+01.01.2025 08:06:03 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+01.01.2025 08:06:03 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+01.01.2025 08:06:03 LINK ERRO: Unable to connect.
+01.01.2025 08:06:38 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+01.01.2025 08:06:38 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+01.01.2025 08:06:38 LINK ERRO: Unable to connect.
+01.01.2025 08:06:39 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+01.01.2025 08:06:39 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+01.01.2025 08:06:39 LINK ERRO: Unable to connect.
+01.01.2025 08:14:58 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+01.01.2025 08:14:58 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+01.01.2025 08:14:58 LINK ERRO: Unable to connect.
+01.01.2025 10:21:54  LOG INFO: Stopped
+02.01.2025 09:09:44  LOG INFO: Started
+02.01.2025 09:09:45 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 09:09:45 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+02.01.2025 09:09:45 LINK ERRO: Unable to connect.
+02.01.2025 09:09:45 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 09:09:45 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+02.01.2025 09:09:45 LINK ERRO: Unable to connect.
+02.01.2025 09:10:11 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 09:10:11 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 09:10:11 LINK ERRO: Unable to connect.
+02.01.2025 09:10:16 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 09:10:16 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+02.01.2025 09:10:16 LINK ERRO: Unable to connect.
+02.01.2025 09:10:37  LOG INFO: Stopped
+02.01.2025 09:11:44  LOG INFO: Started
+02.01.2025 09:11:46 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 09:11:46 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+02.01.2025 09:11:46 LINK ERRO: Unable to connect.
+02.01.2025 09:11:46 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 09:11:46 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+02.01.2025 09:11:46 LINK ERRO: Unable to connect.
+02.01.2025 09:12:11 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 09:12:11 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 09:12:11 LINK ERRO: Unable to connect.
+02.01.2025 09:12:12 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 09:12:12 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+02.01.2025 09:12:12 LINK ERRO: Unable to connect.
+02.01.2025 09:33:18  LOG INFO: Stopped
+02.01.2025 17:08:28  LOG INFO: Started
+02.01.2025 17:08:30 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 17:08:30 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+02.01.2025 17:08:30 LINK ERRO: Unable to connect.
+02.01.2025 17:08:30 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 17:08:30 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+02.01.2025 17:08:30 LINK ERRO: Unable to connect.
+02.01.2025 17:08:56 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 17:08:56 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 17:08:56 LINK ERRO: Unable to connect.
+02.01.2025 17:08:57 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 17:08:57 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+02.01.2025 17:08:57 LINK ERRO: Unable to connect.
+02.01.2025 17:10:21 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 17:10:21 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+02.01.2025 17:10:21 LINK ERRO: Unable to connect.
+02.01.2025 18:16:22  LOG INFO: Stopped
+02.01.2025 18:17:24  LOG INFO: Started
+02.01.2025 18:17:25 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 18:17:25 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+02.01.2025 18:17:25 LINK ERRO: Unable to connect.
+02.01.2025 18:17:25 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 18:17:25 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+02.01.2025 18:17:25 LINK ERRO: Unable to connect.
+02.01.2025 18:17:51 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 18:17:51 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 18:17:51 LINK ERRO: Unable to connect.
+02.01.2025 18:17:52 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 18:17:52 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+02.01.2025 18:17:52 LINK ERRO: Unable to connect.
+02.01.2025 18:18:01 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 18:18:01 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+02.01.2025 18:18:01 LINK ERRO: Unable to connect.
+02.01.2025 18:34:41  LOG INFO: Stopped
+02.01.2025 19:20:28  LOG INFO: Started
+02.01.2025 19:20:30 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:20:30 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+02.01.2025 19:20:30 LINK ERRO: Unable to connect.
+02.01.2025 19:20:30 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:20:30 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+02.01.2025 19:20:30 LINK ERRO: Unable to connect.
+02.01.2025 19:20:56 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:20:56 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 19:20:56 LINK ERRO: Unable to connect.
+02.01.2025 19:20:57 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:20:57 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+02.01.2025 19:20:57 LINK ERRO: Unable to connect.
+02.01.2025 19:21:07 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:21:07 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+02.01.2025 19:21:07 LINK ERRO: Unable to connect.
+02.01.2025 19:34:17  LOG INFO: Stopped
+02.01.2025 19:34:39  LOG INFO: Started
+02.01.2025 19:34:41 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:34:41 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+02.01.2025 19:34:41 LINK ERRO: Unable to connect.
+02.01.2025 19:34:41 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:34:41 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+02.01.2025 19:34:41 LINK ERRO: Unable to connect.
+02.01.2025 19:35:06 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:35:06 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 19:35:06 LINK ERRO: Unable to connect.
+02.01.2025 19:35:07 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:35:07 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA4D8E4D0B82401086FFCA1CEDB2CD8CEEBA1E83A09317293A8AA4E142B8A1A116F3E35BFBA2672EC3CB33CC3B5B539A04D670745DEDA70188600E413436FDE07C07840A15B38969259B7C0BC5FDD174A021D58C0798DCAD85A2AA9B60EEFAEADABAD3005F84D34C23A2A489D6EFE39719EDF3D5CF96C4B2C41C9E1023658A90ADD4339150C628841605958D17FE96CFC8E82FA32FCF2D195908D59794E409F31F3F29'
+02.01.2025 19:35:07 LINK ERRO: Unable to connect.
+02.01.2025 19:37:44 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:37:44 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 19:37:44 LINK ERRO: Unable to connect.
+02.01.2025 19:37:45 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:37:45 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8EBD0A834010845F654B6DCCEEEA9D671908A4B291849422D1E041B80B1AD4847DF89CF99BE9866F98598CAE75061B3859D7FA7904225842104DDD305AEF8030C18459A714CBB6DC41F578760E14E48AF108B3BDF750356D17C8FDD0DC7A7B1EE127E1BC50882879A6D4A7FC26A34319FF69C90C4BCA618418A94808D948BB1009158C4268503818BF96C95F275F5F7AD2B22A9C5D539217EB733C63'
+02.01.2025 19:37:45 LINK ERRO: Unable to connect.
+02.01.2025 19:37:49 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 19:37:49 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+02.01.2025 19:37:49 LINK ERRO: Unable to connect.
+02.01.2025 20:01:56  LOG INFO: Stopped
+02.01.2025 20:03:15  LOG INFO: Started
+02.01.2025 20:03:17 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:03:17 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+02.01.2025 20:03:17 LINK ERRO: Unable to connect.
+02.01.2025 20:03:17 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:03:17 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+02.01.2025 20:03:17 LINK ERRO: Unable to connect.
+02.01.2025 20:03:29 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:03:29 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 20:03:29 LINK ERRO: Unable to connect.
+02.01.2025 20:03:30 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:03:30 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8E3B0B83401084FFCA96DA98DDD57B580602A96C2421A548347810BCA0414DD81F9F33AF996EF88699C5EA4A67B08193EB1B3F8F40044B08A2A91D46E77B204C3061D629C5B22D76503E9E6D0F0A8C623CC2ECEE1D9475D306723FD4B7CE9D47F849D8E40A11C5644A7DCA6F323A14F19F96CCB2A41C468891F28490AD340B9150CE2884160513A38404BF96C95F275F5D3AD2B22AFC5D5392178DD03CFA'
+02.01.2025 20:03:30 LINK ERRO: Unable to connect.
+02.01.2025 20:03:49 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:03:49 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 20:03:49 LINK ERRO: Unable to connect.
+02.01.2025 20:03:49 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:03:49 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8E3B0B83401084FFCA96DA98DDD57B580602A96C2421A548347810BCA0414DD81F9F33AF996EF88699C5EA4A67B08193EB1B3F8F40044B08A2A91D46E77B204C3061D629C5B22D76503E9E6D0F0A8C623CC2ECEE1D9475D306723FD4B7CE9D47F849D8E40A11C5644A7DCA6F323A14F19F96CCB2A41C468891F28490AD340B9150CE2884160513A38404BF96C95F275F5D3AD2B22AFC5D5392178DD03CFA'
+02.01.2025 20:03:49 LINK ERRO: Unable to connect.
+02.01.2025 20:03:53 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:03:53 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 20:03:53 LINK ERRO: Unable to connect.
+02.01.2025 20:05:36 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:05:36 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 20:05:36 LINK ERRO: Unable to connect.
+02.01.2025 20:05:36 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:05:36 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8EBD0E824010845F654B68CEDD85E38ED2C4C48A86682C09F1305C03068C9C661FDEC3BF996EF24D66822D9A22870D9CFCE0C6650622083148EEDD34FB710042858AB9C828956DB583FAF1EC06D06034E311167FEBA16E5D17C9FDD45E7B7F9EE12761536A4414936BFD29BFC9E450A57F5A72CB92711C21462A15215B718148A86414428B82CA6821C1AFC5B59726385915BFAE09C90B9D513B96'
+02.01.2025 20:05:36 LINK ERRO: Unable to connect.
+02.01.2025 20:05:38 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:05:38 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+02.01.2025 20:05:38 LINK ERRO: Unable to connect.
+02.01.2025 20:12:17  LOG INFO: Stopped
+02.01.2025 20:12:32  LOG INFO: Started
+02.01.2025 20:12:33 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:12:33 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+02.01.2025 20:12:33 LINK ERRO: Unable to connect.
+02.01.2025 20:12:33 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:12:33 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+02.01.2025 20:12:33 LINK ERRO: Unable to connect.
+02.01.2025 20:12:59 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:12:59 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+02.01.2025 20:12:59 LINK ERRO: Unable to connect.
+02.01.2025 20:13:00 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:13:00 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8EBD0E824010845F654B68CEDD85E38ED2C4C48A86682C09F1305C03068C9C661FDEC3BF996EF24D66822D9A22870D9CFCE0C6650622083148EEDD34FB710042858AB9C828956DB583FAF1EC06D06034E311167FEBA16E5D17C9FDD45E7B7F9EE12761536A4414936BFD29BFC9E450A57F5A72CB92711C21462A15215B718148A86414428B82CA6821C1AFC5B59726385915BFAE09C90B9D513B96'
+02.01.2025 20:13:00 LINK ERRO: Unable to connect.
+02.01.2025 20:13:10 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+02.01.2025 20:13:10 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+02.01.2025 20:13:10 LINK ERRO: Unable to connect.
+02.01.2025 20:36:31  LOG INFO: Stopped
+04.01.2025 08:20:50  LOG INFO: Started
+04.01.2025 08:20:52 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:20:52 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+04.01.2025 08:20:52 LINK ERRO: Unable to connect.
+04.01.2025 08:20:52 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:20:52 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+04.01.2025 08:20:52 LINK ERRO: Unable to connect.
+04.01.2025 08:21:17 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:21:17 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+04.01.2025 08:21:17 LINK ERRO: Unable to connect.
+04.01.2025 08:21:17 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:21:17 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8EBD0E824010845F654B68CEDD85E38ED2C4C48A86682C09F1305C03068C9C661FDEC3BF996EF24D66822D9A22870D9CFCE0C6650622083148EEDD34FB710042858AB9C828956DB583FAF1EC06D06034E311167FEBA16E5D17C9FDD45E7B7F9EE12761536A4414936BFD29BFC9E450A57F5A72CB92711C21462A15215B718148A86414428B82CA6821C1AFC5B59726385915BFAE09C90B9D513B96'
+04.01.2025 08:21:17 LINK ERRO: Unable to connect.
+04.01.2025 08:21:27 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:21:27 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+04.01.2025 08:21:27 LINK ERRO: Unable to connect.
+04.01.2025 08:23:37  LOG INFO: Stopped
+04.01.2025 08:23:50  LOG INFO: Started
+04.01.2025 08:23:51 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:23:51 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+04.01.2025 08:23:51 LINK ERRO: Unable to connect.
+04.01.2025 08:23:51 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:23:51 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+04.01.2025 08:23:51 LINK ERRO: Unable to connect.
+04.01.2025 08:24:12 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:24:12 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+04.01.2025 08:24:12 LINK ERRO: Unable to connect.
+04.01.2025 08:24:13 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:24:13 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8EBD0E824010845F654B68CEDD85E38ED2C4C48A86682C09F1305C03068C9C661FDEC3BF996EF24D66822D9A22870D9CFCE0C6650622083148EEDD34FB710042858AB9C828956DB583FAF1EC06D06034E311167FEBA16E5D17C9FDD45E7B7F9EE12761536A4414936BFD29BFC9E450A57F5A72CB92711C21462A15215B718148A86414428B82CA6821C1AFC5B59726385915BFAE09C90B9D513B96'
+04.01.2025 08:24:13 LINK ERRO: Unable to connect.
+04.01.2025 08:24:19 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:24:19 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+04.01.2025 08:24:19 LINK ERRO: Unable to connect.
+04.01.2025 08:25:09 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:25:09 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+04.01.2025 08:25:09 LINK ERRO: Unable to connect.
+04.01.2025 08:25:55 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:25:55 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+04.01.2025 08:25:55 LINK ERRO: Unable to connect.
+04.01.2025 08:25:55 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:25:55 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BBA3A56534317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D2EBFE71A0E700B7D3BAC3310C11641B2F8690E430F840A15739E512AC7F204D5F3E57B30600DE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8160611C56A63BECFBB995CCAF46F8B762C19C71262A44211B2937623122A1885D0A1A0B24648703F12098B6F06F9244E8D28B23763793B47'
+04.01.2025 08:25:55 LINK ERRO: Unable to connect.
+04.01.2025 08:26:03 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+04.01.2025 08:26:03 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+04.01.2025 08:26:03 LINK ERRO: Unable to connect.
+04.01.2025 09:08:03  LOG INFO: Stopped
+07.01.2025 08:53:15  LOG INFO: Started
+07.01.2025 08:53:16 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+07.01.2025 08:53:16 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+07.01.2025 08:53:16 LINK ERRO: Unable to connect.
+07.01.2025 08:53:16 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+07.01.2025 08:53:16 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+07.01.2025 08:53:16 LINK ERRO: Unable to connect.
+07.01.2025 08:53:42 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+07.01.2025 08:53:42 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+07.01.2025 08:53:42 LINK ERRO: Unable to connect.
+07.01.2025 08:53:43 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+07.01.2025 08:53:43 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BBA3A56534317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D2EBFE71A0E700B7D3BAC3310C11641B2F8690E430F840A15739E512AC7F204D5F3E57B30600DE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8160611C56A63BECFBB995CCAF46F8B762C19C71262A44211B2937623122A1885D0A1A0B24648703F12098B6F06F9244E8D28B23763793B47'
+07.01.2025 08:53:43 LINK ERRO: Unable to connect.
+07.01.2025 08:53:48 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+07.01.2025 08:53:48 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+07.01.2025 08:53:48 LINK ERRO: Unable to connect.
+07.01.2025 08:56:58  LOG INFO: Stopped
+08.01.2025 08:45:19  LOG INFO: Started
+08.01.2025 09:03:03  LOG INFO: Stopped
+09.01.2025 08:01:02  LOG INFO: Started
+09.01.2025 08:01:04 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+09.01.2025 08:01:04 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+09.01.2025 08:01:04 LINK ERRO: Unable to connect.
+09.01.2025 08:01:04 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+09.01.2025 08:01:04 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+09.01.2025 08:01:04 LINK ERRO: Unable to connect.
+09.01.2025 08:01:20 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+09.01.2025 08:01:20 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+09.01.2025 08:01:20 LINK ERRO: Unable to connect.
+09.01.2025 08:01:21 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+09.01.2025 08:01:21 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BBA3A56534317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D2EBFE71A0E700B7D3BAC3310C11641B2F8690E430F840A15739E512AC7F204D5F3E57B30600DE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8160611C56A63BECFBB995CCAF46F8B762C19C71262A44211B2937623122A1885D0A1A0B24648703F12098B6F06F9244E8D28B23763793B47'
+09.01.2025 08:01:21 LINK ERRO: Unable to connect.
+09.01.2025 08:01:28 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+09.01.2025 08:01:28 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+09.01.2025 08:01:28 LINK ERRO: Unable to connect.
+09.01.2025 08:17:07  LOG INFO: Stopped
+16.01.2025 05:46:32  LOG INFO: Started
+16.01.2025 05:46:33 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+16.01.2025 05:46:33 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+16.01.2025 05:46:33 LINK ERRO: Unable to connect.
+16.01.2025 05:46:33 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+16.01.2025 05:46:33 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+16.01.2025 05:46:33 LINK ERRO: Unable to connect.
+16.01.2025 05:46:59 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+16.01.2025 05:46:59 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+16.01.2025 05:46:59 LINK ERRO: Unable to connect.
+16.01.2025 05:47:00 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+16.01.2025 05:47:00 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BBA3A56534317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D2EBFE71A0E700B7D3BAC3310C11641B2F8690E430F840A15739E512AC7F204D5F3E57B30600DE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8160611C56A63BECFBB995CCAF46F8B762C19C71262A44211B2937623122A1885D0A1A0B24648703F12098B6F06F9244E8D28B23763793B47'
+16.01.2025 05:47:00 LINK ERRO: Unable to connect.
+16.01.2025 05:47:13  LOG INFO: Stopped
+18.01.2025 08:46:52  LOG INFO: Started
+18.01.2025 08:49:31  LOG INFO: Stopped
+18.01.2025 08:53:46  LOG INFO: Started
+18.01.2025 08:56:10  LOG INFO: Stopped
+21.01.2025 08:35:05  LOG INFO: Started
+21.01.2025 08:35:07 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+21.01.2025 08:35:07 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+21.01.2025 08:35:07 LINK ERRO: Unable to connect.
+21.01.2025 08:35:07 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+21.01.2025 08:35:07 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+21.01.2025 08:35:07 LINK ERRO: Unable to connect.
+21.01.2025 08:35:33 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+21.01.2025 08:35:33 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+21.01.2025 08:35:33 LINK ERRO: Unable to connect.
+21.01.2025 08:35:34 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+21.01.2025 08:35:34 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BBA3A56534317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D2EBFE71A0E700B7D3BAC3310C11641B2F8690E430F840A15739E512AC7F204D5F3E57B30600DE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8160611C56A63BECFBB995CCAF46F8B762C19C71262A44211B2937623122A1885D0A1A0B24648703F12098B6F06F9244E8D28B23763793B47'
+21.01.2025 08:35:34 LINK ERRO: Unable to connect.
+21.01.2025 08:37:39  LOG INFO: Stopped
+21.01.2025 08:41:35  LOG INFO: Started
+21.01.2025 08:41:37 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+21.01.2025 08:41:37 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+21.01.2025 08:41:37 LINK ERRO: Unable to connect.
+21.01.2025 08:41:37 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+21.01.2025 08:41:37 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+21.01.2025 08:41:37 LINK ERRO: Unable to connect.
+21.01.2025 08:42:03 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+21.01.2025 08:42:03 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+21.01.2025 08:42:03 LINK ERRO: Unable to connect.
+21.01.2025 08:42:04 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+21.01.2025 08:42:04 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.14s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BBA3A56534317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D2EBFE71A0E700B7D3BAC3310C11641B2F8690E430F840A15739E512AC7F204D5F3E57B30600DE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8160611C56A63BECFBB995CCAF46F8B762C19C71262A44211B2937623122A1885D0A1A0B24648703F12098B6F06F9244E8D28B23763793B47'
+21.01.2025 08:42:04 LINK ERRO: Unable to connect.
+21.01.2025 08:43:45 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+21.01.2025 08:43:45 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+21.01.2025 08:43:45 LINK ERRO: Unable to connect.
+21.01.2025 09:02:34  LOG INFO: Stopped
+22.01.2025 12:43:26  LOG INFO: Started
+22.01.2025 12:53:46  LOG INFO: Stopped
+09.03.2025 14:04:33  LOG INFO: Started
+09.03.2025 14:08:14  LOG INFO: Stopped
+09.03.2025 14:34:26  LOG INFO: Started
+09.03.2025 14:37:15  LOG INFO: Started
+09.03.2025 15:34:42  LOG INFO: Stopped
+09.03.2025 15:53:49  LOG INFO: Started
+09.03.2025 16:05:54  LOG INFO: Stopped
+10.03.2025 03:31:58  LOG INFO: Started
+10.03.2025 03:32:00 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+10.03.2025 03:32:00 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+10.03.2025 03:32:00 LINK ERRO: Unable to connect.
+10.03.2025 03:32:00 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+10.03.2025 03:32:00 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+10.03.2025 03:32:00 LINK ERRO: Unable to connect.
+10.03.2025 03:32:07  LOG INFO: Stopped
+10.03.2025 12:46:58  LOG INFO: Started
+10.03.2025 12:47:00 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+10.03.2025 12:47:00 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+10.03.2025 12:47:00 LINK ERRO: Unable to connect.
+10.03.2025 12:47:00 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+10.03.2025 12:47:00 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+10.03.2025 12:47:00 LINK ERRO: Unable to connect.
+10.03.2025 12:47:26 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+10.03.2025 12:47:26 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+10.03.2025 12:47:26 LINK ERRO: Unable to connect.
+10.03.2025 12:47:27 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+10.03.2025 12:47:27 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.21s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BB6B4B6134317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D7976CF0C1CE016FA76586720822D8264F1D31C861E08152AE64C532AC7F204D5F3E57BB0E02CE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8151611C5196BBFCFBB995CCAF46F8BC95934C71262D45A116A947623122A1885304741E5AC90E07E241216DF0CF2499C1A51646F612C3B3C'
+10.03.2025 12:47:27 LINK ERRO: Unable to connect.
+10.03.2025 13:03:25  LOG INFO: Stopped
+11.03.2025 12:51:29  LOG INFO: Started
+11.03.2025 12:52:02  LOG INFO: Stopped
+11.03.2025 12:52:18  LOG INFO: Started
+11.03.2025 13:20:44  LOG INFO: Stopped
+12.03.2025 03:33:47  LOG INFO: Started
+12.03.2025 03:33:49 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+12.03.2025 03:33:49 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+12.03.2025 03:33:49 LINK ERRO: Unable to connect.
+12.03.2025 03:33:49 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+12.03.2025 03:33:49 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+12.03.2025 03:33:49 LINK ERRO: Unable to connect.
+12.03.2025 03:34:17 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+12.03.2025 03:34:17 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+12.03.2025 03:34:17 LINK ERRO: Unable to connect.
+12.03.2025 03:34:18 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+12.03.2025 03:34:18 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.21s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BB6B4B6134317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D7976CF0C1CE016FA76586720822D8264F1D31C861E08152AE64C532AC7F204D5F3E57BB0E02CE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8151611C5196BBFCFBB995CCAF46F8BC95934C71262D45A116A947623122A1885304741E5AC90E07E241216DF0CF2499C1A51646F612C3B3C'
+12.03.2025 03:34:18 LINK ERRO: Unable to connect.
+12.03.2025 03:34:22 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+12.03.2025 03:34:22 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+12.03.2025 03:34:22 LINK ERRO: Unable to connect.
+12.03.2025 03:49:41  LOG INFO: Stopped
+14.03.2025 12:27:20  LOG INFO: Started
+14.03.2025 12:27:22 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+14.03.2025 12:27:22 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+14.03.2025 12:27:22 LINK ERRO: Unable to connect.
+14.03.2025 12:27:22 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+14.03.2025 12:27:22 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+14.03.2025 12:27:22 LINK ERRO: Unable to connect.
+14.03.2025 12:27:48 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+14.03.2025 12:27:48 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+14.03.2025 12:27:48 LINK ERRO: Unable to connect.
+14.03.2025 12:27:49 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+14.03.2025 12:27:49 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.21s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BB6B4B6134317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D7976CF0C1CE016FA76586720822D8264F1D31C861E08152AE64C532AC7F204D5F3E57BB0E02CE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8151611C5196BBFCFBB995CCAF46F8BC95934C71262D45A116A947623122A1885304741E5AC90E07E241216DF0CF2499C1A51646F612C3B3C'
+14.03.2025 12:27:49 LINK ERRO: Unable to connect.
+14.03.2025 12:27:57 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+14.03.2025 12:27:57 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+14.03.2025 12:27:57 LINK ERRO: Unable to connect.
+14.03.2025 12:46:35 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+14.03.2025 12:46:35 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+14.03.2025 12:46:35 LINK ERRO: Unable to connect.
+14.03.2025 12:46:35 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+14.03.2025 12:46:35 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.21s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BB6B4B6134317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D7976CF0C1CE016FA76586720822D8264F1D31C861E08152AE64C532AC7F204D5F3E57BB0E02CE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8151611C5196BBFCFBB995CCAF46F8BC95934C71262D45A116A947623122A1885304741E5AC90E07E241216DF0CF2499C1A51646F612C3B3C'
+14.03.2025 12:46:35 LINK ERRO: Unable to connect.
+14.03.2025 13:04:02 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+14.03.2025 13:04:02 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+14.03.2025 13:04:02 LINK ERRO: Unable to connect.
+14.03.2025 13:04:02 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+14.03.2025 13:04:02 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.53.3.21s/en_gb?i=78DA3D8E310F82301085FFCA8DB0D4BB6B4B6134317162211A4743A0095D80800134F7E3AD187DB77DF92EEF6D7976CF0C1CE016FA76586720822D8264F1D31C861E08152AE64C532AC7F204D5F3E57BB0E02CE315D6F0E8A0AA5B1FCDF3548F5D6866F845D8151611C5196BBFCFBB995CCAF46F8BC95934C71262D45A116A947623122A1885304741E5AC90E07E241216DF0CF2499C1A51646F612C3B3C'
+14.03.2025 13:04:02 LINK ERRO: Unable to connect.
+14.03.2025 13:04:08  LOG INFO: Stopped
+15.03.2025 16:02:50  LOG INFO: Started
+15.03.2025 16:49:48  LOG INFO: Stopped
+30.07.2025 08:36:49  LOG INFO: Started
+30.07.2025 08:43:29  LOG INFO: Stopped
+31.07.2025 07:55:47  LOG INFO: Started
+31.07.2025 07:55:49 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+31.07.2025 07:55:49 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+31.07.2025 07:55:49 LINK ERRO: Unable to connect.
+31.07.2025 07:55:49 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+31.07.2025 07:55:49 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+31.07.2025 07:55:49 LINK ERRO: Unable to connect.
+31.07.2025 07:56:16 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+31.07.2025 07:56:16 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+31.07.2025 07:56:16 LINK ERRO: Unable to connect.
+31.07.2025 07:56:17 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+31.07.2025 07:56:17 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.55.1.5s/en_gb?i=78DA3D8EB10E824010447F654B68CED983BB83D2C4C48A86682C0D0112AE010306D0ECC77B6074A67B7993DD35B3779BD2816EBE6F866522665A0388E6769CFCD013434169CB402CC7E244E5EBDDF664C8198D2B2DFED95159356D30CF63F5E87C3DD12FA25D6E00884B8DF98E7733BA14F1DF9634B392E8ED088313C5DBA0599985730D616410286784057B59C4CF6D3DC896F06A40817D005E133B36'
+31.07.2025 07:56:17 LINK ERRO: Unable to connect.
+31.07.2025 07:56:21 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+31.07.2025 07:56:21 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+31.07.2025 07:56:21 LINK ERRO: Unable to connect.
+31.07.2025 08:12:28  LOG INFO: Stopped
+01.08.2025 19:12:44  LOG INFO: Started
+01.08.2025 19:12:46 SOCK ERRO: getaddinfo('lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+01.08.2025 19:12:46 HTTP ERRO: Unable to connect to 'http://lscreens.eut2.online.scssoft.com/eut2/lscr/data'
+01.08.2025 19:12:46 LINK ERRO: Unable to connect.
+01.08.2025 19:12:46 SOCK ERRO: getaddinfo('mrk-lscreens.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+01.08.2025 19:12:46 HTTP ERRO: Unable to connect to 'http://mrk-lscreens.eut2.online.scssoft.com/eut2/mrk_lscr/data'
+01.08.2025 19:12:46 LINK ERRO: Unable to connect.
+01.08.2025 19:13:04 SOCK ERRO: getaddinfo('patch-notes.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+01.08.2025 19:13:04 HTTP ERRO: Unable to connect to 'http://patch-notes.eut2.online.scssoft.com/eut2/patch_notes/v1/en_gb'
+01.08.2025 19:13:04 LINK ERRO: Unable to connect.
+01.08.2025 19:13:05 SOCK ERRO: getaddinfo('news.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+01.08.2025 19:13:05 HTTP ERRO: Unable to connect to 'http://news.eut2.online.scssoft.com/eut2/news/1.55.1.5s/en_gb?i=78DA3D8EB10E824010447F654B68CED983BB83D2C4C48A86682C0D0112AE010306D0ECC77B6074A67B7993DD35B3779BD2816EBE6F866522665A0388E6769CFCD013434169CB402CC7E244E5EBDDF664C8198D2B2DFED95159356D30CF63F5E87C3DD12FA25D6E00884B8DF98E7733BA14F1DF9634B392E8ED088313C5DBA0599985730D616410286784057B59C4CF6D3DC896F06A40817D005E133B36'
+01.08.2025 19:13:05 LINK ERRO: Unable to connect.
+01.08.2025 19:13:09 SOCK ERRO: getaddinfo('billboards.eut2.online.scssoft.com','80') ver 0 type 1 proto 6 failed 0x00002af9
+01.08.2025 19:13:09 HTTP ERRO: Unable to connect to 'http://billboards.eut2.online.scssoft.com/eut2/billboards/v1'
+01.08.2025 19:13:09 LINK ERRO: Unable to connect.
+01.08.2025 19:50:32  LOG INFO: Stopped

@@ -1,0 +1,613 @@
+SiiNunit
+{
+news_messages : _nameless.1e8.2416.0820 {
+ update_timestamp: 1753864628
+ for_version: "1.55.1.5s"
+ content_id: ""
+ lang_id: en_gb
+ latest_version: "1.55.1.5s"
+ latest_version_url: "https://eurotrucksimulator2.com/update.php"
+ messages: 60
+ messages[0]: _nameless.1e8.a622.dbf0
+ messages[1]: _nameless.1e8.a622.cf90
+ messages[2]: _nameless.1e8.a622.cb10
+ messages[3]: _nameless.1e8.a622.d800
+ messages[4]: _nameless.1e8.a622.ec40
+ messages[5]: _nameless.1e8.a622.e4f0
+ messages[6]: _nameless.1e8.a622.e6a0
+ messages[7]: _nameless.1e8.a622.e220
+ messages[8]: _nameless.1e8.a622.e460
+ messages[9]: _nameless.1e8.a622.d920
+ messages[10]: _nameless.1e8.a622.d2f0
+ messages[11]: _nameless.1e8.a622.d650
+ messages[12]: _nameless.1e8.a622.ccc0
+ messages[13]: _nameless.1e8.a622.d380
+ messages[14]: _nameless.1e8.a622.cd50
+ messages[15]: _nameless.1e8.a622.d020
+ messages[16]: _nameless.1e8.a622.dda0
+ messages[17]: _nameless.1e8.a622.d6e0
+ messages[18]: _nameless.1e8.a622.cf00
+ messages[19]: _nameless.1e8.a622.cde0
+ messages[20]: _nameless.1e8.a622.dfe0
+ messages[21]: _nameless.1e8.a622.d140
+ messages[22]: _nameless.1e8.a622.d530
+ messages[23]: _nameless.1e8.a622.ce70
+ messages[24]: _nameless.1e8.a622.e970
+ messages[25]: _nameless.1e8.a622.ebb0
+ messages[26]: _nameless.1e8.a622.e8e0
+ messages[27]: _nameless.1e8.a622.da40
+ messages[28]: _nameless.1e8.a622.d410
+ messages[29]: _nameless.1e8.a622.d770
+ messages[30]: _nameless.1e8.a622.d0b0
+ messages[31]: _nameless.1e8.a622.dad0
+ messages[32]: _nameless.1e8.a622.d1d0
+ messages[33]: _nameless.1e8.a622.d260
+ messages[34]: _nameless.1e8.a622.de30
+ messages[35]: _nameless.1e8.a622.dc80
+ messages[36]: _nameless.1e8.a622.dec0
+ messages[37]: _nameless.1e8.a622.e340
+ messages[38]: _nameless.1e8.a622.e3d0
+ messages[39]: _nameless.1e8.a622.f660
+ messages[40]: _nameless.1e8.a622.f8a0
+ messages[41]: _nameless.1e8.a622.efa0
+ messages[42]: _nameless.1e8.a623.0d70
+ messages[43]: _nameless.1e8.a623.0fb0
+ messages[44]: _nameless.1e8.a623.02c0
+ messages[45]: _nameless.1e8.a623.0230
+ messages[46]: _nameless.1e8.a623.0350
+ messages[47]: _nameless.1e8.a623.0590
+ messages[48]: _nameless.1e8.a623.10d0
+ messages[49]: _nameless.1e8.a623.0e00
+ messages[50]: _nameless.1e8.a623.0470
+ messages[51]: _nameless.1e8.a623.07d0
+ messages[52]: _nameless.1e8.a623.0f20
+ messages[53]: _nameless.1e8.a623.1280
+ messages[54]: _nameless.1e8.a622.f420
+ messages[55]: _nameless.1e8.a622.f270
+ messages[56]: _nameless.1e8.a622.ef10
+ messages[57]: _nameless.1e8.a622.f4b0
+ messages[58]: _nameless.1e8.a622.fdb0
+ messages[59]: _nameless.1e8.a623.08f0
+}
+
+news_message : _nameless.1e8.a622.dbf0 {
+ timestamp: 1752645600
+ type: news
+ title: "Nordic Horizons: Settlements"
+ image_hash: 68E7BE10D8129C293714E02955FC70E7CA9097112E35ED23F5EE48233141A431
+ url: "https://blog.scssoft.com/2025/07/nordic-horizons-settlements.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "On your journey across the upcoming Nordic Horizons DLC, you\xe2\x80\x99ll encounter more than iconic cities and landscapes. Scattered throughout Norway, Sweden, and Finland are numerous smaller settlements, each with its own unique charm, history, and character."
+}
+
+news_message : _nameless.1e8.a622.cf90 {
+ timestamp: 1752472800
+ type: news
+ title: "Farm Machinery DLC Release"
+ image_hash: 6E30F0E5609848878FA46FA9FF0BF5C667651D44AEC5A115D2311BD6C0E0DCAA
+ url: "https://blog.scssoft.com/2025/07/ets2-farm-machinery-dlc-release.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "It\xe2\x80\x99s time to trade city skylines and highways for dusty roads and countryside! Today, we\xe2\x80\x99re excited to announce the release of the Farm Machinery DLC, a new cargo pack for Euro Truck Simulator 2!"
+}
+
+news_message : _nameless.1e8.a622.cb10 {
+ timestamp: 1752040800
+ type: news
+ title: "Coaches: Meet the Team"
+ image_hash: 033A95438A76E03AF00CBF959ABAE3DE83A84A07DB85274D73DAC33D585546CA
+ url: "https://blog.scssoft.com/2025/07/coaches-meet-team.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "A few weeks back, we officially announced that our teams are already working on the Coaches expansion for Euro Truck Simulator 2. Before we are ready to share more with you from this upcoming DLC, we would like you to meet the team behind it!"
+}
+
+news_message : _nameless.1e8.a622.d800 {
+ timestamp: 1751695200
+ type: news
+ title: "Nordic Horizons: Kristiansund"
+ image_hash: 2451CFDA485F68209151F5F8771C88392061811DF7EEB6E779A773ACDF8CBA72
+ url: "https://blog.scssoft.com/2025/07/nordic-horizons-kristiansund.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "On the western coast of Norway, you will find the city of Kristiansund. Let's take a look at how our map designers are recreating this beautiful town for the upcoming Nordic Horizons map expansion for Euro Truck Simulator 2!"
+}
+
+news_message : _nameless.1e8.a622.ec40 {
+ timestamp: 1751522400
+ type: news
+ title: "1.55 Update Release"
+ image_hash: 715BF706716103C3C8044A53106CE5B9FFFBB037F66E34325AB70946C2EF8C6B
+ url: "https://blog.scssoft.com/2025/07/euro-truck-simulator-2-155-update.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "We are excited to share with you that the 1.55 Update for Euro Truck Simulator 2 is now released and available on Steam! Let's take a look at all the features you will encounter in this update."
+}
+
+news_message : _nameless.1e8.a622.e4f0 {
+ timestamp: 1750744800
+ type: news
+ title: "Scandinavia Refresh: Aarhus"
+ image_hash: C0C8B36C0298E4C3933D60D5CDB11118428D435D6E2A252FDEE4295E53513C03
+ url: "https://blog.scssoft.com/2025/06/scandinavia-refresh-aarhus.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "As part of the Project Scandinavia Refresh for Euro Truck Simulator 2, we\xe2\x80\x99re excited to introduce a brand-new addition to the map: the city of Aarhus, Denmark\xe2\x80\x99s second-largest city!"
+}
+
+news_message : _nameless.1e8.a622.e6a0 {
+ timestamp: 1750399200
+ type: news
+ title: "Nordic Horizons: Road Network"
+ image_hash: 068F83BA0EC0434B2C480C25AC18FB7CB21421B2C018462569891F5A35F752E6
+ url: "https://blog.scssoft.com/2025/06/nordic-horizons-road-network.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "There's something uniquely captivating about the open roads of the north - the dramatic coastlines, winding mountain passes, and the quiet charm of remote towns. Today, we would like to show you some of the roads in development for the Nordic Horizons."
+}
+
+news_message : _nameless.1e8.a622.e220 {
+ timestamp: 1750312800
+ type: news
+ title: "Euro Truck Simulator 2: 1.55 Update Open Beta"
+ image_hash: 8883F5F1D0D8E67F3070EBA1585D1FD331E8C700A39F3AA473579A2D7F967525
+ url: "https://blog.scssoft.com/2025/06/euro-truck-simulator-2-155-update-open.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "After the release of Async Loading Experimental Beta in May, we are happy to announce the arrival of the 1.55 Open Beta for Euro Truck Simulator 2, which includes various improvements and new content."
+}
+
+news_message : _nameless.1e8.a622.e460 {
+ timestamp: 1749880800
+ type: news
+ title: "Project Coaches"
+ image_hash: B837FB4E37248C21C58EF96E1AA925DCB4A7783B5B2B012C5F9B7C2E776D6DED
+ url: "https://blog.scssoft.com/2025/06/project-coaches.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "When we released our teaser titled \xe2\x80\x9cNext Stop: ETS2,\xe2\x80\x9d the community instantly understood what it signalled, and today we\xe2\x80\x99re excited to confirm it. Project Coaches is now officially in development, marking the start of a brand-new driving experience within ETS2."
+}
+
+news_message : _nameless.1e8.a622.d920 {
+ timestamp: 1749794400
+ type: news
+ title: "Introducing Iceland"
+ image_hash: FEF2F98E1617F30C9A64E020D29D6A65679D753D35D06F0639383C76FE31A5EB
+ url: "https://blog.scssoft.com/2025/06/introducing-iceland.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "We know you might have been wondering where our next steps will lead to in Euro Truck Simulator 2, and now we are ready to reveal our plans! We are very excited to announce an upcoming map expansion, as our teams have already started to work on Iceland."
+}
+
+news_message : _nameless.1e8.a622.d2f0 {
+ timestamp: 1748584800
+ type: news
+ title: "Next Stop: ETS2"
+ image_hash: 7194F5551350482FF60B4FD2842CF53035A1B5993C0C59E05F42A83ED5C84C44
+ url: "https://blog.scssoft.com/2025/05/next-stop-ets2.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "We\xe2\x80\x99ve crossed borders, hauled freight, and explored countless cities across Europe. But just like any great journey, the road is always full of surprises. Something different is pulling into view, a new way to experience the world of ETS2."
+}
+
+news_message : _nameless.1e8.a622.d650 {
+ timestamp: 1748412000
+ type: news
+ title: "Nordic Horizons: Tornio and Haparanda"
+ image_hash: 82D2B464D25F46501A7E6FC99CA251BD26C4B750F9E98A584DC7AD5CA1AC5C85
+ url: "https://blog.scssoft.com/2025/05/nordic-horizons-tornio-and-haparanda.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "One border, two countries, and a seamless connection! In our upcoming Nordic Horizons DLC for ETS2, you\xe2\x80\x99ll experience one of Europe\xe2\x80\x99s most successful examples of cross-border cooperation. Join us as we take a closer look at this unique area!"
+}
+
+news_message : _nameless.1e8.a622.ccc0 {
+ timestamp: 1747288800
+ type: news
+ title: "1.55: FH Tuning Pack Update"
+ image_hash: 358AC9DED6AFA7FA2E5DA557834943210251529FD610921586EDB00C610E02A5
+ url: "https://blog.scssoft.com/2025/05/155-fh-tuning-pack-update.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "We have some exciting news for the upcoming 1.55 update for Euro Truck Simulator 2. Alongside this base game update, new content will be released for owners of the FH Tuning Pack DLC."
+}
+
+news_message : _nameless.1e8.a622.d380 {
+ timestamp: 1747202400
+ type: news
+ title: "Project Benelux Rework: Port of Rotterdam"
+ image_hash: 4D45AF9007C47DAD4FA2531CAF8412B4DBC820CA18C226C58979314685E0C179
+ url: "https://blog.scssoft.com/2025/05/project-benelux-rework-port-of-rotterdam.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Looking forward to trucking in the reworked Benelux in ETS2? Although it is a little early for that, as this project is still a work in progress, we are happy to show you a glimpse of the work our map designers have done so far."
+}
+
+news_message : _nameless.1e8.a622.cd50 {
+ timestamp: 1746770400
+ type: news
+ title: "Project Scandinavia Refresh: Road Network"
+ image_hash: 3702F57B53149DC72B2E788B76DC76FA261381E38AEBFED33684AEF81EAB427E
+ url: "https://blog.scssoft.com/2025/05/project-scandinavia-refresh-road-network.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Earlier this year, we announced our Scandinavia Refresh project for Euro Truck Simulator 2, aiming to bring major improvements to one of our earliest DLCs."
+}
+
+news_message : _nameless.1e8.a622.d020 {
+ timestamp: 1746511200
+ type: news
+ title: "Nordic Horizons: Andenes"
+ image_hash: 4A1154B88E723AB220C738647C50184F084C922EFE6131A65A934014DCE3BF52
+ url: "https://blog.scssoft.com/2025/05/nordic-horizons-andenes.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Ready for a trip up north? Today, we take you to Norway for a brief visit to the picturesque town of Andenes, which will be included in our upcoming Nordic Horizons map expansion for Euro Truck Simulator 2. Let's see what's in store!"
+}
+
+news_message : _nameless.1e8.a622.dda0 {
+ timestamp: 1746165600
+ type: news
+ title: "ETS2: Async Loading Experimental Beta"
+ image_hash: 62980C0A920CCADFADADC991DFF338A9E7336D8F0CDEBEAF1DEF44BA803CD90E
+ url: "https://blog.scssoft.com/2025/05/ets2-async-loading-experimental-beta.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "As we continue to evolve and expand the world of Euro Truck Simulator 2, we're constantly looking for ways to improve performance, stability, and the overall driving experience."
+}
+
+news_message : _nameless.1e8.a622.d6e0 {
+ timestamp: 1744092000
+ type: news
+ title: "Nordic Horizons: Roadside Landmarks"
+ image_hash: 0F5E31DD6EDF20393B1ACBEB66F67BB9F83C1804B67F9CA8FDB0FC19D56E775F
+ url: "https://blog.scssoft.com/2025/04/nordic-horizons-roadside-landmarks.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "In today's blog, we're taking you on a tour of the statues, sculptures, and other roadside wonders you can spot while cruising through the northernmost part of Europe in Euro Truck Simulator 2! We previously showed you some of our city landmarks and now it's time for more."
+}
+
+news_message : _nameless.1e8.a622.cf00 {
+ timestamp: 1743487200
+ type: news
+ title: "1.54 Update Release"
+ image_hash: 17ADE5A21F87ECB8F894DE3CA4B3A01BB0E2447D1F609E90EF571F794E4F9FA2
+ url: "https://blog.scssoft.com/2025/04/euro-truck-simulator-2-154-update.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Today, we are excited to release the 1.54 Update for Euro Truck Simulator 2! After the Open Beta, you can now try out all the features that this update has to offer."
+}
+
+news_message : _nameless.1e8.a622.cde0 {
+ timestamp: 1742277600
+ type: news
+ title: "Nordic Horizons: Land of Thousand Lakes"
+ image_hash: 7009718EE9C274DC0CFC857F78323A7552ABF2C45BEBE751C69BD1A3E4266409
+ url: "https://blog.scssoft.com/2025/03/nordic-horizons-land-of-thousand-lakes.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "In today's blog, we're taking you to Finland - often called the Land of a Thousand Lakes, as it has around 187,000 of them! So let us showcase some of the areas we're recreating for the Nordic Horizons DLC for Euro Truck Simulator 2."
+}
+
+news_message : _nameless.1e8.a622.dfe0 {
+ timestamp: 1741327200
+ type: news
+ title: "Driving Academy - Truck Driving Proficiency"
+ image_hash: B3509DA989719BF9C7A1DA406B4B4FBC022E2ACDBB393DA5F51A6E51D44EC80B
+ url: "https://blog.scssoft.com/2025/03/driving-academy-truck-driving.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Today, we have an update regarding Driving Academy. Our teams are currently working on a new set of scenarios for Driving Academy for both Euro Truck Simulator 2 and American Truck Simulator which are really going to test your trucker skills when it arrives in the future!"
+}
+
+news_message : _nameless.1e8.a622.d140 {
+ timestamp: 1740808800
+ type: news
+ title: "Cupid's Express Conclusion"
+ image_hash: 28FDAB856BD5D440567098D9181A18F270FB9813912CE3BF64244E27E20E5772
+ url: "https://blog.scssoft.com/2025/03/cupids-express-conclusion.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Amazing work, everyone! Thank you for your heartfelt efforts in delivering over 600,000 Valentine Presents, using our special romantic cargo trailer, to loved ones everywhere! You\xe2\x80\x99ve truly spread the love and captured the spirit of our Cupid's Express event!"
+}
+
+news_message : _nameless.1e8.a622.d530 {
+ timestamp: 1740636000
+ type: news
+ title: "Euro Truck Simulator 2 - 1.54 Update Open Beta"
+ image_hash: E6655C15737683FDF0B7FC18AB5297195A472F5BEF9FDED11DAD653CCB73C18B
+ url: "https://blog.scssoft.com/2025/02/euro-truck-simulator-2-154-update-open.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Today, we are excited to reveal that the 1.54 Open Beta branch for Euro Truck Simulator 2 is now available to try and test out."
+}
+
+news_message : _nameless.1e8.a622.ce70 {
+ timestamp: 1740117600
+ type: news
+ title: "Project Benelux Rework"
+ image_hash: 9166DFEA54676FDD2F54589BE6AB0BE2861F28739F0B6CB0162506C3D4CFCD0F
+ url: "https://blog.scssoft.com/2025/02/project-benelux-rework.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "We're excited to share with you more about our plans for our next rework project, Project Benelux! The name Benelux is derived from the first letters of each country's name, Belgium, Netherlands, Luxembourg, each of which will be reworked from scratch."
+}
+
+news_message : _nameless.1e8.a622.e970 {
+ timestamp: 1740031200
+ type: news
+ title: "Nordic Horizons: Churches of the North"
+ image_hash: 640847DA5ED3567CD69E112900AC5DB96EE81768CF0C99DD3D5836B500C2C475
+ url: "https://blog.scssoft.com/2025/02/nordic-horizons-churches-of-north.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "In today's blog, we take you to the north of Europe again with another behind-the-scenes look at the Nordic Horizons DLC! This time, we have a preview of some of the beautiful churches you will come across on your travels through this upcoming map expansion."
+}
+
+news_message : _nameless.1e8.a622.ebb0 {
+ timestamp: 1739167200
+ type: news
+ title: "Cupid's Express Event"
+ image_hash: 521E8270BEA010E8BED80653E5D0C6A3110E9C7F47D06DF3F0686A1C23379EBA
+ url: "https://blog.scssoft.com/2025/02/cupids-express-event.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Celebrate the season of love with us by delivering Valentine Presents to all your loved ones during our Cupid's Express event!"
+}
+
+news_message : _nameless.1e8.a622.e8e0 {
+ timestamp: 1738562400
+ type: news
+ title: "Greek Mythology Pack Release"
+ image_hash: 2F407EA39F57778807B2353EAB13062BB73E3677470A5AD70C0890F1E108E11A
+ url: "https://blog.scssoft.com/2025/02/cruising-greece-event-conclusion-greek.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Travel back to ancient times with the Greek Mythology Paint Jobs Pack! Perfect for hauling cargo across Greece's scenic landscapes, these designs bring history and myth to life on the highways of Euro Truck Simulator 2. Now, every journey becomes a heroic odyssey."
+}
+
+news_message : _nameless.1e8.a622.da40 {
+ timestamp: 1738562400
+ type: news
+ title: "Cruising Greece Event Conclusion"
+ image_hash: BB2687CC32EE6C5897934B361656102D91EC5D591879467724532DEB1CF1671E
+ url: "https://blog.scssoft.com/2025/02/cruising-greece-event-conclusion-greek.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Amazing effort truckers! You\xe2\x80\x99ve embarked on an epic journey, successfully cruising through the legendary landscapes of Greece and its captivating islands, and clocked over 200,000,000 km while contributing to its uniquely rich economy. Congratulations!"
+}
+
+news_message : _nameless.1e8.a622.d410 {
+ timestamp: 1737698400
+ type: news
+ title: "Nordic Horizons: Oulu"
+ image_hash: D52A3E351BC16E41677EB266437F81AE9D965EDBFA2B37721ED70796F643CF2E
+ url: "https://blog.scssoft.com/2025/01/nordic-horizons-oulu.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "As one of the northernmost countries in the world, Finland is best known for its breathtaking natural beauty, vast forests, & rich cultural heritage. In today\xe2\x80\x99s blog, we\xe2\x80\x99ll take a closer look at the city of Oulu."
+}
+
+news_message : _nameless.1e8.a622.d770 {
+ timestamp: 1737093600
+ type: news
+ title: "Return to Winterland Conclusion"
+ image_hash: 1F6D7BDB80A7A0D730B828EE25681C8D5844EBA1ACA0414112DCC49E49380FBC
+ url: "https://blog.scssoft.com/2025/01/return-to-winterland-conclusion.html?utm_source=ingame_ets2&utm_medium=news"
+ text: "Congratulations, truckers! Thanks to your Return to Winterland, Christmas magic has reached cities everywhere, with over 1,000 Snowflakes awarded."
+}
+
+news_message : _nameless.1e8.a622.d0b0 {
+ timestamp: 1725523200
+ type: dlc
+ title: "K\xc3\xb6gel Trailer Pack"
+ image_hash: 15B5AB2C6A476FF721D6284C13A98CC32AFB28F9512090DB44799B3BAE8A4073
+ url: "https://store.steampowered.com/app/3034940/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Every truck deserves a dependable trailer, and that's precisely what the K\xc3\xb6gel Trailer Pack delivers to the world of Euro Truck Simulator 2!"
+}
+
+news_message : _nameless.1e8.a622.dad0 {
+ timestamp: 1721635200
+ type: dlc
+ title: "Schmitz Cargobull Trailer Pack"
+ image_hash: 586F5105DC36F0D6514749546C0E1119ACDE14DB456CC9DE14FA2D8C56AF608C
+ url: "https://store.steampowered.com/app/2833100/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "The Schmitz Cargobull Trailer Pack includes eight new branded trailers and also five cabin accessories that you can decorate the interior of your truck with!"
+}
+
+news_message : _nameless.1e8.a622.d1d0 {
+ timestamp: 1716451200
+ type: dlc
+ title: "JCB Equipment Pack"
+ image_hash: F43B4AFB1822EA362406AB334351AE91F6A6802124513AE809409DBD4116E5EF
+ url: "https://store.steampowered.com/app/2780800/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Expand your virtual construction empire with this exciting new addition to your fleet. Experience the power and versatility of JCB machinery as you tackle challenging construction projects across Europe."
+}
+
+news_message : _nameless.1e8.a622.d260 {
+ timestamp: 1706256000
+ type: dlc
+ title: "Nordic Horizons"
+ image_hash: 7C97E8E26EFE1B4A96289D2C13D70722FAF4B27AC459147C0607B70D28BC817C
+ url: "https://store.steampowered.com/app/2780810/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "The expansion features expansive fjords of Norway all the way to the Arctic Ocean, challenging bridges, underwater tunnels, and narrow roads, complete with encounters with reindeer and coastal fishing villages."
+}
+
+news_message : _nameless.1e8.a622.de30 {
+ timestamp: 1698825600
+ type: dlc
+ title: Greece
+ image_hash: B5C886AE322CB448E17747E50E4DA94A8A4BBF041DA790A51843AC10F21BAF93
+ url: "https://store.steampowered.com/app/2604420/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Explore the charm of inland Greece and discover enchanting islands, with approximately 14 cities waiting to be discovered."
+}
+
+news_message : _nameless.1e8.a622.dc80 {
+ timestamp: 1698652800
+ type: dlc
+ title: "TIRSAN Trailer Pack"
+ image_hash: 46A6579312BB47490C7210F7BFDC65ADF66049E82BB1AFF768A2DFBEE443373A
+ url: "https://store.steampowered.com/app/2569750/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "TIRSAN, based in T\xc3\xbcrkiye, is a top producer of high-quality trailers for business needs. With more than 45 years of experience, they are known for their creative designs, excellent construction, and great customer support."
+}
+
+news_message : _nameless.1e8.a622.dec0 {
+ timestamp: 1696500000
+ type: dlc
+ title: "West Balkans"
+ image_hash: F973B360239D79033249FD524ADCCDBE3AAFA5A437AFAE5BA4C7FBAE0FF5EC01
+ url: "https://store.steampowered.com/app/2004210/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Discover, deliver and expand your trucking company to the countries of Albania, Bosnia and Herzegovina, Croatia, Kosovo, Montenegro, North Macedonia, Serbia, and Slovenia."
+}
+
+news_message : _nameless.1e8.a622.e340 {
+ timestamp: 1694426400
+ type: dlc
+ title: "Modern Lines Paint Jobs Pack"
+ image_hash: 282E2A5C1177DF3090FF33283D44DF59DB75ABCA76E7C6D73A8A054279E9140C
+ url: "https://store.steampowered.com/app/2579670/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Have you been on the road looking for a new and modern look for your rig? Look no further! Introducing the Modern Lines Paint Job Pack DLC for Euro Truck Simulator 2!"
+}
+
+news_message : _nameless.1e8.a622.e3d0 {
+ timestamp: 1689606000
+ type: dlc
+ title: "Wielton Trailer Pack"
+ image_hash: D7B589EEC4D4672DBC39E10778F9ACA388452E7480BB4C0250201DCFDA8BF439
+ url: "https://store.steampowered.com/app/2455690/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Founded in 1996, Wielton S.A. has become one of Europe's top manufacturers of semi-trailers and trailers. With a focus on quality, durability, and innovation, Wielton consistently delivers exceptional trailers that meet the diverse needs of various clients."
+}
+
+news_message : _nameless.1e8.a622.f660 {
+ timestamp: 1667815200
+ type: dlc
+ title: "Street Art Paint Jobs Pack"
+ image_hash: 5319690064B45EF9A12EA7388BE459E32F4037870229ABF31D23B75880E4CC42
+ url: "https://store.steampowered.com/app/1967650/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Freshen up your trucks with an original and modern livery. Introducing the Street Art Paint Jobs Pack, now available for all current truck models in Euro Truck Simulator 2 and to some of the ownable trailers as well!"
+}
+
+news_message : _nameless.1e8.a622.f8a0 {
+ timestamp: 1653472800
+ type: dlc
+ title: "Renault Trucks T Tuning Pack"
+ image_hash: 0FAD998DE331F110AC51576D67DBE19151755C947E5FF68CFFCAEDD6E4B6630C
+ url: "https://store.steampowered.com/app/1967640/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "With a wide range of tuning options, this pack will make sure you will always stand out while on the roads of ETS2."
+}
+
+news_message : _nameless.1e8.a622.efa0 {
+ timestamp: 1646388000
+ type: dlc
+ title: "Ukrainian Paint Jobs Pack"
+ image_hash: E1A38EF08F164DED6801E20D4D119C451BE133D781BF363DBC34B5B15F497F16
+ url: "https://store.steampowered.com/app/1918370/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Customize your truck with a unique set of Ukrainian paint jobs!"
+}
+
+news_message : _nameless.1e8.a623.0d70 {
+ timestamp: 1617901200
+ type: dlc
+ title: "Volvo Construction Equipment"
+ image_hash: 3C7C98A314792EF496CA5B56479EB75484B33B123221C579D8950359D608C742
+ url: "https://store.steampowered.com/app/1704460/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Volvo Construction Equipment is among the world\xe2\x80\x99s leading manufacturers of articulated haulers and wheel loaders, and one of the world\xe2\x80\x99s foremost manufacturers of excavation equipment, road development machines, and compact construction equipment."
+}
+
+news_message : _nameless.1e8.a623.0fb0 {
+ timestamp: 1617901200
+ type: dlc
+ title: Iberia
+ image_hash: E9F60230F298E1B962F73CB176F63F75B9089D655ECD51250F80F59339F4714C
+ url: "https://store.steampowered.com/app/1209460/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "The Iberian Peninsula is full of rich and diverse landscapes, from semi-arid southeastern deserts to the green coniferous forests. Be an important part of the strong export economy and deliver cargo from Iberia through Europe."
+}
+
+news_message : _nameless.1e8.a623.02c0 {
+ timestamp: 1612980000
+ type: dlc
+ title: "Lunar New Year Pack"
+ image_hash: 8CFFD9AC413F6226AE46B63907AFFCD6D045F5AC1BEAEDECACCAA912DA70F1A5
+ url: "https://store.steampowered.com/app/526950/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "The Lunar New Year is celebrated across several countries and other territories in Asia. We hope these 12 beautiful paint designs representing each zodiac animal sign will bring you good luck now and in the coming years."
+}
+
+news_message : _nameless.1e8.a623.0230 {
+ timestamp: 1600354800
+ type: dlc
+ title: "Super Stripes Paint Jobs Pack"
+ image_hash: DB31641EAB63259CB9D94D21CFF004D8BDF8D581A12FE90445DCDCCFA0041DBF
+ url: "https://store.steampowered.com/app/1415700/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Freshen up your trucks with an original and modern livery! These new unique and colorful designs have been hand-crafted by our talented artists."
+}
+
+news_message : _nameless.1e8.a623.0350 {
+ timestamp: 1591110000
+ type: dlc
+ title: "FH Tuning Pack"
+ image_hash: 234307EAB96D57C861632BA7E33E81C7D589127802AFDBE8F4970996362A77DA
+ url: "https://store.steampowered.com/app/1299530/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Show off your Volvo truck loud and proud, by adorning it with the myriad of shiny new accessories included in the FH Tuning Pack! From the millions of possible combinations, you are bound to find one that is uniquely yours."
+}
+
+news_message : _nameless.1e8.a623.0590 {
+ timestamp: 1584633600
+ type: dlc
+ title: "HS-Schoch Tuning Pack"
+ image_hash: C3E90E0CFE567855751D69A047924D96266936648BCCA80F0FD0725EBF607B31
+ url: "https://store.steampowered.com/app/1209461/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Since 1986, HS-Schoch has been a leading expert in the creation of truck styling and accessories for the leading truck brand across Europe. Featuring custom light bars, bump bars, sidebars, side steps, roof bars and much more!"
+}
+
+news_message : _nameless.1e8.a623.10d0 {
+ timestamp: 1575651600
+ type: dlc
+ title: "Road to the Black Sea"
+ image_hash: F6DF8905EAA06A33A2D792B8BF8CA92C60903EBE2A94823EB8465E8EF3D3DD48
+ url: "https://store.steampowered.com/app/1056760/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Explore three new European regions: Romania, Bulgaria, and the European part of Turkey. 20 new major cities, 22 new companies to deliver with, an extensive road network and much more."
+}
+
+news_message : _nameless.1e8.a623.0e00 {
+ timestamp: 1575651000
+ type: dlc
+ title: "Bulgarian Paint Jobs Pack"
+ image_hash: 9166715D900AD5B19808A1C3416C8E84A90A79D98295000B635A93F0B2C4FB38
+ url: "https://store.steampowered.com/app/1159030/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Customize your truck with a unique set of Bulgarian paint jobs!"
+}
+
+news_message : _nameless.1e8.a623.0470 {
+ timestamp: 1569920400
+ type: dlc
+ title: "Pink Ribbon Charity Pack"
+ image_hash: 8C1D332523F32F7A9296200BA3D799A7252146E880E1DB9380C6A1B08AD16DE2
+ url: "https://store.steampowered.com/app/1068290/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "We will donate 100% of our proceeds of this DLC to reputable Breast Cancer charities. Join in for a good cause!"
+}
+
+news_message : _nameless.1e8.a623.07d0 {
+ timestamp: 1567611000
+ type: dlc
+ title: "Actros Tuning Pack"
+ image_hash: 7C4333BD964E20294812AF1341D36673CB6B82047E0D0BE92D9333CB36BA9C63
+ url: "https://store.steampowered.com/app/1056761/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Trick up your Actros trucks in Euro Truck Simulator 2 with a million possible combinations of aftermarket parts!"
+}
+
+news_message : _nameless.1e8.a623.0f20 {
+ timestamp: 1564756200
+ type: dlc
+ title: "Goodyear Tyres Pack"
+ image_hash: B512319424523567270A3DF29BA43DA6439148E4932431253620D0E38E667FAF
+ url: "https://store.steampowered.com/app/1117140/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "We are proud to introduce a new set of truck tyres and truck accessories, officially licensed from Goodyear to Euro Truck Simulator 2."
+}
+
+news_message : _nameless.1e8.a623.1280 {
+ timestamp: 1543523762
+ type: dlc
+ title: "Beyond the Baltic Sea"
+ image_hash: 63B86564CBEB22388B46A1F3EFBCAB7DC6F4379D0DD50A2F96C4B9C992B7C77C
+ url: "https://store.steampowered.com/app/925580/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Beyond the Baltic Sea DLC brings to Euro Truck Simulator 2 the countries of Lithuania, Latvia and Estonia, parts of western Russia, and the south of Finland..."
+}
+
+news_message : _nameless.1e8.a622.f420 {
+ timestamp: 1543494962
+ type: dlc
+ title: "Lithuanian Paint Jobs Pack"
+ image_hash: 55D76B635F37A670BE196E56DC9BDFB581BEE7B0C680373484BB9C995B7181AE
+ url: "https://store.steampowered.com/app/980592/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Customize your truck with your country flag! A choice of four unique paint jobs will come handy if you feel you need to show your affiliation..."
+}
+
+news_message : _nameless.1e8.a622.f270 {
+ timestamp: 1543494961
+ type: dlc
+ title: "Latvian Paint Jobs Pack"
+ image_hash: 0378DC6638B801D41A3FF3D953D1ADFD6EF961C74246DD75B568C470649EE5B1
+ url: "https://store.steampowered.com/app/980591/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Customize your truck with your country flag! A choice of four unique paint jobs will come handy if you feel you need to show your affiliation..."
+}
+
+news_message : _nameless.1e8.a622.ef10 {
+ timestamp: 1543494960
+ type: dlc
+ title: "Estonian Paint Jobs Pack"
+ image_hash: 85B676233E51EF7D6FCAD23AEAB00CE98065B89A862AC1C38B672922A4563E41
+ url: "https://store.steampowered.com/app/980590/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Customize your truck with your country flag! A choice of four unique paint jobs will come handy if you feel you need to show your affiliation..."
+}
+
+news_message : _nameless.1e8.a622.f4b0 {
+ timestamp: 1537187760
+ type: dlc
+ title: "Krone Trailer Pack"
+ image_hash: 3AC80EE6738D99E7A3DB0AAF546280CD742E7B339FFD7CB839BF592588E247AF
+ url: "https://store.steampowered.com/app/933610/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Deliver with Krone trailers! Enjoy the benefits of trailer ownership with great new trailers ready for tuning and alternate paintjobs...."
+}
+
+news_message : _nameless.1e8.a622.fdb0 {
+ timestamp: 1535978160
+ type: dlc
+ title: "Space Paint Jobs Pack"
+ image_hash: 1D387454C20C258A94F4F131D18AD420629094356BE154CF342D9F5F19E91193
+ url: "https://store.steampowered.com/app/925650/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Raise your eyes to the sky and marvel at the night sky - this pack brings a touch of extra-terrestrial experience to the game. We have created 6 spacy paint jobs to decorate..."
+}
+
+news_message : _nameless.1e8.a623.08f0 {
+ timestamp: 1534163760
+ type: dlc
+ title: "Dragon Truck Design Pack"
+ image_hash: 31623C83E97B5B86EC25F0B00032FDAF3BB37A4D6CE6B1199AFC2DD9410F8383
+ url: "https://store.steampowered.com/app/558240/?utm_source=ingame_ets2&utm_medium=dlc"
+ text: "Tune up your diesel beast in the dragon motifs and accessories contained in this unique pack which was originally designed as a reward for Christmas event in 2016..."
+}
+
+}

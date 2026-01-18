@@ -1,0 +1,74 @@
+/* Umumiy stillar */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #6dd5ed, #2193b0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* Asosiy container */
+  .weather-container {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    width: 320px;
+    color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Input (shahar qidirish) */
+  .weather-container input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+  
+  /* Button (qidirish tugmasi) */
+  .weather-container button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #ff9800;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .weather-container button:hover {
+    background: #e68900;
+  }
+  
+  /* Weather info */
+  .weather-info img {
+    width: 100px;
+    height: 100px;
+    margin: 10px 0;
+  }
+  
+  #temperature {
+    font-size: 48px;
+    margin: 10px 0;
+  }
+  
+  #cityName {
+    font-size: 28px;
+    margin: 5px 0;
+  }
+  
+  #tempRange {
+    font-size: 16px;
+    margin-top: 5px;
+    opacity: 0.9;
+  }
+  

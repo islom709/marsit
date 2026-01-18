@@ -1,0 +1,18 @@
+[0019.95] Log: Log file open, 01/26/25 09:47:45
+[0019.95] DevMemory: Virtual  memory allocation size: 201.97 MByte (211784688 Bytes)
+[0019.95] DevMemory: Physical memory allocation size: 209.50 MByte (219672576 Bytes)
+[0098.37] DevMemory: Virtual  memory allocation size: 209.40 MByte (219574688 Bytes)
+[0098.37] DevMemory: Physical memory allocation size: 227.26 MByte (238301184 Bytes)
+[0195.22] Log: WARNING: [guid level name:OW_R1_Static_FAR] Guid 00012975000000000000000000000000 isn't loaded yet for cross level reference [StaticMeshComponent OW_R1_Static_LOD.TheWorld:PersistentLevel.StaticMeshCollectionActor_319.StaticMeshActor_SMC_0:ReplacementPrimitive]
+[0195.22] Log: WARNING: [guid level name:OW_R1_Static_FAR] Guid 00012975000000000000000000000000 isn't loaded yet for cross level reference [StaticMeshComponent OW_R1_Static_LOD.TheWorld:PersistentLevel.StaticMeshCollectionActor_319.StaticMeshActor_SMC_163:ReplacementPrimitive]
+[0195.22] Log: WARNING: [guid level name:OW_R1_Static_FAR] Guid 00012975000000000000000000000000 isn't loaded yet for cross level reference [StaticMeshComponent OW_R1_Static_LOD.TheWorld:PersistentLevel.StaticMeshCollectionActor_319.StaticMeshActor_SMC_3:ReplacementPrimitive]
+[0195.22] Log: WARNING: [guid level name:OW_R1_Static_FAR] Guid 00012975000000000000000000000000 isn't loaded yet for cross level reference [StaticMeshComponent OW_R1_Static_LOD.TheWorld:PersistentLevel.StaticMeshCollectionActor_319.StaticMeshActor_SMC_4:ReplacementPrimitive]
+[0195.22] Log: WARNING: [guid level name:OW_R1_Static_FAR] Guid 00012975000000000000000000000000 isn't loaded yet for cross level reference [StaticMeshComponent OW_R1_Static_LOD.TheWorld:PersistentLevel.StaticMeshCollectionActor_319.StaticMeshActor_SMC_421:ReplacementPrimitive]
+[0195.22] Log: WARNING: [guid level name:OW_R1_Static_FAR] Guid 00012975000000000000000000000000 isn't loaded yet for cross level reference [StaticMeshComponent OW_R1_Static_LOD.TheWorld:PersistentLevel.StaticMeshCollectionActor_319.StaticMeshActor_SMC_5:ReplacementPrimitive]
+[0195.22] Log: WARNING: [guid level name:OW_R1_Static_FAR] Guid 00012975000000000000000000000000 isn't loaded yet for cross level reference [StaticMeshComponent OW_R1_Static_LOD.TheWorld:PersistentLevel.StaticMeshCollectionActor_319.StaticMeshActor_SMC_50:ReplacementPrimitive]
+[0195.22] Log: WARNING: [guid level name:OW_R1_Static_FAR] Guid 00012975000000000000000000000000 isn't loaded yet for cross level reference [StaticMeshComponent OW_R1_Static_LOD.TheWorld:PersistentLevel.StaticMeshCollectionActor_319.StaticMeshActor_SMC_610:ReplacementPrimitive]
+[0195.22] Log: WARNING: [guid level name:OW_R1_Static_FAR] Guid 00012975000000000000000000000000 isn't loaded yet for cross level reference [StaticMeshComponent OW_R1_Static_LOD.TheWorld:PersistentLevel.StaticMeshCollectionActor_319.StaticMeshActor_SMC_733:ReplacementPrimitive]
+[0510.97] DevMemory: Virtual  memory allocation size: 267.16 MByte (280139568 Bytes)
+[0510.97] DevMemory: Physical memory allocation size: 355.58 MByte (372850688 Bytes)
+[0522.80] Log: Closing by request
+[0523.61] Log: Log file closed, 01/26/25 09:56:08

@@ -1,0 +1,21 @@
+[0019.31] Log: Log file open, 01/30/25 17:36:40
+[0019.31] DevMemory: Virtual  memory allocation size: 201.99 MByte (211803472 Bytes)
+[0019.31] DevMemory: Physical memory allocation size: 209.50 MByte (219672576 Bytes)
+[0063.38] DevMemory: Virtual  memory allocation size: 209.43 MByte (219607104 Bytes)
+[0063.38] DevMemory: Physical memory allocation size: 227.51 MByte (238563328 Bytes)
+[0187.94] DevMemory: Virtual  memory allocation size: 230.50 MByte (241692880 Bytes)
+[0187.94] DevMemory: Physical memory allocation size: 275.60 MByte (288989184 Bytes)
+[1023.46] DevMemory: Virtual  memory allocation size: 248.39 MByte (260460064 Bytes)
+[1023.46] DevMemory: Physical memory allocation size: 368.86 MByte (386777088 Bytes)
+[1062.11] DevMemory: Virtual  memory allocation size: 235.45 MByte (246892304 Bytes)
+[1062.11] DevMemory: Physical memory allocation size: 342.39 MByte (359018496 Bytes)
+[1108.52] DevMemory: Virtual  memory allocation size: 235.71 MByte (247163568 Bytes)
+[1108.52] DevMemory: Physical memory allocation size: 343.14 MByte (359804928 Bytes)
+[1168.12] DevMemory: Virtual  memory allocation size: 235.76 MByte (247208832 Bytes)
+[1168.12] DevMemory: Physical memory allocation size: 343.82 MByte (360525824 Bytes)
+[1234.79] DevMemory: Virtual  memory allocation size: 236.04 MByte (247509072 Bytes)
+[1234.79] DevMemory: Physical memory allocation size: 344.07 MByte (360787968 Bytes)
+[1631.88] DevMemory: Virtual  memory allocation size: 234.43 MByte (245819024 Bytes)
+[1631.88] DevMemory: Physical memory allocation size: 339.26 MByte (355737600 Bytes)
+[1645.87] Log: Closing by request
+[1646.65] Log: Log file closed, 01/30/25 18:03:47

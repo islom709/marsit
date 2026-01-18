@@ -1,0 +1,300 @@
+Log: Log file open, 02/03/2025 19:54:41
+Log: GPsyonixBuildID 250117.47302.471486
+Log: Command line: -AUTH_LOGIN=unused -AUTH_PASSWORD=75272cb32f5b4a7a9f268d11337ab8b5 -AUTH_TYPE=exchangecode -epicapp=Sugar -epicenv=Prod -EpicPortal -epicusername="islom709" -epicuserid=6c76c40856104383b2215dcc3e4dc4b9 -epiclocale=ru -epicsandboxid=9773aa1aa54f4f7b80e44bef04986cea
+Init: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+Log:  ... running in INSTALLED mode
+Init: Language extension: RUS
+Init: Language extension: RUS
+DevConfig: GConfig::LoadFile associated file:  ..\..\TAGame\Config\TAUI.ini
+Init: Version: 250117.47302.471486
+Init: Compiled (64-bit): Jan 17 2025 13:47:36
+Init: Command line: -AUTH_LOGIN=unused -AUTH_PASSWORD=75272cb32f5b4a7a9f268d11337ab8b5 -AUTH_TYPE=exchangecode -epicapp=Sugar -epicenv=Prod -EpicPortal -epicusername="islom709" -epicuserid=6c76c40856104383b2215dcc3e4dc4b9 -epiclocale=ru -epicsandboxid=9773aa1aa54f4f7b80e44bef04986cea
+Init: Base directory: C:\Program Files\Epic Games\rocketleague\Binaries\Win64\
+[0000.93] Log: Purging 30-day cache '..\..\TAGame\Cache\WebCache\*.*'...
+[0002.13] Log: Purging 7-day cache '..\..\TAGame\Logs\*.dmp'...
+[0002.14] Log: Purging 3-day cache '..\..\TAGame\Logs\*.log'...
+[0002.20] Init: Computer: WIN-HF9DRSBUP6A
+[0002.21] Init: User: user
+[0002.21] Init: CPU Page size=4096, Processors=8
+[0002.21] Init: High frequency timer resolution =10.000000 MHz
+[0002.21] Init: Memory total: Physical=7.3GB (8GB approx) Pagefile=19.3GB Virtual=131072.0GB
+[0002.21] Init: Presizing for 138000 objects not considered by GC, pre-allocating 0 bytes.
+[0002.21] Init: Object subsystem initialized
+[0002.77] Log: Using feature set PrimeUpdate53_1
+[0002.88] Log: FOnlineSubsystemEOS: EOS version = 1.16.3210-37448344
+[0002.88] DevOnline: EOS Platform CacheDirectory=C:\Users\user\AppData\Local\Rocket League\
+[0003.79] Log: FEOSManager::UpdateNetworkStatus OnlineSubsystem is null.
+[0004.19] Log: Found D3D11 adapter 0: AMD Radeon(TM) Graphics
+[0004.19] Log: Adapter has 482MB of dedicated video memory, 0MB of dedicated system memory, and 3727MB of shared system memory
+[0004.22] Log: Found D3D11 adapter 1: Microsoft Basic Render Driver
+[0004.22] Log: Adapter has 0MB of dedicated video memory, 0MB of dedicated system memory, and 3727MB of shared system memory
+[0004.23] Log: Shader platform (RHI): PC-D3D-SM5
+[0004.32] Breadcrumbs: Startup_PreInit: 4.324
+[0004.36] Breadcrumbs: Startup_LoadGlobalShaders: 0.032
+[0020.23] Log: ProductDatabase_TA::InitProductLabels  0.02 sec total.
+[0020.96] Log: ProductDatabase_TA::UpdateAvailableProducts  0.73 sec total.
+[0021.01] Breadcrumbs: Startup_LoadScriptPackages: 16.650
+[0022.44] Breadcrumbs: Startup_LoadNonNativePackages: 1.435
+[0022.46] Log: 146915 objects as part of root set at end of initial load.
+[0022.46] Log: 0 out of 0 bytes used by permanent object pool.
+[0022.46] Log: ShaderCache load stats: AccumLoadSeconds=(12.435) ShadersLoaded=(410991) Duplicates=(26514)
+[0022.46] Log: Initializing Engine...
+[0022.46] Log: BuildID: 935140641 from GPsyonixBuildID
+[0022.69] SystemSettings: Loading PC Settings
+[0022.73] Breadcrumbs: Startup_BuildGuidCache: 0.288
+[0022.87] Log: Running hardware survey...
+[0022.87] Log: Wwise(R) SDK Version 2019.1.11 Build 7296. Copyright (c) 2006-2012 Audiokinetic Inc. / All Rights Reserved.
+[0023.41] Log: OS: 09:@>A>DB Windows 11 Pro  (22631)
+[0023.41] Log: WinSAT: 8.0 [8.9 CPU, 8.0 2D, 9.9 3D, 8.9 Mem, 8.7 Disk]
+[0023.41] Log: Processor: AMD Ryzen 5 7520U with Radeon Graphics          (AMD64 Family 23 Model 160 Stepping 0) 4 Cores, 8 Threads
+[0023.41] Log: Memory: 4.00GB
+[0023.41] Log: Memory: 4.00GB
+[0023.41] Breadcrumbs: Startup_ClientInit: 0.678
+[0027.74] Log: VideoController: AMD Radeon(TM) Graphics (32.0.12033.1030)
+[0027.74] Log: Network Adapter: Realtek 8821CE Wireless LAN 802.11ac PCI-E NIC
+[0027.74] Log: Disk C: 139.04GB free of 267.65GB
+[0027.74] Log: Disk D: 208.97GB free of 209.17GB
+[0027.74] Log: Sound Device: AMD Audio Device
+[0027.74] Log: Sound Device: Realtek High Definition Audio
+[0027.74] Log: Sound Device: AMD Streaming Audio Device
+[0027.74] Log: Sound Device: AMD High Definition Audio Device
+[0027.74] Log: Hardware survey complete in 1.12 seconds.
+[0027.74] Breadcrumbs: Startup_CreateViewport: 4.337
+[0027.75] DevOnline: Created named interface (RecentPlayersList) of type (Engine.OnlineRecentPlayersList)
+[0027.76] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioInputDevicesCount is deprecated. Use EOS_RTCAudio_QueryInputDevicesInformation with EOS_RTCAudio_GetInputDevicesCount instead.
+[0027.86] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioInputDeviceByIndex is deprecated. Use EOS_RTCAudio_QueryInputDevicesInformation with EOS_RTCAudio_CopyInputDeviceInformationByIndex instead.
+[0027.86] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioOutputDevicesCount is deprecated. Use EOS_RTCAudio_QueryOutputDevicesInformation with EOS_RTCAudio_GetOutputDevicesCount instead.
+[0027.86] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_GetAudioOutputDeviceByIndex is deprecated. Use EOS_RTCAudio_QueryOutputDevicesInformation with EOS_RTCAudio_CopyOutputDeviceInformationByIndex instead.
+[0027.86] EOSGameClips: EOSGameClips: Activate called successfully.
+[0027.86] EOSGameClips: EOSGameClips: Audio initialized successfully.
+[0027.86] EOSGameClips: EOSGameClips: Subscribed to game clips status events successfully.
+[0027.86] EOSGameClips: EOSGameClips: Subscribed to user status events successfully.
+[0027.86] EOSGameClips: EOSGameClips: Successfully initialized!
+[0027.86] ScriptLog: PsyNet using environment DBE_Production Prod
+[0027.87] PsyNet: PsyNetConnection_X_0 disabled OSCS_ServiceUnavailable
+[0027.87] PsyNetStaticData: HandleCacheExpired
+[0027.87] PsyNetStaticData: HandleGetURL URL=(https://config.psynet.gg/v2/Config/BattleCars/935140641/Prod/Epic/RUS/)
+[0027.87] PsyNetStaticData: Blocking sync start
+[0027.88] DevOnline: WebRequest_X_0 SEND: https://config.psynet.gg/v2/Config/BattleCars/935140641/Prod/Epic/RUS/
+[0029.89] DevOnline: WebRequest_X_0 RECV: 304 
+[0029.89] PsyNetStaticData: Blocking sync complete. Elapsed=2.0228
+[0029.89] PsyNetStaticData: HandleDataChanged
+[0029.92] ScriptWarning: ScriptWarning, Assertion failed, line 36
+	ContentConfig_TA Transient.Untitled_0.ContentConfig
+	Function ProjectX.ContentConfig_X:Apply:01D5
+Script call stack:
+	Function ProjectX.OnlineConfigDispatcher_X:ApplyConfigObject
+	Function TAGame.ContentConfig_TA:Apply
+	Function ProjectX.ContentConfig_X:Apply
+
+[0029.92] ScriptWarning: ScriptWarning, Assertion failed, line 36
+	ContentConfig_TA Transient.Untitled_0.ContentConfig
+	Function ProjectX.ContentConfig_X:Apply:01D5
+Script call stack:
+	Function ProjectX.OnlineConfigDispatcher_X:ApplyConfigObject
+	Function TAGame.ContentConfig_TA:Apply
+	Function ProjectX.ContentConfig_X:Apply
+
+[0030.01] Log: ProductDatabase_TA::UpdateAvailableProducts  0.08 sec total.
+[0031.76] Log: ProductDatabase_TA::InitProductLabels  0.02 sec total.
+[0031.76] PsyNet: PsyNetConnection_X_0 enabled
+[0031.78] PsyNetStaticData: UpdateCacheTimerEnabled CacheTimer.bEnabled=(True)
+[0031.78] EOSGameClips: Construct Constructed EOSGameClipsManager_TA. Self=(EOSGameClipsManager_TA_0)
+[0031.79] AuthPsyNetVerbose: New auth error. Error 'OSCS_NotConnected'
+[0031.79] AuthPsyNetVerbose: OnlinePlayerAuthentication_TA_0 None Unknown|0|0 Logout
+[0031.79] PsyNet: PsyNetConnection_X_1 disabled OSCS_NotConnected
+[0031.79] AuthPsyNetVerbose: PsyNet connection status changed. Error 'OSCS_NotConnected'
+[0031.79] AuthPsyNetVerbose: New auth error. Error 'OSCS_NotConnected'
+[0031.79] AuthPsyNetVerbose: OnlinePlayerAuthentication_TA_0 LoggedOut Unknown|0|0 Logout
+[0031.79] AuthPlatformCritical: Initiating auth. Player num '0', Name '', Password length '0'
+[0031.79] ScriptLog: HandleBlockListStatusCreated Status=(PlatformBlockListStatus_0) ControllerId=(0)
+[0031.79] AuthEpicCritical: Sending Eos login request with Credentials '{Version '4', Id Length '0', Token Length '32', Type 'EOS_LCT_ExchangeCode', SystemAuthCredentialsOptions null? 'Null', ExternalType 'EOS_ECT_EPIC'}'
+[0031.80] SaveGame: Load Player.ControllerId=(0) SaveFileName=(..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save)
+[0031.97] Breadcrumbs: Startup_InitOnlineSubsystem: 4.229
+[0031.99] DevNet: Browse: MENU_Main_p
+[0032.00] Log: LoadMap: MENU_Main_p
+[0032.00] Exit: XAudio2 Device shut down.
+[0032.05] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GameInfo_GFxMenu_SF.upk
+[0032.22] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFxSounds_MainMenu_SF.upk
+[0032.23] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_StartMenu_SF.upk
+[0032.47] Log: Fully load package: ..\..\TAGame\CookedPCConsole\GFX_MainMenu_SF.upk
+[0032.65] Log: Game class is 'GameInfo_GFxMenu_TA'
+[0032.72] Log: Bringing World menu_main_p.TheWorld up for play (0) at 2025.03.02-19.55.13
+[0032.72] Log: Flushing async loaders.
+[0033.12] Log: Flushed async loaders.
+[0033.13] Log: Bringing up level for play took: 0.471960
+[0033.77] Log: ########### Finished loading level: 1.776848 seconds
+[0035.26] Breadcrumbs: Startup_Browse: 3.289
+[0035.26] Log: Initializing Engine Completed
+[0035.27] Breadcrumbs: Startup_Total: 35.268
+[0035.32] DevOnline: EOSSDK-LogEOSGameClips: Probing for recording system availability.
+[0035.32] DevOnline: WebRequest_X_1 SEND: https://rl-cdn.psyonix.com/LogoImages/S17/RL_S17_Logo_RL_Logo_RU_iodsfj.png
+[0035.33] SaveGame: HandleDataLoaded Result.Code=(BasicLoadResult_Success)
+[0035.33] ScriptLog: NetworkSave_TA_0 ApplySettings ReplicationRate=60 NetSpeed=15000 InputRate=60
+[0035.87] SaveData: Profile_TA_0 OnLoaded LocalID=(0)
+[0035.88] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0035.94] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0035.94] SaveGame: LocalPlayer_TA_0 HandleSaveDataLoaded 
+[0035.98] FTECritical: [GFx] Changed active tutorial from 'null' to 'NONE'. Tutorial active? 'false', New checkpoint active? 'false'
+[0035.98] FTEVerbose: Checkpoint 'None' attempted completion while the FTE isn't active!
+[0036.55] Log: Timed out while waiting for GPU to catch up. (500 ms)
+[0036.55] Log: Flushing async loaders.
+[0037.37] Log: Flushed async loaders.
+[0037.37] Warning: Warning, Material body_tomahawk.Base_Plastic missing bUsedWithStaticLighting=True!
+[0037.37] Warning: Warning, Material Street_Assets00.Materials.Street_FogRing_Mat missing bUsedWithStaticLighting=True!
+[0037.37] Warning: Warning, Material body_tomahawk.Base_Plastic missing bUsedWithStaticLighting=True!
+[0037.42] ScriptWarning: ScriptWarning, Accessed None 'StaticMesh'
+	InMapScoreboard_TA BG_NeoTokyo_Arcade.TheWorld:PersistentLevel.InMapScoreboard_TA_0
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh:0050
+Script call stack:
+	Function TAGame.InMapScoreboard_TA:PostBeginPlay
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh
+
+[0037.42] ScriptWarning: ScriptWarning, Accessed None 'StaticMesh'
+	InMapScoreboard_TA BG_NeoTokyo_Arcade.TheWorld:PersistentLevel.InMapScoreboard_TA_1
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh:0050
+Script call stack:
+	Function TAGame.InMapScoreboard_TA:PostBeginPlay
+	Function TAGame.InMapScoreboard_TA:CreateAndAddMicToMesh
+
+[0040.75] XPGatedPlaylists: Not currently in a party.
+[0040.76] DevOnline: EOSSDK-LogEOSGameClips: Recording supported and available.
+[0040.76] DevOnline: EOSSDK-LogEOSGameClips: Recording availability changed from 'Pending' to 'Available'.
+[0040.76] EOSGameClips: EOSGameClips: Availability changed from Pending to Available.
+[0040.76] Log: RPC Error (failure): Service=Filters/FilterContent, Type=OSCS_NotConnected, Code=-1, Message=
+[0044.02] Log: Flushing async loaders.
+[0044.14] Log: Flushed async loaders.
+[0045.07] DevOnline: WebRequest_X_1 RECV: 304 
+[0046.61] AuthEpicCritical: Eos login result 'EOS_Success' for player '0'
+[0047.24] AuthEpicCritical: Connect login result 'EOS_Success' for player '6c76c40856104383b2215dcc3e4dc4b9', local num '0'
+[0047.24] AuthPlatformCritical: Login status changed for player '0' to 'LS_LoggedIn'
+[0047.24] AuthPlatformVerbose: Login attempt concluded
+[0047.24] FTEVerbose: [GFx] EULA sync started, waiting for response.
+[0047.24] DevOnline: WebRequest_X_2 SEND: https://eulatracking-public-service-prod06.ol.epicgames.com/eulatracking/api/eos/v1/agreements/rocket_league/identities/6c76c40856104383b2215dcc3e4dc4b9?locale=ru
+[0047.24] AuthEpicVerbose: Requesting cabined status for player '0'
+[0047.24] DevOnline: WebRequest_X_3 SEND: https://api.epicgames.dev/epic/id/v1/accounts?accountId=6c76c40856104383b2215dcc3e4dc4b9
+[0047.24] PsyNet: PsyNetConnection_X_1 enabled
+[0047.24] AuthPsyNetVerbose: PsyNet connection status changed. Error 'None'
+[0047.24] AuthPsyNetVerbose: Transitioning to state 'RequestAuthCode'
+[0047.24] AuthPsyNetCritical: Requesting auth ticket from platform for 'Epic|6c76c40856104383b2215dcc3e4dc4b9|0'
+[0047.24] AuthPsyNetCritical: Platform auth ticket completed with success 'True'
+[0047.24] AuthPsyNetVerbose: Transitioning to state 'SendLoginRequest'
+[0047.24] AuthPsyNetCritical: Sending login RPC for player '6c76c40856104383b2215dcc3e4dc4b9' Auth ticket required? 'True'
+[0047.24] AuthPsyNetCritical: Primary player ID? 'Epic|6c76c40856104383b2215dcc3e4dc4b9|0' Logging In PlayerID '6c76c40856104383b2215dcc3e4dc4b9'
+[0047.24] AuthPsyNetVerbose: OnlinePlayerAuthentication_TA_0 SendLoginRequest Epic|6c76c40856104383b2215dcc3e4dc4b9|0 HandleLoginStatusChanged LS_LoggedIn Epic|6c76c40856104383b2215dcc3e4dc4b9|0
+[0047.24] Party: HandleLocalPlayerLoginStatusChanged PlayerName=islom709 PlayerID=Epic|6c76c40856104383b2215dcc3e4dc4b9|0 LoginStatus=LS_LoggedIn IsPrimary=True IsInParty=False
+[0047.24] PsyNet: HTTP send ID=PsyNetMessage_X_0 Message=PsyNetMessage_X_0
+[0047.24] DevOnline: WebRequest_X_4 SEND: https://api.rlpp.psynet.gg/rpc/Auth/AuthPlayer/v2
+[0047.34] XPGatedPlaylists: Not currently in a party.
+[0047.55] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0048.68] DevOnline: WebRequest_X_4 RECV: 200 
+[0048.68] PsyNet: HTTP recv ID=PsyNetMessage_X_0 Message=PsyNetMessage_X_1
+[0048.70] AuthPsyNetCritical: PsyNet auth RPC succeeded for player '6c76c40856104383b2215dcc3e4dc4b9'
+[0048.70] AuthPsyNetVerbose: Transitioning to state 'LoggedIn'
+[0048.70] AuthPsyNetCritical: Login successful for player '6c76c40856104383b2215dcc3e4dc4b9'
+[0048.70] Auth: OnlinePlayer_TA_0 OnlinePlayerAuthentication_TA_0 HandleAuthLoginChange Auth.bLoggedIn=(True)
+[0048.70] PsyNet: Enabling PerCon
+[0048.70] PsyNet: PsyNetConnection_X_1 SetAuthorized bAuthorized=True
+[0048.70] RankedReconnect: LocalPlayer_TA_0.CheckForRankedReconnect() bOpenedStartMenu=(False) IsMenuLevel=(True) bLoggedIn=(True) IsPrimaryPlayer=(True) RankedReconnectAvailable=(False) EpochTime=(0) EpochNow=(1740927332) TimeSince=(1740927332) ReconnectTimeoutSeconds=(900) Reservation=()
+[0048.79] XPGatedPlaylists: Not currently in a party.
+[0049.05] DevOnline: WebRequest_X_2 RECV: 204 
+[0049.05] Log: Failed to parse JSON: offset:'0' 'The document is empty.'
+[0049.05] Log: UJSONSerializer_X::DecodeObject() Failed: Object=EulaTextResponse Transient.EulaTextResponse_0
+Json:
+
+[0049.05] DevOnline: WebRequest_X_5 SEND: https://eulatracking-public-service-prod06.ol.epicgames.com/eulatracking/api/eos/v1/agreements/rocket_league?locale=ru
+[0049.05] FTEVerbose: [GFx] EULA sync response received.
+[0049.05] DevOnline: WebRequest_X_3 RECV: 200 
+[0049.05] AuthEpicVerbose: Cabined request completed for user '0' with result 'False', Error 'None'
+[0049.13] XPGatedPlaylists: Not currently in a party.
+[0049.78] PsyNet: PsyNetMessengerWebSocket_X_0 Connected
+[0049.78] PsyNet: PsyNetConnection_X_1 UpdateConnectionState bConnected=(True) bFreshConnection=(True)
+[0049.78] DevOnline: WebRequest_X_6 SEND: https://api.kws.ol.epicgames.com/v1/epic-settings/public/users/6c76c40856104383b2215dcc3e4dc4b9/values?game=rl
+[0049.78] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_SetAudioInputSettings is deprecated. Use EOS_RTCAudio_SetInputDeviceSettings instead.
+[0049.78] DevOnline: EOSSDK-LogEOSRTC: EOS_RTCAudio_SetAudioOutputSettings is deprecated. Use EOS_RTCAudio_SetOutputDeviceSettings instead.
+[0049.78] DevOnline: WebRequest_X_7 SEND: https://api.epicgames.dev/epic/friends/v1/6c76c40856104383b2215dcc3e4dc4b9/blocklist
+[0049.78] DevOnline: PlayerDataStorage_QueryFileList: Beginning to query files. User=(6c76c40856104383b2215dcc3e4dc4b9)
+[0049.78] PsyNetBeaconDetail_X: PsyNetBeacon_X_0 SetPsyNetConnection InPsyNetConnection=(PsyNetConnection_X_1)
+[0049.78] Matchmaking: GetGameServerPingList RPC failed or MatchmakingSubregion feature flag is disabled, switching to legacy mode.
+[0049.78] PsyNet: PsyNetConnection_X_1 UpdateConnectionState bPerConConnected=(True)
+[0049.96] DevOnline: WebRequest_X_5 RECV: 200 
+[0050.06] DevOnline: WebRequest_X_7 RECV: 200 
+[0050.08] ScriptLog: HandleStatusChanged PrimaryStatus.DownloadStatus=(EB_Success) ControllerId=(0)
+[0050.11] DevOnline: PlayerDataStorage_QueryFileList: Finished querying files. User=(6c76c40856104383b2215dcc3e4dc4b9) Success=(1)
+[0050.11] DevOnline: PlayerDataStorage_ReadFile: Beginning to download file. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData)
+[0050.17] ScriptLog: ListenForBlockListDownloaded PrimaryStatus=(PlatformBlockListStatus_0) PrimaryStatus.DownloadStatus=(EB_Success)
+[0050.27] DevOnline: PlayerDataStorage_ReadFile: File download complete. User=(6c76c40856104383b2215dcc3e4dc4b9) FileName=(RLSaveData) Success=(1)
+[0050.28] EOSSync: HandleFileReadComplete LocalSaveTick: 119
+[0050.28] EOSSync: HandleFileReadComplete OnlineSaveTick: 117
+[0050.28] EOSSync: HandleFileReadComplete Local Save is up to date, keeping this file
+[0050.29] EOSVoice: HandleFriendsListChanged
+[0050.36] DevOnline: WebRequest_X_6 RECV: 200 
+[0050.36] EOSPermissions: NS=profile SN=require-pin-to-add-friend PL=null EL=null DV=False IV=False
+[0050.36] EOSPermissions: NS=prm SN=marketing PL=null EL=True DV=True IV=True
+[0050.36] EOSPermissions: NS=chat SN=voice PL=null EL=null DV=0 IV=0
+[0050.36] EOSPermissions: NS=chat SN=text PL=null EL=null DV=0 IV=0
+[0050.36] DevOnline: WebRequest_X_8 SEND: https://api.epicgames.dev/epic/friends/v1/6c76c40856104383b2215dcc3e4dc4b9/outgoing
+[0050.62] DevOnline: WebRequest_X_9 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Play.jpg
+[0050.62] DevOnline: WebRequest_X_10 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Shot.jpg
+[0050.62] DevOnline: WebRequest_X_11 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Save.jpg
+[0050.62] DevOnline: WebRequest_X_12 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Center.jpg
+[0050.62] DevOnline: WebRequest_X_13 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Win.jpg
+[0050.62] DevOnline: WebRequest_X_14 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_AerialGoal.jpg
+[0050.62] DevOnline: WebRequest_X_15 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_SAG.jpg
+[0050.62] DevOnline: WebRequest_X_16 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Clear.jpg
+[0050.62] DevOnline: WebRequest_X_17 SEND: https://rl-cdn.psyonix.com/ChallengeIcons/Challenge_Goal.jpg
+[0050.64] DevOnline: WebRequest_X_8 RECV: 200 
+[0050.65] DevOnline: WebRequest_X_18 SEND: https://rl-cdn.psyonix.com/ChallengeBanners/NUX_Popup_Octane.png
+[0050.66] DevOnline: WebRequest_X_19 SEND: https://rl-cdn.psyonix.com/ChallengeBanners/Season_imagery_Reward.png
+[0050.67] DevOnline: WebRequest_X_20 SEND: https://rl-cdn.psyonix.com/RocketPass/Images/S17/RL_s17_Challenge_dashboard_uwie.png
+[0050.68] DevOnline: WebRequest_X_21 SEND: https://rl-cdn.psyonix.com/Playlists/Images/rl_event_mode_bg_heatseeker.jpg
+[0050.69] DevOnline: WebRequest_X_22 SEND: https://rl-cdn.psyonix.com/Playlists/Images/rl_event_mode_bg_boomerball.jpg
+[0050.71] DevOnline: WebRequest_X_23 SEND: https://rl-cdn.psyonix.com/Playlists/Images/rl_knockout_bash_2022_playlist_details_image.jpg
+[0050.72] ScriptLog: RegionPinger_X_0 PingRegions ("3.14.65.81:9099","18.88.32.14:7941","35.86.233.63:8361","35.156.164.14:8161","16.163.140.156:8169","13.214.153.36:8053","52.195.180.95:8677","157.175.151.29:8171","3.25.51.231:8643","13.245.235.144:8223","15.229.122.54:8173","13.202.100.5:8101")
+[0050.73] DevOnline: WebRequest_X_9 RECV: 304 
+[0050.77] ScriptLog: NewProductIDs128: 
+[0050.77] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0050.77] AuthEpicVerbose: Epic save data loaded
+[0050.77] AuthEpicVerbose: [GFx] Epic login changed. m_uiState:StartMenu bPromptParentalConsent:false bPromptToChoosePrimaryAccount:false bEpicSaveDataLoaded:true bPlatformLinked:true
+[0050.77] ScriptLog: GetDLCProducts, UnlockedDLCList=
+[0050.77] DevOnline: WebRequest_X_24 SEND: https://rl-cdn.psyonix.com/Legal/PC/PrivacyPolicy/RUS.txt
+[0050.78] DevOnline: WebRequest_X_25 SEND: https://rl-cdn.psyonix.com/Legal/PC/ToS/RUS.txt
+[0050.78] DevOnline: WebRequest_X_26 SEND: https://rl-cdn.psyonix.com/Legal/PC/SCT/RUS.txt
+[0050.78] DevOnline: WebRequest_X_27 SEND: https://rl-cdn.psyonix.com/Legal/PC/PaymentServices/RUS.txt
+[0050.89] DevOnline: WebRequest_X_24 RECV: 304 
+[0050.98] DevOnline: WebRequest_X_11 RECV: 304 
+[0050.98] DevOnline: WebRequest_X_12 RECV: 304 
+[0051.00] DevOnline: WebRequest_X_13 RECV: 304 
+[0051.02] DevOnline: WebRequest_X_14 RECV: 304 
+[0051.02] DevOnline: WebRequest_X_15 RECV: 304 
+[0051.02] DevOnline: WebRequest_X_16 RECV: 304 
+[0051.02] DevOnline: WebRequest_X_17 RECV: 304 
+[0051.03] DevOnline: WebRequest_X_10 RECV: 304 
+[0051.12] DevOnline: WebRequest_X_23 RECV: 304 
+[0051.13] DevOnline: WebRequest_X_18 RECV: 304 
+[0051.15] DevOnline: WebRequest_X_19 RECV: 304 
+[0051.15] DevOnline: WebRequest_X_25 RECV: 304 
+[0051.17] DevOnline: WebRequest_X_26 RECV: 304 
+[0051.20] DevOnline: WebRequest_X_21 RECV: 304 
+[0051.20] DevOnline: WebRequest_X_22 RECV: 304 
+[0051.20] DevOnline: WebRequest_X_27 RECV: 304 
+[0051.25] DevOnline: WebRequest_X_20 RECV: 304 
+[0052.18] Matchmaking: All Regions Pinged: USE (0.2324),USC (0.2171),USW (0.2490),EU (0.1000),ASC (0.1000),ASM (0.1167),JPN (0.1667),ME (0.3418),OCE (0.2333),SAF (0.3085),SAM (0.3000),IND (0.2838)
+[0052.18] Log: FCacheExportTask(..\..\TAGame\Cache\RegionCache.cache) wrote 1159 bytes to memory
+[0094.68] Log: FSaveDataExportTask(0) wrote 227270 bytes to memory
+[0094.68] Log: SaveGameDataAsync game thread time: 5 ms
+[0094.68] Log: All Windows Closed
+[0094.68] Log: appRequestExit(0)
+[0094.87] Log: Deleting old save file ..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9.save
+[0094.87] Log: SaveDataExport(0): Finished - File:[..\..\TAGame\SaveDataEpic\DBE_Production\6c76c40856104383b2215dcc3e4dc4b9_2.save] Result:[1]
+[0094.89] Matchmaking: OnlineGameMatchmaking_X_0 OnlineGameMatchmaking_X -> None
+[0094.89] Matchmaking: OnlineGameTourMatchmaking_TA_0 OnlineGameTourMatchmaking_TA -> None
+[0094.90] DevOnline: PsyNet Flush Start TimeoutSeconds=0.500000
+[0095.28] DevOnline: PsyNet Flush End
+[0095.33] Exit: Preparing to exit.
+[0095.75] Exit: Game engine shut down
+[0095.75] Exit: Windows client shut down
+[0095.80] Exit: AK Audio shut down.
+[0122.13] Exit: Object subsystem successfully closed.
+[0135.83] Exit: Exiting.
+[0135.84] Log: Log file closed, 02/03/2025 19:56:56

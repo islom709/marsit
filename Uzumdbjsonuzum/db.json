@@ -1,0 +1,370 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Nescafe Gold Aroma Intenso 85g (variant 1)",
+      "price": 49990,
+      "old_price": 68990,
+      "monthly_payment": 3540,
+      "category": "coffee",
+      "rating": 4.9,
+      "reviews": 1657
+    },
+    {
+      "id": "2",
+      "title": "Fairy Apple Dishwashing Liquid 450ml (variant 1)",
+      "price": 15990,
+      "old_price": 32990,
+      "monthly_payment": 1132,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 2297
+    },
+    {
+      "id": "3",
+      "title": "Honor 400 Lite 5G 8/256GB (variant 1)",
+      "price": 3109000,
+      "old_price": 5299000,
+      "monthly_payment": 220220,
+      "category": "smartphone",
+      "rating": 4.7,
+      "reviews": 154
+    },
+    {
+      "id": "4",
+      "title": "Domestos Atlantic Fresh 750ml (variant 1)",
+      "price": 32990,
+      "old_price": 35990,
+      "monthly_payment": 2336,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 482
+    },
+    {
+      "id": "5",
+      "title": "Garnier Fructis SOS Shampoo 400ml (variant 1)",
+      "price": 47990,
+      "old_price": 62990,
+      "monthly_payment": 3399,
+      "category": "shampoo",
+      "rating": 4.9,
+      "reviews": 9071
+    },
+    {
+      "id": "6",
+      "title": "Nescafe Gold Aroma Intenso 85g (variant 2)",
+      "price": 50990,
+      "old_price": 70490,
+      "monthly_payment": 3640,
+      "category": "coffee",
+      "rating": 4.9,
+      "reviews": 1657
+    },
+    {
+      "id": "7",
+      "title": "Fairy Apple Dishwashing Liquid 450ml (variant 2)",
+      "price": 16990,
+      "old_price": 34490,
+      "monthly_payment": 1232,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 2297
+    },
+    {
+      "id": "8",
+      "title": "Honor 400 Lite 5G 8/256GB (variant 2)",
+      "price": 3110000,
+      "old_price": 5300500,
+      "monthly_payment": 220320,
+      "category": "smartphone",
+      "rating": 4.7,
+      "reviews": 154
+    },
+    {
+      "id": "9",
+      "title": "Domestos Atlantic Fresh 750ml (variant 2)",
+      "price": 33990,
+      "old_price": 37490,
+      "monthly_payment": 2436,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 482
+    },
+    {
+      "id": "10",
+      "title": "Garnier Fructis SOS Shampoo 400ml (variant 2)",
+      "price": 48990,
+      "old_price": 64490,
+      "monthly_payment": 3499,
+      "category": "shampoo",
+      "rating": 4.9,
+      "reviews": 9071
+    },
+    {
+      "id": "11",
+      "title": "Nescafe Gold Aroma Intenso 85g (variant 3)",
+      "price": 51990,
+      "old_price": 71990,
+      "monthly_payment": 3740,
+      "category": "coffee",
+      "rating": 4.9,
+      "reviews": 1657
+    },
+    {
+      "id": "12",
+      "title": "Fairy Apple Dishwashing Liquid 450ml (variant 3)",
+      "price": 17990,
+      "old_price": 35990,
+      "monthly_payment": 1332,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 2297
+    },
+    {
+      "id": "13",
+      "title": "Honor 400 Lite 5G 8/256GB (variant 3)",
+      "price": 3111000,
+      "old_price": 5302000,
+      "monthly_payment": 220420,
+      "category": "smartphone",
+      "rating": 4.7,
+      "reviews": 154
+    },
+    {
+      "id": "14",
+      "title": "Domestos Atlantic Fresh 750ml (variant 3)",
+      "price": 34990,
+      "old_price": 38990,
+      "monthly_payment": 2536,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 482
+    },
+    {
+      "id": "15",
+      "title": "Garnier Fructis SOS Shampoo 400ml (variant 3)",
+      "price": 49990,
+      "old_price": 65990,
+      "monthly_payment": 3599,
+      "category": "shampoo",
+      "rating": 4.9,
+      "reviews": 9071
+    },
+    {
+      "id": "16",
+      "title": "Nescafe Gold Aroma Intenso 85g (variant 4)",
+      "price": 52990,
+      "old_price": 73490,
+      "monthly_payment": 3840,
+      "category": "coffee",
+      "rating": 4.9,
+      "reviews": 1657
+    },
+    {
+      "id": "17",
+      "title": "Fairy Apple Dishwashing Liquid 450ml (variant 4)",
+      "price": 18990,
+      "old_price": 37490,
+      "monthly_payment": 1432,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 2297
+    },
+    {
+      "id": "18",
+      "title": "Honor 400 Lite 5G 8/256GB (variant 4)",
+      "price": 3112000,
+      "old_price": 5303500,
+      "monthly_payment": 220520,
+      "category": "smartphone",
+      "rating": 4.7,
+      "reviews": 154
+    },
+    {
+      "id": "19",
+      "title": "Domestos Atlantic Fresh 750ml (variant 4)",
+      "price": 35990,
+      "old_price": 40490,
+      "monthly_payment": 2636,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 482
+    },
+    {
+      "id": "20",
+      "title": "Garnier Fructis SOS Shampoo 400ml (variant 4)",
+      "price": 50990,
+      "old_price": 67490,
+      "monthly_payment": 3699,
+      "category": "shampoo",
+      "rating": 4.9,
+      "reviews": 9071
+    },
+    {
+      "id": "21",
+      "title": "Nescafe Gold Aroma Intenso 85g (variant 5)",
+      "price": 53990,
+      "old_price": 74990,
+      "monthly_payment": 3940,
+      "category": "coffee",
+      "rating": 4.9,
+      "reviews": 1657
+    },
+    {
+      "id": "22",
+      "title": "Fairy Apple Dishwashing Liquid 450ml (variant 5)",
+      "price": 19990,
+      "old_price": 38990,
+      "monthly_payment": 1532,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 2297
+    },
+    {
+      "id": "23",
+      "title": "Honor 400 Lite 5G 8/256GB (variant 5)",
+      "price": 3113000,
+      "old_price": 5305000,
+      "monthly_payment": 220620,
+      "category": "smartphone",
+      "rating": 4.7,
+      "reviews": 154
+    },
+    {
+      "id": "24",
+      "title": "Domestos Atlantic Fresh 750ml (variant 5)",
+      "price": 36990,
+      "old_price": 41990,
+      "monthly_payment": 2736,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 482
+    },
+    {
+      "id": "25",
+      "title": "Garnier Fructis SOS Shampoo 400ml (variant 5)",
+      "price": 51990,
+      "old_price": 68990,
+      "monthly_payment": 3799,
+      "category": "shampoo",
+      "rating": 4.9,
+      "reviews": 9071
+    },
+    {
+      "id": "26",
+      "title": "Nescafe Gold Aroma Intenso 85g (variant 6)",
+      "price": 54990,
+      "old_price": 76490,
+      "monthly_payment": 4040,
+      "category": "coffee",
+      "rating": 4.9,
+      "reviews": 1657
+    },
+    {
+      "id": "27",
+      "title": "Fairy Apple Dishwashing Liquid 450ml (variant 6)",
+      "price": 20990,
+      "old_price": 40490,
+      "monthly_payment": 1632,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 2297
+    },
+    {
+      "id": "28",
+      "title": "Honor 400 Lite 5G 8/256GB (variant 6)",
+      "price": 3114000,
+      "old_price": 5306500,
+      "monthly_payment": 220720,
+      "category": "smartphone",
+      "rating": 4.7,
+      "reviews": 154
+    },
+    {
+      "id": "29",
+      "title": "Domestos Atlantic Fresh 750ml (variant 6)",
+      "price": 37990,
+      "old_price": 43490,
+      "monthly_payment": 2836,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 482
+    },
+    {
+      "id": "30",
+      "title": "Garnier Fructis SOS Shampoo 400ml (variant 6)",
+      "price": 52990,
+      "old_price": 70490,
+      "monthly_payment": 3899,
+      "category": "shampoo",
+      "rating": 4.9,
+      "reviews": 9071
+    },
+    {
+      "id": "31",
+      "title": "Nescafe Gold Aroma Intenso 85g (variant 7)",
+      "price": 55990,
+      "old_price": 77990,
+      "monthly_payment": 4140,
+      "category": "coffee",
+      "rating": 4.9,
+      "reviews": 1657
+    },
+    {
+      "id": "47",
+      "title": "Fairy Apple Dishwashing Liquid 450ml (variant 10)",
+      "price": 24990,
+      "old_price": 46490,
+      "monthly_payment": 2032,
+      "category": "cleaning",
+      "rating": 4.9,
+      "reviews": 2297
+    },
+    {
+      "id": "48",
+      "title": "Honor 400 Lite 5G 8/256GB (variant 10)",
+      "price": 3118000,
+      "old_price": 5312500,
+      "monthly_payment": 221120,
+      "category": "smartphone",
+      "rating": 4.7,
+      "reviews": 154
+    },
+    {
+      "id": "60",
+      "title": "Garnier Fructis SOS Shampoo 400ml (variant 12)",
+      "price": 58990,
+      "old_price": 79490,
+      "monthly_payment": 4499,
+      "category": "shampoo",
+      "rating": 4.9,
+      "reviews": 9071
+    },
+    {
+      "id": "c373",
+      "title": "iphone 17 pro max"
+    },
+    {
+      "id": "e978",
+      "title": "iphone 17 air",
+      "price": "4000",
+      "old_price": "5000",
+      "monthly_payment": "400",
+      "category": "iphone",
+      "rating": "5",
+      "reviews": "500",
+      "photo": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSRhNhDayMYTKFRSEFIV1uo6yjaUBxogHlr7rs4NebT9Y8EA1O9NmoSeKWdU2O0wZEuAL0TbtHh9xdB6XoD9lzC32rdagWSljINWBHCIGIZJ8G8jHWJpSK5yqev0QH8d1ao96KYKA&usqp=CAc"
+    },
+    {
+      "id": "9278",
+      "title": "emirhan",
+      "price": "2299",
+      "old_price": "3400",
+      "monthly_payment": "300",
+      "category": "telephone",
+      "rating": "3.4",
+      "reviews": "1200",
+      "photo": "https://assets.swappie.com/cdn-cgi/image/width=600,height=600,fit=contain,format=auto/swappie-iphone-16-pro-desert-titanium-back.png?v=79038978"
+    }
+  ]
+}

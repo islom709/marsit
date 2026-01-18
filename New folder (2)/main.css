@@ -1,0 +1,108 @@
+/* Umumiy stil */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #6dd5fa, #2980b9);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+}
+
+/* Asosiy container */
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 350px;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Sarlavha */
+.container h1 {
+    color: #2980b9;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Input */
+.converter-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #2980b9;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.converter-box input:focus {
+    border-color: #6dd5fa;
+    outline: none;
+    box-shadow: 0 0 10px rgba(109, 213, 250, 0.6);
+}
+
+/* Select box */
+.slect-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.slect-box select {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #2980b9;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slect-box select:hover {
+    background: #ecf9ff;
+}
+
+/* Tugma */
+button {
+    background: linear-gradient(135deg, #2980b9, #6dd5fa);
+    border: none;
+    padding: 12px 20px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #6dd5fa, #2980b9);
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Natija */
+#result {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+/* Animatsiya */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
