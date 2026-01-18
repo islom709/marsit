@@ -1,0 +1,103 @@
+/* Umumiy reset va font */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+  }
+  
+  /* Header styling */
+  header {
+    background: #4a90e2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 24px;
+  }
+  
+  /* Controls (search + select) */
+  .controls {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .controls input,
+  .controls select {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  
+  .controls input {
+    width: 200px;
+  }
+  
+  .controls select {
+    background: white;
+    cursor: pointer;
+  }
+  
+  /* Main qismi */
+  main {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  /* Loading text */
+  .loading {
+    text-align: center;
+    font-size: 18px;
+    color: #4a90e2;
+    margin: 20px 0;
+    animation: blink 1.2s infinite;
+  }
+  
+  @keyframes blink {
+    50% {
+      opacity: 0.5;
+    }
+  }
+  
+  /* User list */
+  .user-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+  }
+  
+  /* User card */
+  .user-list .user-card {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+  }
+  
+  .user-list .user-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .user-card h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    color: #4a90e2;
+  }
+  
+  .user-card p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #555;
+  }
+  
